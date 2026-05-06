@@ -5,9 +5,9 @@
 			"rarity": "cube",
 			"mana_cost": "{2}{B}",
 			"type": "Creature — Spirit",
-			"collector_number": "59",
+			"collector_number": "87",
 			"image_uris": {
-				"en": "https://Flareporeon.github.io/sets/ATR-files/img/59_Drainer of Hope.png"
+				"en": "https://Flareporeon.github.io/sets/ATR-files/img/87_Drainer of Hope.png"
 			}
 		},
 		{
@@ -15,9 +15,9 @@
 			"rarity": "cube",
 			"mana_cost": "{W}{B}",
 			"type": "Creature — Human Soldier",
-			"collector_number": "137",
+			"collector_number": "196",
 			"image_uris": {
-				"en": "https://Flareporeon.github.io/sets/ATR-files/img/137_The Everyman's Guide.png"
+				"en": "https://Flareporeon.github.io/sets/ATR-files/img/196_The Everyman's Guide.png"
 			}
 		},
 		{
@@ -25,9 +25,9 @@
 			"rarity": "cube",
 			"mana_cost": "{3}{R}{W}",
 			"type": "Artifact Creature — Golem",
-			"collector_number": "150",
+			"collector_number": "212",
 			"image_uris": {
-				"en": "https://Flareporeon.github.io/sets/ATR-files/img/150_Ravnican Titan.png"
+				"en": "https://Flareporeon.github.io/sets/ATR-files/img/212_Ravnican Titan.png"
 			}
 		},
 		{
@@ -35,9 +35,9 @@
 			"rarity": "cube",
 			"mana_cost": "{3}{G}{G}",
 			"type": "Enchantment — Aura",
-			"collector_number": "103",
+			"collector_number": "151",
 			"image_uris": {
-				"en": "https://Flareporeon.github.io/sets/ATR-files/img/103_Earthen Surge.png"
+				"en": "https://Flareporeon.github.io/sets/ATR-files/img/151_Earthen Surge.png"
 			}
 		},
 		{
@@ -45,19 +45,19 @@
 			"rarity": "cube",
 			"mana_cost": "{2}{B}",
 			"type": "Creature — Horror",
-			"collector_number": "62",
+			"collector_number": "94",
 			"image_uris": {
-				"en": "https://Flareporeon.github.io/sets/ATR-files/img/62_It That Approaches.png"
+				"en": "https://Flareporeon.github.io/sets/ATR-files/img/94_It That Approaches.png"
 			}
 		},
 		{
 			"name": "Barbed Devil",
 			"rarity": "cube",
 			"mana_cost": "{B}{R}",
-			"type": "Creature — Devil",
-			"collector_number": "127",
+			"type": "Creature — Devil Warrior",
+			"collector_number": "183",
 			"image_uris": {
-				"en": "https://Flareporeon.github.io/sets/ATR-files/img/127_Barbed Devil.png"
+				"en": "https://Flareporeon.github.io/sets/ATR-files/img/183_Barbed Devil.png"
 			}
 		},
 		{
@@ -65,9 +65,9 @@
 			"rarity": "cube",
 			"mana_cost": "{1}{W}{U}",
 			"type": "Legendary Creature — Bird Ranger",
-			"collector_number": "144",
+			"collector_number": "203",
 			"image_uris": {
-				"en": "https://Flareporeon.github.io/sets/ATR-files/img/144_Jynn, Protector of the Nest.png"
+				"en": "https://Flareporeon.github.io/sets/ATR-files/img/203_Jynn, Protector of the Nest.png"
 			}
 		},
 		{
@@ -75,9 +75,9 @@
 			"rarity": "cube",
 			"mana_cost": "{2}{R}",
 			"type": "Creature — Cat Berserker",
-			"collector_number": "97",
+			"collector_number": "140",
 			"image_uris": {
-				"en": "https://Flareporeon.github.io/sets/ATR-files/img/97_Rugged Tigress.png"
+				"en": "https://Flareporeon.github.io/sets/ATR-files/img/140_Rugged Tigress.png"
 			}
 		},
 		{
@@ -85,9 +85,9 @@
 			"rarity": "cube",
 			"mana_cost": "{6}",
 			"type": "Artifact Creature — Construct",
-			"collector_number": "173",
+			"collector_number": "241",
 			"image_uris": {
-				"en": "https://Flareporeon.github.io/sets/ATR-files/img/173_Darksteel's Ambition.png"
+				"en": "https://Flareporeon.github.io/sets/ATR-files/img/241_Darksteel's Ambition.png"
 			}
 		},
 		{
@@ -95,9 +95,9 @@
 			"rarity": "cube",
 			"mana_cost": "{2}{G}",
 			"type": "Creature — Elf Ranger",
-			"collector_number": "104",
+			"collector_number": "152",
 			"image_uris": {
-				"en": "https://Flareporeon.github.io/sets/ATR-files/img/104_Elvish Ranger.png"
+				"en": "https://Flareporeon.github.io/sets/ATR-files/img/152_Elvish Ranger.png"
 			}
 		},
 		{
@@ -105,9 +105,9 @@
 			"rarity": "cube",
 			"mana_cost": "{4}",
 			"type": "Legendary Artifact — Equipment",
-			"collector_number": "169",
+			"collector_number": "236",
 			"image_uris": {
-				"en": "https://Flareporeon.github.io/sets/ATR-files/img/169_The Aegis Shield.png"
+				"en": "https://Flareporeon.github.io/sets/ATR-files/img/236_The Aegis Shield.png"
 			}
 		},
 		{
@@ -115,9 +115,9 @@
 			"rarity": "cube",
 			"mana_cost": "{2}{G}",
 			"type": "Creature — Human Ranger",
-			"collector_number": "112",
+			"collector_number": "164",
 			"image_uris": {
-				"en": "https://Flareporeon.github.io/sets/ATR-files/img/112_Rathmar's Reclaimer.png"
+				"en": "https://Flareporeon.github.io/sets/ATR-files/img/164_Rathmar's Reclaimer.png"
 			}
 		},
 		{
@@ -125,9 +125,9 @@
 			"rarity": "cube",
 			"mana_cost": "{1}{B}{G}",
 			"type": "Creature — Plant Skeleton",
-			"collector_number": "129",
+			"collector_number": "185",
 			"image_uris": {
-				"en": "https://Flareporeon.github.io/sets/ATR-files/img/129_Bog-Sworn Protector.png"
+				"en": "https://Flareporeon.github.io/sets/ATR-files/img/185_Bog-Sworn Protector.png"
 			}
 		},
 		{
@@ -135,9 +135,9 @@
 			"rarity": "cube",
 			"mana_cost": "{4}{G}{G}",
 			"type": "Creature — Dinosaur",
-			"collector_number": "107",
+			"collector_number": "159",
 			"image_uris": {
-				"en": "https://Flareporeon.github.io/sets/ATR-files/img/107_Parental Dreadmaw.png"
+				"en": "https://Flareporeon.github.io/sets/ATR-files/img/159_Parental Dreadmaw.png"
 			}
 		},
 		{
@@ -145,9 +145,9 @@
 			"rarity": "cube",
 			"mana_cost": "{G}{W}",
 			"type": "Creature — Elf Advisor",
-			"collector_number": "136",
+			"collector_number": "194",
 			"image_uris": {
-				"en": "https://Flareporeon.github.io/sets/ATR-files/img/136_Elven Planner.png"
+				"en": "https://Flareporeon.github.io/sets/ATR-files/img/194_Elven Planner.png"
 			}
 		},
 		{
@@ -155,9 +155,9 @@
 			"rarity": "cube",
 			"mana_cost": "{X}{U}{B}",
 			"type": "Sorcery",
-			"collector_number": "131",
+			"collector_number": "187",
 			"image_uris": {
-				"en": "https://Flareporeon.github.io/sets/ATR-files/img/131_Brain Sprout.png"
+				"en": "https://Flareporeon.github.io/sets/ATR-files/img/187_Brain Sprout.png"
 			}
 		},
 		{
@@ -165,9 +165,9 @@
 			"rarity": "cube",
 			"mana_cost": "{2}{W}",
 			"type": "Legendary Enchantment",
-			"collector_number": "22",
+			"collector_number": "31",
 			"image_uris": {
-				"en": "https://Flareporeon.github.io/sets/ATR-files/img/22_Searching the Stories.png"
+				"en": "https://Flareporeon.github.io/sets/ATR-files/img/31_Searching the Stories.png"
 			}
 		},
 		{
@@ -175,9 +175,9 @@
 			"rarity": "cube",
 			"mana_cost": "{3}",
 			"type": "Artifact Creature — Construct",
-			"collector_number": "172",
+			"collector_number": "240",
 			"image_uris": {
-				"en": "https://Flareporeon.github.io/sets/ATR-files/img/172_Broken Mimic.png"
+				"en": "https://Flareporeon.github.io/sets/ATR-files/img/240_Broken Mimic.png"
 			}
 		},
 		{
@@ -185,9 +185,9 @@
 			"rarity": "cube",
 			"mana_cost": "{3}{U}",
 			"type": "Creature — Human Rogue",
-			"collector_number": "46",
+			"collector_number": "69",
 			"image_uris": {
-				"en": "https://Flareporeon.github.io/sets/ATR-files/img/46_Sneaky Thief.png"
+				"en": "https://Flareporeon.github.io/sets/ATR-files/img/69_Sneaky Thief.png"
 			}
 		},
 		{
@@ -195,9 +195,9 @@
 			"rarity": "cube",
 			"mana_cost": "{1}{B}",
 			"type": "Creature — Orc Druid",
-			"collector_number": "69",
+			"collector_number": "101",
 			"image_uris": {
-				"en": "https://Flareporeon.github.io/sets/ATR-files/img/69_Orc Gourmand.png"
+				"en": "https://Flareporeon.github.io/sets/ATR-files/img/101_Orc Gourmand.png"
 			}
 		},
 		{
@@ -205,9 +205,9 @@
 			"rarity": "cube",
 			"mana_cost": "{4}{B}{B}",
 			"type": "Creature — Demon Horror",
-			"collector_number": "56",
+			"collector_number": "83",
 			"image_uris": {
-				"en": "https://Flareporeon.github.io/sets/ATR-files/img/56_Demon of the Ritual.png"
+				"en": "https://Flareporeon.github.io/sets/ATR-files/img/83_Demon of the Ritual.png"
 			}
 		},
 		{
@@ -215,9 +215,9 @@
 			"rarity": "cube",
 			"mana_cost": "{2}",
 			"type": "Artifact",
-			"collector_number": "176",
+			"collector_number": "247",
 			"image_uris": {
-				"en": "https://Flareporeon.github.io/sets/ATR-files/img/176_Pavel's Talisman.png"
+				"en": "https://Flareporeon.github.io/sets/ATR-files/img/247_Pavel's Talisman.png"
 			}
 		},
 		{
@@ -225,9 +225,9 @@
 			"rarity": "cube",
 			"mana_cost": "{R}{R}",
 			"type": "Instant",
-			"collector_number": "79",
+			"collector_number": "117",
 			"image_uris": {
-				"en": "https://Flareporeon.github.io/sets/ATR-files/img/79_Chandra's Bolt.png"
+				"en": "https://Flareporeon.github.io/sets/ATR-files/img/117_Chandra's Bolt.png"
 			}
 		},
 		{
@@ -235,9 +235,9 @@
 			"rarity": "cube",
 			"mana_cost": "{1}{U}{U}",
 			"type": "Enchantment",
-			"collector_number": "47",
+			"collector_number": "71",
 			"image_uris": {
-				"en": "https://Flareporeon.github.io/sets/ATR-files/img/47_What May Come.png"
+				"en": "https://Flareporeon.github.io/sets/ATR-files/img/71_What May Come.png"
 			}
 		},
 		{
@@ -245,9 +245,9 @@
 			"rarity": "cube",
 			"mana_cost": "{3}{U}",
 			"type": "Creature — Horror",
-			"collector_number": "37",
+			"collector_number": "54",
 			"image_uris": {
-				"en": "https://Flareporeon.github.io/sets/ATR-files/img/37_It That Watches.png"
+				"en": "https://Flareporeon.github.io/sets/ATR-files/img/54_It That Watches.png"
 			}
 		},
 		{
@@ -255,19 +255,19 @@
 			"rarity": "cube",
 			"mana_cost": "{2}{R}{W}",
 			"type": "Creature — Human Knight",
-			"collector_number": "143",
+			"collector_number": "202",
 			"image_uris": {
-				"en": "https://Flareporeon.github.io/sets/ATR-files/img/143_Heroic Knight.png"
+				"en": "https://Flareporeon.github.io/sets/ATR-files/img/202_Heroic Knight.png"
 			}
 		},
 		{
 			"name": "Charged Dreadmaw",
 			"rarity": "cube",
 			"mana_cost": "{2}{G}{G}",
-			"type": "Creature — Dinosaur",
-			"collector_number": "102",
+			"type": "Enchantment Creature — Dinosaur",
+			"collector_number": "148",
 			"image_uris": {
-				"en": "https://Flareporeon.github.io/sets/ATR-files/img/102_Charged Dreadmaw.png"
+				"en": "https://Flareporeon.github.io/sets/ATR-files/img/148_Charged Dreadmaw.png"
 			}
 		},
 		{
@@ -275,9 +275,9 @@
 			"rarity": "cube",
 			"mana_cost": "{3}{W}{W}",
 			"type": "Legendary Creature — Spirit",
-			"collector_number": "26",
+			"collector_number": "38",
 			"image_uris": {
-				"en": "https://Flareporeon.github.io/sets/ATR-files/img/26_Xyn, Phasing Elite.png"
+				"en": "https://Flareporeon.github.io/sets/ATR-files/img/38_Xyn, Phasing Elite.png"
 			}
 		},
 		{
@@ -285,9 +285,9 @@
 			"rarity": "cube",
 			"mana_cost": "{1}{G}",
 			"type": "Sorcery",
-			"collector_number": "118",
+			"collector_number": "170",
 			"image_uris": {
-				"en": "https://Flareporeon.github.io/sets/ATR-files/img/118_Streetside Brawl.png"
+				"en": "https://Flareporeon.github.io/sets/ATR-files/img/170_Streetside Brawl.png"
 			}
 		},
 		{
@@ -295,9 +295,9 @@
 			"rarity": "cube",
 			"mana_cost": "{2}{W}{W}",
 			"type": "Artifact",
-			"collector_number": "5",
+			"collector_number": "8",
 			"image_uris": {
-				"en": "https://Flareporeon.github.io/sets/ATR-files/img/5_Capture Ball.png"
+				"en": "https://Flareporeon.github.io/sets/ATR-files/img/8_Capture Ball.png"
 			}
 		},
 		{
@@ -305,9 +305,9 @@
 			"rarity": "cube",
 			"mana_cost": "{2}{B}{B}",
 			"type": "Instant",
-			"collector_number": "64",
+			"collector_number": "96",
 			"image_uris": {
-				"en": "https://Flareporeon.github.io/sets/ATR-files/img/64_Knowledge in Death.png"
+				"en": "https://Flareporeon.github.io/sets/ATR-files/img/96_Knowledge in Death.png"
 			}
 		},
 		{
@@ -315,9 +315,9 @@
 			"rarity": "cube",
 			"mana_cost": "{1}{W}{U}",
 			"type": "Instant",
-			"collector_number": "140",
+			"collector_number": "199",
 			"image_uris": {
-				"en": "https://Flareporeon.github.io/sets/ATR-files/img/140_Frozen Over.png"
+				"en": "https://Flareporeon.github.io/sets/ATR-files/img/199_Frozen Over.png"
 			}
 		},
 		{
@@ -325,9 +325,9 @@
 			"rarity": "cube",
 			"mana_cost": "{1}{G}",
 			"type": "Creature — Sliver",
-			"collector_number": "120",
+			"collector_number": "174",
 			"image_uris": {
-				"en": "https://Flareporeon.github.io/sets/ATR-files/img/120_Treebound Sliver.png"
+				"en": "https://Flareporeon.github.io/sets/ATR-files/img/174_Treebound Sliver.png"
 			}
 		},
 		{
@@ -335,9 +335,9 @@
 			"rarity": "cube",
 			"mana_cost": "{6}{R}{R}",
 			"type": "Sorcery",
-			"collector_number": "85",
+			"collector_number": "123",
 			"image_uris": {
-				"en": "https://Flareporeon.github.io/sets/ATR-files/img/85_Fireburst.png"
+				"en": "https://Flareporeon.github.io/sets/ATR-files/img/123_Fireburst.png"
 			}
 		},
 		{
@@ -345,9 +345,9 @@
 			"rarity": "cube",
 			"mana_cost": "{2}{B}{B}",
 			"type": "Creature — Human Assassin",
-			"collector_number": "66",
+			"collector_number": "98",
 			"image_uris": {
-				"en": "https://Flareporeon.github.io/sets/ATR-files/img/66_Marauding Killer.png"
+				"en": "https://Flareporeon.github.io/sets/ATR-files/img/98_Marauding Killer.png"
 			}
 		},
 		{
@@ -355,9 +355,9 @@
 			"rarity": "cube",
 			"mana_cost": "{2}{U}{U}",
 			"type": "Instant",
-			"collector_number": "31",
+			"collector_number": "47",
 			"image_uris": {
-				"en": "https://Flareporeon.github.io/sets/ATR-files/img/31_Flicker Strike.png"
+				"en": "https://Flareporeon.github.io/sets/ATR-files/img/47_Flicker Strike.png"
 			}
 		},
 		{
@@ -365,9 +365,9 @@
 			"rarity": "cube",
 			"mana_cost": "{1}{W}",
 			"type": "Enchantment",
-			"collector_number": "13",
+			"collector_number": "18",
 			"image_uris": {
-				"en": "https://Flareporeon.github.io/sets/ATR-files/img/13_Inspiring Verse.png"
+				"en": "https://Flareporeon.github.io/sets/ATR-files/img/18_Inspiring Verse.png"
 			}
 		},
 		{
@@ -375,9 +375,9 @@
 			"rarity": "cube",
 			"mana_cost": "{2}{B}",
 			"type": "Enchantment",
-			"collector_number": "65",
+			"collector_number": "97",
 			"image_uris": {
-				"en": "https://Flareporeon.github.io/sets/ATR-files/img/65_Lurking Devout.png"
+				"en": "https://Flareporeon.github.io/sets/ATR-files/img/97_Lurking Devout.png"
 			}
 		},
 		{
@@ -385,9 +385,9 @@
 			"rarity": "cube",
 			"mana_cost": "",
 			"type": "Land",
-			"collector_number": "181",
+			"collector_number": "263",
 			"image_uris": {
-				"en": "https://Flareporeon.github.io/sets/ATR-files/img/181_Thran Factory.png"
+				"en": "https://Flareporeon.github.io/sets/ATR-files/img/263_Thran Factory.png"
 			}
 		},
 		{
@@ -395,9 +395,9 @@
 			"rarity": "cube",
 			"mana_cost": "{1}{U}",
 			"type": "Instant",
-			"collector_number": "36",
+			"collector_number": "53",
 			"image_uris": {
-				"en": "https://Flareporeon.github.io/sets/ATR-files/img/36_Ice Block.png"
+				"en": "https://Flareporeon.github.io/sets/ATR-files/img/53_Ice Block.png"
 			}
 		},
 		{
@@ -405,9 +405,9 @@
 			"rarity": "cube",
 			"mana_cost": "{3}{B}",
 			"type": "Creature — Elf Druid",
-			"collector_number": "51",
+			"collector_number": "77",
 			"image_uris": {
-				"en": "https://Flareporeon.github.io/sets/ATR-files/img/51_Bringer of Death.png"
+				"en": "https://Flareporeon.github.io/sets/ATR-files/img/77_Bringer of Death.png"
 			}
 		},
 		{
@@ -415,9 +415,9 @@
 			"rarity": "cube",
 			"mana_cost": "{W}{B}",
 			"type": "Enchantment",
-			"collector_number": "138",
+			"collector_number": "197",
 			"image_uris": {
-				"en": "https://Flareporeon.github.io/sets/ATR-files/img/138_A Fleeting Life.png"
+				"en": "https://Flareporeon.github.io/sets/ATR-files/img/197_A Fleeting Life.png"
 			}
 		},
 		{
@@ -425,9 +425,9 @@
 			"rarity": "cube",
 			"mana_cost": "{3}{R}",
 			"type": "Creature — Goblin Scout",
-			"collector_number": "87",
+			"collector_number": "126",
 			"image_uris": {
-				"en": "https://Flareporeon.github.io/sets/ATR-files/img/87_Goblin Wayfinder.png"
+				"en": "https://Flareporeon.github.io/sets/ATR-files/img/126_Goblin Wayfinder.png"
 			}
 		},
 		{
@@ -435,9 +435,9 @@
 			"rarity": "cube",
 			"mana_cost": "{1}{R}",
 			"type": "Instant",
-			"collector_number": "80",
+			"collector_number": "118",
 			"image_uris": {
-				"en": "https://Flareporeon.github.io/sets/ATR-files/img/80_Coinshot.png"
+				"en": "https://Flareporeon.github.io/sets/ATR-files/img/118_Coinshot.png"
 			}
 		},
 		{
@@ -445,9 +445,9 @@
 			"rarity": "cube",
 			"mana_cost": "{1}{W}",
 			"type": "Instant",
-			"collector_number": "18",
+			"collector_number": "25",
 			"image_uris": {
-				"en": "https://Flareporeon.github.io/sets/ATR-files/img/18_Othrenn's Protection.png"
+				"en": "https://Flareporeon.github.io/sets/ATR-files/img/25_Othrenn's Protection.png"
 			}
 		},
 		{
@@ -455,9 +455,9 @@
 			"rarity": "cube",
 			"mana_cost": "{4}{B}{G}",
 			"type": "Creature — Zombie Druid",
-			"collector_number": "141",
+			"collector_number": "200",
 			"image_uris": {
-				"en": "https://Flareporeon.github.io/sets/ATR-files/img/141_Gravetender.png"
+				"en": "https://Flareporeon.github.io/sets/ATR-files/img/200_Gravetender.png"
 			}
 		},
 		{
@@ -465,9 +465,9 @@
 			"rarity": "cube",
 			"mana_cost": "{2}{U}{B}",
 			"type": "Creature — Mouse Rogue",
-			"collector_number": "158",
+			"collector_number": "221",
 			"image_uris": {
-				"en": "https://Flareporeon.github.io/sets/ATR-files/img/158_Thieving Rodent.png"
+				"en": "https://Flareporeon.github.io/sets/ATR-files/img/221_Thieving Rodent.png"
 			}
 		},
 		{
@@ -475,9 +475,9 @@
 			"rarity": "cube",
 			"mana_cost": "{2}{R}",
 			"type": "Creature — Vampire Warrior",
-			"collector_number": "100",
+			"collector_number": "144",
 			"image_uris": {
-				"en": "https://Flareporeon.github.io/sets/ATR-files/img/100_Voldaren Striker.png"
+				"en": "https://Flareporeon.github.io/sets/ATR-files/img/144_Voldaren Striker.png"
 			}
 		},
 		{
@@ -485,9 +485,9 @@
 			"rarity": "cube",
 			"mana_cost": "{2}{G}",
 			"type": "Creature — Human Druid",
-			"collector_number": "124",
+			"collector_number": "178",
 			"image_uris": {
-				"en": "https://Flareporeon.github.io/sets/ATR-files/img/124_Wildgrowth Adept.png"
+				"en": "https://Flareporeon.github.io/sets/ATR-files/img/178_Wildgrowth Adept.png"
 			}
 		},
 		{
@@ -495,9 +495,9 @@
 			"rarity": "cube",
 			"mana_cost": "{4}{B}{B}",
 			"type": "Creature — Skeleton Wizard",
-			"collector_number": "72",
+			"collector_number": "104",
 			"image_uris": {
-				"en": "https://Flareporeon.github.io/sets/ATR-files/img/72_Reaper of Death.png"
+				"en": "https://Flareporeon.github.io/sets/ATR-files/img/104_Reaper of Death.png"
 			}
 		},
 		{
@@ -505,9 +505,9 @@
 			"rarity": "cube",
 			"mana_cost": "{1}{R}{W}",
 			"type": "Creature — Human Soldier",
-			"collector_number": "128",
+			"collector_number": "184",
 			"image_uris": {
-				"en": "https://Flareporeon.github.io/sets/ATR-files/img/128_Blade Dancer.png"
+				"en": "https://Flareporeon.github.io/sets/ATR-files/img/184_Blade Dancer.png"
 			}
 		},
 		{
@@ -515,9 +515,9 @@
 			"rarity": "cube",
 			"mana_cost": "{1}{G}{G}",
 			"type": "Creature — Boar",
-			"collector_number": "121",
+			"collector_number": "175",
 			"image_uris": {
-				"en": "https://Flareporeon.github.io/sets/ATR-files/img/121_Truffle Hunter.png"
+				"en": "https://Flareporeon.github.io/sets/ATR-files/img/175_Truffle Hunter.png"
 			}
 		},
 		{
@@ -525,9 +525,9 @@
 			"rarity": "cube",
 			"mana_cost": "{4}{R}",
 			"type": "Creature — Goblin",
-			"collector_number": "98",
+			"collector_number": "141",
 			"image_uris": {
-				"en": "https://Flareporeon.github.io/sets/ATR-files/img/98_Swarming Goblin.png"
+				"en": "https://Flareporeon.github.io/sets/ATR-files/img/141_Swarming Goblin.png"
 			}
 		},
 		{
@@ -535,9 +535,9 @@
 			"rarity": "cube",
 			"mana_cost": "{2}{U}",
 			"type": "Creature — Rabbit",
-			"collector_number": "38",
+			"collector_number": "55",
 			"image_uris": {
-				"en": "https://Flareporeon.github.io/sets/ATR-files/img/38_Master Hopper.png"
+				"en": "https://Flareporeon.github.io/sets/ATR-files/img/55_Master Hopper.png"
 			}
 		},
 		{
@@ -545,9 +545,9 @@
 			"rarity": "cube",
 			"mana_cost": "{2}{U}{U}{U}",
 			"type": "Sorcery",
-			"collector_number": "39",
+			"collector_number": "56",
 			"image_uris": {
-				"en": "https://Flareporeon.github.io/sets/ATR-files/img/39_Meditation of Thassa.png"
+				"en": "https://Flareporeon.github.io/sets/ATR-files/img/56_Meditation of Thassa.png"
 			}
 		},
 		{
@@ -555,9 +555,9 @@
 			"rarity": "cube",
 			"mana_cost": "{R}{R}",
 			"type": "Sorcery",
-			"collector_number": "84",
+			"collector_number": "122",
 			"image_uris": {
-				"en": "https://Flareporeon.github.io/sets/ATR-files/img/84_Final Gambit.png"
+				"en": "https://Flareporeon.github.io/sets/ATR-files/img/122_Final Gambit.png"
 			}
 		},
 		{
@@ -565,9 +565,9 @@
 			"rarity": "cube",
 			"mana_cost": "{3}{U}{U}",
 			"type": "Artifact — Equipment",
-			"collector_number": "34",
+			"collector_number": "50",
 			"image_uris": {
-				"en": "https://Flareporeon.github.io/sets/ATR-files/img/34_Fourth Player's Key.png"
+				"en": "https://Flareporeon.github.io/sets/ATR-files/img/50_Fourth Player's Key.png"
 			}
 		},
 		{
@@ -575,9 +575,9 @@
 			"rarity": "cube",
 			"mana_cost": "{3}{W}",
 			"type": "Artifact Creature — Construct",
-			"collector_number": "17",
+			"collector_number": "23",
 			"image_uris": {
-				"en": "https://Flareporeon.github.io/sets/ATR-files/img/17_Moondrop Construct.png"
+				"en": "https://Flareporeon.github.io/sets/ATR-files/img/23_Moondrop Construct.png"
 			}
 		},
 		{
@@ -585,9 +585,9 @@
 			"rarity": "cube",
 			"mana_cost": "{X}",
 			"type": "Artifact Creature — Construct",
-			"collector_number": "170",
+			"collector_number": "237",
 			"image_uris": {
-				"en": "https://Flareporeon.github.io/sets/ATR-files/img/170_Arcbound Prism.png"
+				"en": "https://Flareporeon.github.io/sets/ATR-files/img/237_Arcbound Prism.png"
 			}
 		},
 		{
@@ -595,9 +595,9 @@
 			"rarity": "cube",
 			"mana_cost": "{X}",
 			"type": "Artifact",
-			"collector_number": "178",
+			"collector_number": "250",
 			"image_uris": {
-				"en": "https://Flareporeon.github.io/sets/ATR-files/img/178_Solar Plant.png"
+				"en": "https://Flareporeon.github.io/sets/ATR-files/img/250_Solar Plant.png"
 			}
 		},
 		{
@@ -605,9 +605,9 @@
 			"rarity": "cube",
 			"mana_cost": "{3}{B}{B}",
 			"type": "Creature — Spirit Samurai",
-			"collector_number": "68",
+			"collector_number": "100",
 			"image_uris": {
-				"en": "https://Flareporeon.github.io/sets/ATR-files/img/68_Oni of the Blade.png"
+				"en": "https://Flareporeon.github.io/sets/ATR-files/img/100_Oni of the Blade.png"
 			}
 		},
 		{
@@ -615,9 +615,9 @@
 			"rarity": "cube",
 			"mana_cost": "{3}{W}",
 			"type": "Creature — Human Cleric",
-			"collector_number": "24",
+			"collector_number": "34",
 			"image_uris": {
-				"en": "https://Flareporeon.github.io/sets/ATR-files/img/24_Spirited Devout.png"
+				"en": "https://Flareporeon.github.io/sets/ATR-files/img/34_Spirited Devout.png"
 			}
 		},
 		{
@@ -625,9 +625,9 @@
 			"rarity": "cube",
 			"mana_cost": "{1}{W}",
 			"type": "Instant",
-			"collector_number": "19",
+			"collector_number": "26",
 			"image_uris": {
-				"en": "https://Flareporeon.github.io/sets/ATR-files/img/19_Path of Stars.png"
+				"en": "https://Flareporeon.github.io/sets/ATR-files/img/26_Path of Stars.png"
 			}
 		},
 		{
@@ -635,9 +635,9 @@
 			"rarity": "cube",
 			"mana_cost": "{1}{U}",
 			"type": "Creature — Shapeshifter Ninja",
-			"collector_number": "42",
+			"collector_number": "59",
 			"image_uris": {
-				"en": "https://Flareporeon.github.io/sets/ATR-files/img/42_Ninja of the Hidden Wind.png"
+				"en": "https://Flareporeon.github.io/sets/ATR-files/img/59_Ninja of the Hidden Wind.png"
 			}
 		},
 		{
@@ -645,9 +645,9 @@
 			"rarity": "cube",
 			"mana_cost": "{5}{G}{G}",
 			"type": "Creature — Hydra",
-			"collector_number": "105",
+			"collector_number": "156",
 			"image_uris": {
-				"en": "https://Flareporeon.github.io/sets/ATR-files/img/105_Hydra of the Devouring.png"
+				"en": "https://Flareporeon.github.io/sets/ATR-files/img/156_Hydra of the Devouring.png"
 			}
 		},
 		{
@@ -655,9 +655,9 @@
 			"rarity": "cube",
 			"mana_cost": "{1}{W}",
 			"type": "Creature — Plant",
-			"collector_number": "21",
+			"collector_number": "30",
 			"image_uris": {
-				"en": "https://Flareporeon.github.io/sets/ATR-files/img/21_Sakura Blossom.png"
+				"en": "https://Flareporeon.github.io/sets/ATR-files/img/30_Sakura Blossom.png"
 			}
 		},
 		{
@@ -665,9 +665,9 @@
 			"rarity": "cube",
 			"mana_cost": "{5}{W}{W}",
 			"type": "Enchantment",
-			"collector_number": "8",
+			"collector_number": "13",
 			"image_uris": {
-				"en": "https://Flareporeon.github.io/sets/ATR-files/img/8_Endless Ranks of the Living.png"
+				"en": "https://Flareporeon.github.io/sets/ATR-files/img/13_Endless Ranks of the Living.png"
 			}
 		},
 		{
@@ -675,9 +675,9 @@
 			"rarity": "cube",
 			"mana_cost": "{2}{G}{G}{U}",
 			"type": "Creature — Human Soldier",
-			"collector_number": "135",
+			"collector_number": "193",
 			"image_uris": {
-				"en": "https://Flareporeon.github.io/sets/ATR-files/img/135_Efficient Fisherman.png"
+				"en": "https://Flareporeon.github.io/sets/ATR-files/img/193_Efficient Fisherman.png"
 			}
 		},
 		{
@@ -685,9 +685,9 @@
 			"rarity": "cube",
 			"mana_cost": "{5}{G}{W}",
 			"type": "Sorcery",
-			"collector_number": "149",
+			"collector_number": "211",
 			"image_uris": {
-				"en": "https://Flareporeon.github.io/sets/ATR-files/img/149_Ranger's Gathering.png"
+				"en": "https://Flareporeon.github.io/sets/ATR-files/img/211_Ranger's Gathering.png"
 			}
 		},
 		{
@@ -695,9 +695,9 @@
 			"rarity": "cube",
 			"mana_cost": "{4}",
 			"type": "Legendary Artifact",
-			"collector_number": "174",
+			"collector_number": "242",
 			"image_uris": {
-				"en": "https://Flareporeon.github.io/sets/ATR-files/img/174_The False Grail.png"
+				"en": "https://Flareporeon.github.io/sets/ATR-files/img/242_The False Grail.png"
 			}
 		},
 		{
@@ -705,9 +705,9 @@
 			"rarity": "cube",
 			"mana_cost": "{3}{U}{U}",
 			"type": "Artifact",
-			"collector_number": "30",
+			"collector_number": "45",
 			"image_uris": {
-				"en": "https://Flareporeon.github.io/sets/ATR-files/img/30_Crystal of Refraction.png"
+				"en": "https://Flareporeon.github.io/sets/ATR-files/img/45_Crystal of Refraction.png"
 			}
 		},
 		{
@@ -715,9 +715,9 @@
 			"rarity": "cube",
 			"mana_cost": "{2}{B}{R}",
 			"type": "Creature — Demon",
-			"collector_number": "155",
+			"collector_number": "217",
 			"image_uris": {
-				"en": "https://Flareporeon.github.io/sets/ATR-files/img/155_Searcher of the Damned.png"
+				"en": "https://Flareporeon.github.io/sets/ATR-files/img/217_Searcher of the Damned.png"
 			}
 		},
 		{
@@ -725,9 +725,9 @@
 			"rarity": "cube",
 			"mana_cost": "{2}{R}{G}",
 			"type": "Creature — Centaur Warrior",
-			"collector_number": "142",
+			"collector_number": "201",
 			"image_uris": {
-				"en": "https://Flareporeon.github.io/sets/ATR-files/img/142_Guardian of the Plains.png"
+				"en": "https://Flareporeon.github.io/sets/ATR-files/img/201_Guardian of the Plains.png"
 			}
 		},
 		{
@@ -735,9 +735,9 @@
 			"rarity": "cube",
 			"mana_cost": "{1}{B}",
 			"type": "Artifact Creature — Construct Horror",
-			"collector_number": "74",
+			"collector_number": "107",
 			"image_uris": {
-				"en": "https://Flareporeon.github.io/sets/ATR-files/img/74_Spirit of the Machine.png"
+				"en": "https://Flareporeon.github.io/sets/ATR-files/img/107_Spirit of the Machine.png"
 			}
 		},
 		{
@@ -745,9 +745,9 @@
 			"rarity": "cube",
 			"mana_cost": "{3}{U}{R}",
 			"type": "Creature — Shapeshifter",
-			"collector_number": "160",
+			"collector_number": "223",
 			"image_uris": {
-				"en": "https://Flareporeon.github.io/sets/ATR-files/img/160_Thousand Year Replicant.png"
+				"en": "https://Flareporeon.github.io/sets/ATR-files/img/223_Thousand Year Replicant.png"
 			}
 		},
 		{
@@ -755,9 +755,9 @@
 			"rarity": "cube",
 			"mana_cost": "{3}",
 			"type": "Artifact — Equipment",
-			"collector_number": "179",
+			"collector_number": "251",
 			"image_uris": {
-				"en": "https://Flareporeon.github.io/sets/ATR-files/img/179_Unassuming Tuxedo.png"
+				"en": "https://Flareporeon.github.io/sets/ATR-files/img/251_Unassuming Tuxedo.png"
 			}
 		},
 		{
@@ -765,9 +765,9 @@
 			"rarity": "cube",
 			"mana_cost": "{4}{R}{G}",
 			"type": "Creature — Human Ally",
-			"collector_number": "146",
+			"collector_number": "206",
 			"image_uris": {
-				"en": "https://Flareporeon.github.io/sets/ATR-files/img/146_Masked of Duskmourn.png"
+				"en": "https://Flareporeon.github.io/sets/ATR-files/img/206_Masked of Duskmourn.png"
 			}
 		},
 		{
@@ -775,9 +775,9 @@
 			"rarity": "cube",
 			"mana_cost": "{1}{R}",
 			"type": "Creature — Human Rogue",
-			"collector_number": "95",
+			"collector_number": "138",
 			"image_uris": {
-				"en": "https://Flareporeon.github.io/sets/ATR-files/img/95_Rogue Opportunist.png"
+				"en": "https://Flareporeon.github.io/sets/ATR-files/img/138_Rogue Opportunist.png"
 			}
 		},
 		{
@@ -785,9 +785,9 @@
 			"rarity": "cube",
 			"mana_cost": "{2}{G}{G}",
 			"type": "Sorcery",
-			"collector_number": "168",
+			"collector_number": "235",
 			"image_uris": {
-				"en": "https://Flareporeon.github.io/sets/ATR-files/img/168_Growth.png"
+				"en": "https://Flareporeon.github.io/sets/ATR-files/img/235_Growth.png"
 			}
 		},
 		{
@@ -795,9 +795,9 @@
 			"rarity": "cube",
 			"mana_cost": "{2}{B}{B}",
 			"type": "Creature — Spellshaper",
-			"collector_number": "67",
+			"collector_number": "99",
 			"image_uris": {
-				"en": "https://Flareporeon.github.io/sets/ATR-files/img/67_Moonlight Merchant.png"
+				"en": "https://Flareporeon.github.io/sets/ATR-files/img/99_Moonlight Merchant.png"
 			}
 		},
 		{
@@ -805,9 +805,9 @@
 			"rarity": "cube",
 			"mana_cost": "{5}{R}{R}",
 			"type": "Creature — Dragon",
-			"collector_number": "82",
+			"collector_number": "120",
 			"image_uris": {
-				"en": "https://Flareporeon.github.io/sets/ATR-files/img/82_Dragon of the Dawn.png"
+				"en": "https://Flareporeon.github.io/sets/ATR-files/img/120_Dragon of the Dawn.png"
 			}
 		},
 		{
@@ -815,9 +815,9 @@
 			"rarity": "cube",
 			"mana_cost": "{1}{WU}{WU}",
 			"type": "Creature — Spirit Noble",
-			"collector_number": "164",
+			"collector_number": "229",
 			"image_uris": {
-				"en": "https://Flareporeon.github.io/sets/ATR-files/img/164_Friend of the Forest.png"
+				"en": "https://Flareporeon.github.io/sets/ATR-files/img/229_Friend of the Forest.png"
 			}
 		},
 		{
@@ -825,9 +825,9 @@
 			"rarity": "cube",
 			"mana_cost": "{1}{W}",
 			"type": "Instant",
-			"collector_number": "25",
+			"collector_number": "35",
 			"image_uris": {
-				"en": "https://Flareporeon.github.io/sets/ATR-files/img/25_Temporary Reprieve.png"
+				"en": "https://Flareporeon.github.io/sets/ATR-files/img/35_Temporary Reprieve.png"
 			}
 		},
 		{
@@ -835,9 +835,9 @@
 			"rarity": "cube",
 			"mana_cost": "{1}{B}",
 			"type": "Sorcery",
-			"collector_number": "61",
+			"collector_number": "93",
 			"image_uris": {
-				"en": "https://Flareporeon.github.io/sets/ATR-files/img/61_Gaze into Eternity.png"
+				"en": "https://Flareporeon.github.io/sets/ATR-files/img/93_Gaze into Eternity.png"
 			}
 		},
 		{
@@ -845,9 +845,9 @@
 			"rarity": "cube",
 			"mana_cost": "{2}{W}",
 			"type": "Creature — Phyrexian Ally",
-			"collector_number": "20",
+			"collector_number": "27",
 			"image_uris": {
-				"en": "https://Flareporeon.github.io/sets/ATR-files/img/20_Phyrexian Thinker.png"
+				"en": "https://Flareporeon.github.io/sets/ATR-files/img/27_Phyrexian Thinker.png"
 			}
 		},
 		{
@@ -855,9 +855,9 @@
 			"rarity": "cube",
 			"mana_cost": "{1}{W}{B}",
 			"type": "Instant",
-			"collector_number": "152",
+			"collector_number": "214",
 			"image_uris": {
-				"en": "https://Flareporeon.github.io/sets/ATR-files/img/152_Return to Spirit.png"
+				"en": "https://Flareporeon.github.io/sets/ATR-files/img/214_Return to Spirit.png"
 			}
 		},
 		{
@@ -865,9 +865,9 @@
 			"rarity": "cube",
 			"mana_cost": "{2}{U}",
 			"type": "Instant — Lesson",
-			"collector_number": "29",
+			"collector_number": "44",
 			"image_uris": {
-				"en": "https://Flareporeon.github.io/sets/ATR-files/img/29_Chi Block.png"
+				"en": "https://Flareporeon.github.io/sets/ATR-files/img/44_Chi Block.png"
 			}
 		},
 		{
@@ -875,9 +875,9 @@
 			"rarity": "cube",
 			"mana_cost": "{2}{R}",
 			"type": "Instant",
-			"collector_number": "77",
+			"collector_number": "113",
 			"image_uris": {
-				"en": "https://Flareporeon.github.io/sets/ATR-files/img/77_Arcing Blaze.png"
+				"en": "https://Flareporeon.github.io/sets/ATR-files/img/113_Arcing Blaze.png"
 			}
 		},
 		{
@@ -885,9 +885,9 @@
 			"rarity": "cube",
 			"mana_cost": "{2}{G}{G}",
 			"type": "Creature — Fungus Shaman",
-			"collector_number": "117",
+			"collector_number": "169",
 			"image_uris": {
-				"en": "https://Flareporeon.github.io/sets/ATR-files/img/117_Spore Shaman.png"
+				"en": "https://Flareporeon.github.io/sets/ATR-files/img/169_Spore Shaman.png"
 			}
 		},
 		{
@@ -895,9 +895,9 @@
 			"rarity": "cube",
 			"mana_cost": "{2}{W}{W}",
 			"type": "Creature — Human Ally Soldier",
-			"collector_number": "23",
+			"collector_number": "32",
 			"image_uris": {
-				"en": "https://Flareporeon.github.io/sets/ATR-files/img/23_Shieldbearer's Guide.png"
+				"en": "https://Flareporeon.github.io/sets/ATR-files/img/32_Shieldbearer's Guide.png"
 			}
 		},
 		{
@@ -905,9 +905,9 @@
 			"rarity": "cube",
 			"mana_cost": "{1}{R}",
 			"type": "Enchantment — Aura",
-			"collector_number": "76",
+			"collector_number": "112",
 			"image_uris": {
-				"en": "https://Flareporeon.github.io/sets/ATR-files/img/76_Arcanum Boots.png"
+				"en": "https://Flareporeon.github.io/sets/ATR-files/img/112_Arcanum Boots.png"
 			}
 		},
 		{
@@ -915,9 +915,9 @@
 			"rarity": "cube",
 			"mana_cost": "{1}{G}",
 			"type": "Creature — Human Ranger",
-			"collector_number": "111",
+			"collector_number": "163",
 			"image_uris": {
-				"en": "https://Flareporeon.github.io/sets/ATR-files/img/111_Rathmari Protector.png"
+				"en": "https://Flareporeon.github.io/sets/ATR-files/img/163_Rathmari Protector.png"
 			}
 		},
 		{
@@ -925,9 +925,9 @@
 			"rarity": "cube",
 			"mana_cost": "{3}{U}",
 			"type": "Sorcery",
-			"collector_number": "40",
+			"collector_number": "57",
 			"image_uris": {
-				"en": "https://Flareporeon.github.io/sets/ATR-files/img/40_Mind's Release.png"
+				"en": "https://Flareporeon.github.io/sets/ATR-files/img/57_Mind's Release.png"
 			}
 		},
 		{
@@ -935,9 +935,9 @@
 			"rarity": "cube",
 			"mana_cost": "{2}",
 			"type": "Artifact — Fortification",
-			"collector_number": "175",
+			"collector_number": "245",
 			"image_uris": {
-				"en": "https://Flareporeon.github.io/sets/ATR-files/img/175_Lotus Planter.png"
+				"en": "https://Flareporeon.github.io/sets/ATR-files/img/245_Lotus Planter.png"
 			}
 		},
 		{
@@ -945,9 +945,9 @@
 			"rarity": "cube",
 			"mana_cost": "{2}{G}{G}",
 			"type": "Creature — Snake",
-			"collector_number": "123",
+			"collector_number": "177",
 			"image_uris": {
-				"en": "https://Flareporeon.github.io/sets/ATR-files/img/123_Venomous Copperhead.png"
+				"en": "https://Flareporeon.github.io/sets/ATR-files/img/177_Venomous Copperhead.png"
 			}
 		},
 		{
@@ -955,9 +955,9 @@
 			"rarity": "cube",
 			"mana_cost": "{3}{R}{R}",
 			"type": "Creature — Giant",
-			"collector_number": "81",
+			"collector_number": "119",
 			"image_uris": {
-				"en": "https://Flareporeon.github.io/sets/ATR-files/img/81_Distractable Giant.png"
+				"en": "https://Flareporeon.github.io/sets/ATR-files/img/119_Distractable Giant.png"
 			}
 		},
 		{
@@ -965,9 +965,9 @@
 			"rarity": "cube",
 			"mana_cost": "{2}{B}{B}",
 			"type": "Creature — Goblin Warlock",
-			"collector_number": "54",
+			"collector_number": "81",
 			"image_uris": {
-				"en": "https://Flareporeon.github.io/sets/ATR-files/img/54_Dark One's Stooge.png"
+				"en": "https://Flareporeon.github.io/sets/ATR-files/img/81_Dark One's Stooge.png"
 			}
 		},
 		{
@@ -975,9 +975,9 @@
 			"rarity": "cube",
 			"mana_cost": "{GW}{GW}",
 			"type": "Instant",
-			"collector_number": "166",
+			"collector_number": "231",
 			"image_uris": {
-				"en": "https://Flareporeon.github.io/sets/ATR-files/img/166_Public Funeral.png"
+				"en": "https://Flareporeon.github.io/sets/ATR-files/img/231_Public Funeral.png"
 			}
 		},
 		{
@@ -985,9 +985,9 @@
 			"rarity": "cube",
 			"mana_cost": "{2}{U}",
 			"type": "Creature — Shapeshifter Ooze",
-			"collector_number": "33",
+			"collector_number": "49",
 			"image_uris": {
-				"en": "https://Flareporeon.github.io/sets/ATR-files/img/33_Formtheft Amalgam.png"
+				"en": "https://Flareporeon.github.io/sets/ATR-files/img/49_Formtheft Amalgam.png"
 			}
 		},
 		{
@@ -995,9 +995,9 @@
 			"rarity": "cube",
 			"mana_cost": "{U}{R}",
 			"type": "Creature — Human Rigger",
-			"collector_number": "161",
+			"collector_number": "224",
 			"image_uris": {
-				"en": "https://Flareporeon.github.io/sets/ATR-files/img/161_Trash Heap Architect.png"
+				"en": "https://Flareporeon.github.io/sets/ATR-files/img/224_Trash Heap Architect.png"
 			}
 		},
 		{
@@ -1005,9 +1005,9 @@
 			"rarity": "cube",
 			"mana_cost": "{2}{R}{R}",
 			"type": "Creature — Dog Rogue",
-			"collector_number": "75",
+			"collector_number": "111",
 			"image_uris": {
-				"en": "https://Flareporeon.github.io/sets/ATR-files/img/75_Ainok Highroller.png"
+				"en": "https://Flareporeon.github.io/sets/ATR-files/img/111_Ainok Highroller.png"
 			}
 		},
 		{
@@ -1015,9 +1015,9 @@
 			"rarity": "cube",
 			"mana_cost": "",
 			"type": "Land — Town",
-			"collector_number": "180",
+			"collector_number": "252",
 			"image_uris": {
-				"en": "https://Flareporeon.github.io/sets/ATR-files/img/180_City of Belonging.png"
+				"en": "https://Flareporeon.github.io/sets/ATR-files/img/252_City of Belonging.png"
 			}
 		},
 		{
@@ -1025,9 +1025,9 @@
 			"rarity": "cube",
 			"mana_cost": "{2}{R}{G}",
 			"type": "Creature — Human Noble",
-			"collector_number": "147",
+			"collector_number": "207",
 			"image_uris": {
-				"en": "https://Flareporeon.github.io/sets/ATR-files/img/147_Master of the Throne.png"
+				"en": "https://Flareporeon.github.io/sets/ATR-files/img/207_Master of the Throne.png"
 			}
 		},
 		{
@@ -1035,9 +1035,9 @@
 			"rarity": "cube",
 			"mana_cost": "{2}{B}",
 			"type": "Legendary Creature — Shapeshifter Rogue Ally",
-			"collector_number": "58",
+			"collector_number": "86",
 			"image_uris": {
-				"en": "https://Flareporeon.github.io/sets/ATR-files/img/58_Dexter Iss, Friend of Thieves.png"
+				"en": "https://Flareporeon.github.io/sets/ATR-files/img/86_Dexter Iss, Friend of Thieves.png"
 			}
 		},
 		{
@@ -1045,9 +1045,9 @@
 			"rarity": "cube",
 			"mana_cost": "{1}{G}{U}",
 			"type": "Enchantment",
-			"collector_number": "134",
+			"collector_number": "192",
 			"image_uris": {
-				"en": "https://Flareporeon.github.io/sets/ATR-files/img/134_Differing Tales.png"
+				"en": "https://Flareporeon.github.io/sets/ATR-files/img/192_Differing Tales.png"
 			}
 		},
 		{
@@ -1055,9 +1055,9 @@
 			"rarity": "cube",
 			"mana_cost": "{4}{R}",
 			"type": "Creature — Human Wizard",
-			"collector_number": "90",
+			"collector_number": "132",
 			"image_uris": {
-				"en": "https://Flareporeon.github.io/sets/ATR-files/img/90_Lightning Wielder.png"
+				"en": "https://Flareporeon.github.io/sets/ATR-files/img/132_Lightning Wielder.png"
 			}
 		},
 		{
@@ -1065,9 +1065,9 @@
 			"rarity": "cube",
 			"mana_cost": "{3}{W}{W}",
 			"type": "Enchantment",
-			"collector_number": "11",
+			"collector_number": "16",
 			"image_uris": {
-				"en": "https://Flareporeon.github.io/sets/ATR-files/img/11_Guarded Storage.png"
+				"en": "https://Flareporeon.github.io/sets/ATR-files/img/16_Guarded Storage.png"
 			}
 		},
 		{
@@ -1075,9 +1075,9 @@
 			"rarity": "cube",
 			"mana_cost": "{2}{U}{B}",
 			"type": "Legendary Planeswalker — Kihona",
-			"collector_number": "145",
+			"collector_number": "204",
 			"image_uris": {
-				"en": "https://Flareporeon.github.io/sets/ATR-files/img/145_Kihona, Mistress of Masks.png"
+				"en": "https://Flareporeon.github.io/sets/ATR-files/img/204_Kihona, Mistress of Masks.png"
 			}
 		},
 		{
@@ -1085,9 +1085,9 @@
 			"rarity": "cube",
 			"mana_cost": "{1}{W}{B}",
 			"type": "Creature — Human Ally",
-			"collector_number": "139",
+			"collector_number": "198",
 			"image_uris": {
-				"en": "https://Flareporeon.github.io/sets/ATR-files/img/139_Friend of the Lost.png"
+				"en": "https://Flareporeon.github.io/sets/ATR-files/img/198_Friend of the Lost.png"
 			}
 		},
 		{
@@ -1095,9 +1095,9 @@
 			"rarity": "cube",
 			"mana_cost": "{3}{B}{B}",
 			"type": "Kindred Sorcery — Rogue",
-			"collector_number": "70",
+			"collector_number": "102",
 			"image_uris": {
-				"en": "https://Flareporeon.github.io/sets/ATR-files/img/70_Poisoning the Water Hole.png"
+				"en": "https://Flareporeon.github.io/sets/ATR-files/img/102_Poisoning the Water Hole.png"
 			}
 		},
 		{
@@ -1105,9 +1105,9 @@
 			"rarity": "cube",
 			"mana_cost": "{3}{G}",
 			"type": "Creature — Human Druid",
-			"collector_number": "106",
+			"collector_number": "158",
 			"image_uris": {
-				"en": "https://Flareporeon.github.io/sets/ATR-files/img/106_Landborn Acolyte.png"
+				"en": "https://Flareporeon.github.io/sets/ATR-files/img/158_Landborn Acolyte.png"
 			}
 		},
 		{
@@ -1115,9 +1115,9 @@
 			"rarity": "cube",
 			"mana_cost": "{2}{GU}{GU}",
 			"type": "Creature — Elemental",
-			"collector_number": "165",
+			"collector_number": "230",
 			"image_uris": {
-				"en": "https://Flareporeon.github.io/sets/ATR-files/img/165_Guardian of the Wilds.png"
+				"en": "https://Flareporeon.github.io/sets/ATR-files/img/230_Guardian of the Wilds.png"
 			}
 		},
 		{
@@ -1125,9 +1125,9 @@
 			"rarity": "cube",
 			"mana_cost": "{2}{U}",
 			"type": "Creature — Faerie",
-			"collector_number": "41",
+			"collector_number": "58",
 			"image_uris": {
-				"en": "https://Flareporeon.github.io/sets/ATR-files/img/41_Mischievous Fae.png"
+				"en": "https://Flareporeon.github.io/sets/ATR-files/img/58_Mischievous Fae.png"
 			}
 		},
 		{
@@ -1135,9 +1135,9 @@
 			"rarity": "cube",
 			"mana_cost": "{2}{R}",
 			"type": "Creature — Vamipre Warrior",
-			"collector_number": "78",
+			"collector_number": "116",
 			"image_uris": {
-				"en": "https://Flareporeon.github.io/sets/ATR-files/img/78_Bloodthirsty Devourer.png"
+				"en": "https://Flareporeon.github.io/sets/ATR-files/img/116_Bloodthirsty Devourer.png"
 			}
 		},
 		{
@@ -1145,9 +1145,9 @@
 			"rarity": "cube",
 			"mana_cost": "{3}{W}",
 			"type": "Creature — Kor Ally",
-			"collector_number": "15",
+			"collector_number": "21",
 			"image_uris": {
-				"en": "https://Flareporeon.github.io/sets/ATR-files/img/15_Kor Slingcaster.png"
+				"en": "https://Flareporeon.github.io/sets/ATR-files/img/21_Kor Slingcaster.png"
 			}
 		},
 		{
@@ -1155,9 +1155,9 @@
 			"rarity": "cube",
 			"mana_cost": "{2}{U}",
 			"type": "Sorcery",
-			"collector_number": "45",
+			"collector_number": "67",
 			"image_uris": {
-				"en": "https://Flareporeon.github.io/sets/ATR-files/img/45_Seeking the Leylines.png"
+				"en": "https://Flareporeon.github.io/sets/ATR-files/img/67_Seeking the Leylines.png"
 			}
 		},
 		{
@@ -1165,9 +1165,9 @@
 			"rarity": "cube",
 			"mana_cost": "{2}{B}{B}",
 			"type": "Legendary Creature — Human Cleric",
-			"collector_number": "73",
+			"collector_number": "106",
 			"image_uris": {
-				"en": "https://Flareporeon.github.io/sets/ATR-files/img/73_Shiza, Cleric of the Forgotten.png"
+				"en": "https://Flareporeon.github.io/sets/ATR-files/img/106_Shiza, Cleric of the Forgotten.png"
 			}
 		},
 		{
@@ -1175,9 +1175,9 @@
 			"rarity": "cube",
 			"mana_cost": "{1}{W}",
 			"type": "Enchantment — Aura",
-			"collector_number": "14",
+			"collector_number": "20",
 			"image_uris": {
-				"en": "https://Flareporeon.github.io/sets/ATR-files/img/14_Knowledge of the Forefathers.png"
+				"en": "https://Flareporeon.github.io/sets/ATR-files/img/20_Knowledge of the Forefathers.png"
 			}
 		},
 		{
@@ -1185,9 +1185,9 @@
 			"rarity": "cube",
 			"mana_cost": "{5}{R}{G}",
 			"type": "Creature — Lizard",
-			"collector_number": "162",
+			"collector_number": "226",
 			"image_uris": {
-				"en": "https://Flareporeon.github.io/sets/ATR-files/img/162_Urban Ransacker.png"
+				"en": "https://Flareporeon.github.io/sets/ATR-files/img/226_Urban Ransacker.png"
 			}
 		},
 		{
@@ -1195,9 +1195,9 @@
 			"rarity": "cube",
 			"mana_cost": "{2}{W}{W}",
 			"type": "Legendary Creature — Spirit Knight Ally",
-			"collector_number": "12",
+			"collector_number": "17",
 			"image_uris": {
-				"en": "https://Flareporeon.github.io/sets/ATR-files/img/12_Harro, Spiritual Ally.png"
+				"en": "https://Flareporeon.github.io/sets/ATR-files/img/17_Harro, Spiritual Ally.png"
 			}
 		},
 		{
@@ -1205,9 +1205,9 @@
 			"rarity": "cube",
 			"mana_cost": "{1}",
 			"type": "Artifact",
-			"collector_number": "171",
+			"collector_number": "239",
 			"image_uris": {
-				"en": "https://Flareporeon.github.io/sets/ATR-files/img/171_Basin of Phyrexian Ichor.png"
+				"en": "https://Flareporeon.github.io/sets/ATR-files/img/239_Basin of Phyrexian Ichor.png"
 			}
 		},
 		{
@@ -1215,9 +1215,9 @@
 			"rarity": "cube",
 			"mana_cost": "{4}{U}{U}",
 			"type": "Creature — Sphinx",
-			"collector_number": "27",
+			"collector_number": "39",
 			"image_uris": {
-				"en": "https://Flareporeon.github.io/sets/ATR-files/img/27_Arbiter of Future Sight.png"
+				"en": "https://Flareporeon.github.io/sets/ATR-files/img/39_Arbiter of Future Sight.png"
 			}
 		},
 		{
@@ -1225,9 +1225,9 @@
 			"rarity": "cube",
 			"mana_cost": "{3}{W}{W}",
 			"type": "Sorcery",
-			"collector_number": "7",
+			"collector_number": "11",
 			"image_uris": {
-				"en": "https://Flareporeon.github.io/sets/ATR-files/img/7_Distributed Gifts.png"
+				"en": "https://Flareporeon.github.io/sets/ATR-files/img/11_Distributed Gifts.png"
 			}
 		},
 		{
@@ -1235,9 +1235,9 @@
 			"rarity": "cube",
 			"mana_cost": "{2}{G}{U}",
 			"type": "Creature — Treefolk",
-			"collector_number": "156",
+			"collector_number": "218",
 			"image_uris": {
-				"en": "https://Flareporeon.github.io/sets/ATR-files/img/156_Spiraling Growth.png"
+				"en": "https://Flareporeon.github.io/sets/ATR-files/img/218_Spiraling Growth.png"
 			}
 		},
 		{
@@ -1245,9 +1245,9 @@
 			"rarity": "cube",
 			"mana_cost": "{2}{R}",
 			"type": "Creature — Human Warrior",
-			"collector_number": "88",
+			"collector_number": "130",
 			"image_uris": {
-				"en": "https://Flareporeon.github.io/sets/ATR-files/img/88_Kaervek's Reinforcements.png"
+				"en": "https://Flareporeon.github.io/sets/ATR-files/img/130_Kaervek's Reinforcements.png"
 			}
 		},
 		{
@@ -1255,9 +1255,9 @@
 			"rarity": "cube",
 			"mana_cost": "{3}{G}{G}",
 			"type": "Enchantment",
-			"collector_number": "116",
+			"collector_number": "168",
 			"image_uris": {
-				"en": "https://Flareporeon.github.io/sets/ATR-files/img/116_Splitting Wilds.png"
+				"en": "https://Flareporeon.github.io/sets/ATR-files/img/168_Splitting Wilds.png"
 			}
 		},
 		{
@@ -1265,9 +1265,9 @@
 			"rarity": "cube",
 			"mana_cost": "{3}{G}",
 			"type": "Creature — Giant Insect",
-			"collector_number": "101",
+			"collector_number": "146",
 			"image_uris": {
-				"en": "https://Flareporeon.github.io/sets/ATR-files/img/101_Beetle Rhino.png"
+				"en": "https://Flareporeon.github.io/sets/ATR-files/img/146_Beetle Rhino.png"
 			}
 		},
 		{
@@ -1295,9 +1295,9 @@
 			"rarity": "cube",
 			"mana_cost": "{1}{U}",
 			"type": "Sorcery",
-			"collector_number": "28",
+			"collector_number": "43",
 			"image_uris": {
-				"en": "https://Flareporeon.github.io/sets/ATR-files/img/28_Chain of Thought.png"
+				"en": "https://Flareporeon.github.io/sets/ATR-files/img/43_Chain of Thought.png"
 			}
 		},
 		{
@@ -1305,9 +1305,9 @@
 			"rarity": "cube",
 			"mana_cost": "{4}{R}{R}",
 			"type": "Enchantment — Aura",
-			"collector_number": "93",
+			"collector_number": "135",
 			"image_uris": {
-				"en": "https://Flareporeon.github.io/sets/ATR-files/img/93_Phoenix Umbra.png"
+				"en": "https://Flareporeon.github.io/sets/ATR-files/img/135_Phoenix Umbra.png"
 			}
 		},
 		{
@@ -1315,9 +1315,9 @@
 			"rarity": "cube",
 			"mana_cost": "{2}{W}{W}",
 			"type": "Sorcery",
-			"collector_number": "10",
+			"collector_number": "15",
 			"image_uris": {
-				"en": "https://Flareporeon.github.io/sets/ATR-files/img/10_A God's Grace.png"
+				"en": "https://Flareporeon.github.io/sets/ATR-files/img/15_A God's Grace.png"
 			}
 		},
 		{
@@ -1325,9 +1325,9 @@
 			"rarity": "cube",
 			"mana_cost": "{2}{R}{R}",
 			"type": "Creature — Dragon",
-			"collector_number": "86",
+			"collector_number": "124",
 			"image_uris": {
-				"en": "https://Flareporeon.github.io/sets/ATR-files/img/86_Forest-Burning Dragon.png"
+				"en": "https://Flareporeon.github.io/sets/ATR-files/img/124_Forest-Burning Dragon.png"
 			}
 		},
 		{
@@ -1335,9 +1335,9 @@
 			"rarity": "cube",
 			"mana_cost": "{1}{U}",
 			"type": "Creature — Human Artificer",
-			"collector_number": "32",
+			"collector_number": "48",
 			"image_uris": {
-				"en": "https://Flareporeon.github.io/sets/ATR-files/img/32_Forgeheart Invoker.png"
+				"en": "https://Flareporeon.github.io/sets/ATR-files/img/48_Forgeheart Invoker.png"
 			}
 		},
 		{
@@ -1345,9 +1345,9 @@
 			"rarity": "cube",
 			"mana_cost": "{2}{G}{G}",
 			"type": "Creature — Phyrexian Bear",
-			"collector_number": "108",
+			"collector_number": "160",
 			"image_uris": {
-				"en": "https://Flareporeon.github.io/sets/ATR-files/img/108_Perfected Bear.png"
+				"en": "https://Flareporeon.github.io/sets/ATR-files/img/160_Perfected Bear.png"
 			}
 		},
 		{
@@ -1355,9 +1355,9 @@
 			"rarity": "cube",
 			"mana_cost": "{1}{U}{U}",
 			"type": "Instant",
-			"collector_number": "43",
+			"collector_number": "61",
 			"image_uris": {
-				"en": "https://Flareporeon.github.io/sets/ATR-files/img/43_Perfected Knowledge.png"
+				"en": "https://Flareporeon.github.io/sets/ATR-files/img/61_Perfected Knowledge.png"
 			}
 		},
 		{
@@ -1365,9 +1365,9 @@
 			"rarity": "cube",
 			"mana_cost": "{R}",
 			"type": "Creature — Human Soldier",
-			"collector_number": "83",
+			"collector_number": "121",
 			"image_uris": {
-				"en": "https://Flareporeon.github.io/sets/ATR-files/img/83_Eager Soldier.png"
+				"en": "https://Flareporeon.github.io/sets/ATR-files/img/121_Eager Soldier.png"
 			}
 		},
 		{
@@ -1375,9 +1375,9 @@
 			"rarity": "cube",
 			"mana_cost": "{R}{R}{R}",
 			"type": "Artifact — Equipment",
-			"collector_number": "89",
+			"collector_number": "131",
 			"image_uris": {
-				"en": "https://Flareporeon.github.io/sets/ATR-files/img/89_Lightning Mace.png"
+				"en": "https://Flareporeon.github.io/sets/ATR-files/img/131_Lightning Mace.png"
 			}
 		},
 		{
@@ -1385,9 +1385,9 @@
 			"rarity": "cube",
 			"mana_cost": "{1}{B}{BGP}{G}",
 			"type": "Creature — Phyrexian Zombie",
-			"collector_number": "167",
+			"collector_number": "234",
 			"image_uris": {
-				"en": "https://Flareporeon.github.io/sets/ATR-files/img/167_Unfallen Phyrexian.png"
+				"en": "https://Flareporeon.github.io/sets/ATR-files/img/234_Unfallen Phyrexian.png"
 			}
 		},
 		{
@@ -1395,9 +1395,9 @@
 			"rarity": "cube",
 			"mana_cost": "{1}{U}",
 			"type": "Creature — Bird Illusion",
-			"collector_number": "44",
+			"collector_number": "62",
 			"image_uris": {
-				"en": "https://Flareporeon.github.io/sets/ATR-files/img/44_Phantasmal Flock.png"
+				"en": "https://Flareporeon.github.io/sets/ATR-files/img/62_Phantasmal Flock.png"
 			}
 		},
 		{
@@ -1405,9 +1405,9 @@
 			"rarity": "cube",
 			"mana_cost": "{G}",
 			"type": "Instant",
-			"collector_number": "110",
+			"collector_number": "162",
 			"image_uris": {
-				"en": "https://Flareporeon.github.io/sets/ATR-files/img/110_Protection of the Wilds.png"
+				"en": "https://Flareporeon.github.io/sets/ATR-files/img/162_Protection of the Wilds.png"
 			}
 		},
 		{
@@ -1415,9 +1415,9 @@
 			"rarity": "cube",
 			"mana_cost": "{3}",
 			"type": "Artifact Creature — Construct",
-			"collector_number": "177",
+			"collector_number": "249",
 			"image_uris": {
-				"en": "https://Flareporeon.github.io/sets/ATR-files/img/177_Scrap Collector.png"
+				"en": "https://Flareporeon.github.io/sets/ATR-files/img/249_Scrap Collector.png"
 			}
 		},
 		{
@@ -1425,9 +1425,9 @@
 			"rarity": "cube",
 			"mana_cost": "{B}{B}",
 			"type": "Sorcery",
-			"collector_number": "63",
+			"collector_number": "95",
 			"image_uris": {
-				"en": "https://Flareporeon.github.io/sets/ATR-files/img/63_Joint Disintegration.png"
+				"en": "https://Flareporeon.github.io/sets/ATR-files/img/95_Joint Disintegration.png"
 			}
 		},
 		{
@@ -1435,9 +1435,9 @@
 			"rarity": "cube",
 			"mana_cost": "{2}{B}",
 			"type": "Creature — Vampire",
-			"collector_number": "55",
+			"collector_number": "82",
 			"image_uris": {
-				"en": "https://Flareporeon.github.io/sets/ATR-files/img/55_Death-Drawn Vampire.png"
+				"en": "https://Flareporeon.github.io/sets/ATR-files/img/82_Death-Drawn Vampire.png"
 			}
 		},
 		{
@@ -1445,9 +1445,9 @@
 			"rarity": "cube",
 			"mana_cost": "{3}{U}{R}",
 			"type": "Creature — Human Wizard",
-			"collector_number": "132",
+			"collector_number": "188",
 			"image_uris": {
-				"en": "https://Flareporeon.github.io/sets/ATR-files/img/132_Budding Pyromancer.png"
+				"en": "https://Flareporeon.github.io/sets/ATR-files/img/188_Budding Pyromancer.png"
 			}
 		},
 		{
@@ -1455,9 +1455,9 @@
 			"rarity": "cube",
 			"mana_cost": "{W}{W}",
 			"type": "Instant",
-			"collector_number": "3",
+			"collector_number": "5",
 			"image_uris": {
-				"en": "https://Flareporeon.github.io/sets/ATR-files/img/3_Call the Spirit.png"
+				"en": "https://Flareporeon.github.io/sets/ATR-files/img/5_Call the Spirit.png"
 			}
 		},
 		{
@@ -1465,9 +1465,9 @@
 			"rarity": "cube",
 			"mana_cost": "{1}{B}{R}",
 			"type": "Creature — Elf Wizard",
-			"collector_number": "133",
+			"collector_number": "190",
 			"image_uris": {
-				"en": "https://Flareporeon.github.io/sets/ATR-files/img/133_Corpse Broker.png"
+				"en": "https://Flareporeon.github.io/sets/ATR-files/img/190_Corpse Broker.png"
 			}
 		},
 		{
@@ -1475,9 +1475,9 @@
 			"rarity": "cube",
 			"mana_cost": "{4}{W}{W}",
 			"type": "Legendary Enchantment Creature — Demigod",
-			"collector_number": "9",
+			"collector_number": "14",
 			"image_uris": {
-				"en": "https://Flareporeon.github.io/sets/ATR-files/img/9_Etia, Valiant Protector.png"
+				"en": "https://Flareporeon.github.io/sets/ATR-files/img/14_Etia, Valiant Protector.png"
 			}
 		},
 		{
@@ -1485,9 +1485,9 @@
 			"rarity": "cube",
 			"mana_cost": "{3}{G}",
 			"type": "Creature — Elemental Druid",
-			"collector_number": "115",
+			"collector_number": "167",
 			"image_uris": {
-				"en": "https://Flareporeon.github.io/sets/ATR-files/img/115_Seedcult Soulguide.png"
+				"en": "https://Flareporeon.github.io/sets/ATR-files/img/167_Seedcult Soulguide.png"
 			}
 		},
 		{
@@ -1495,9 +1495,9 @@
 			"rarity": "cube",
 			"mana_cost": "{3}{G}",
 			"type": "Creature — Goat",
-			"collector_number": "109",
+			"collector_number": "161",
 			"image_uris": {
-				"en": "https://Flareporeon.github.io/sets/ATR-files/img/109_Prized Goat.png"
+				"en": "https://Flareporeon.github.io/sets/ATR-files/img/161_Prized Goat.png"
 			}
 		},
 		{
@@ -1505,9 +1505,9 @@
 			"rarity": "cube",
 			"mana_cost": "{2}{U}",
 			"type": "Creature — Faerie",
-			"collector_number": "35",
+			"collector_number": "51",
 			"image_uris": {
-				"en": "https://Flareporeon.github.io/sets/ATR-files/img/35_Furtive Fae.png"
+				"en": "https://Flareporeon.github.io/sets/ATR-files/img/51_Furtive Fae.png"
 			}
 		},
 		{
@@ -1515,9 +1515,9 @@
 			"rarity": "cube",
 			"mana_cost": "{1}{R}{R}",
 			"type": "Sorcery",
-			"collector_number": "92",
+			"collector_number": "134",
 			"image_uris": {
-				"en": "https://Flareporeon.github.io/sets/ATR-files/img/92_Memories of Avernus.png"
+				"en": "https://Flareporeon.github.io/sets/ATR-files/img/134_Memories of Avernus.png"
 			}
 		},
 		{
@@ -1525,9 +1525,9 @@
 			"rarity": "cube",
 			"mana_cost": "{3}{W}{W}",
 			"type": "Enchantment",
-			"collector_number": "4",
+			"collector_number": "7",
 			"image_uris": {
-				"en": "https://Flareporeon.github.io/sets/ATR-files/img/4_Calming Presence.png"
+				"en": "https://Flareporeon.github.io/sets/ATR-files/img/7_Calming Presence.png"
 			}
 		},
 		{
@@ -1535,9 +1535,9 @@
 			"rarity": "cube",
 			"mana_cost": "{3}{B}",
 			"type": "Sorcery",
-			"collector_number": "52",
+			"collector_number": "79",
 			"image_uris": {
-				"en": "https://Flareporeon.github.io/sets/ATR-files/img/52_Considerations of Danger.png"
+				"en": "https://Flareporeon.github.io/sets/ATR-files/img/79_Considerations of Danger.png"
 			}
 		},
 		{
@@ -1545,9 +1545,9 @@
 			"rarity": "cube",
 			"mana_cost": "{3}{B}",
 			"type": "Enchantment",
-			"collector_number": "60",
+			"collector_number": "90",
 			"image_uris": {
-				"en": "https://Flareporeon.github.io/sets/ATR-files/img/60_From the Grave.png"
+				"en": "https://Flareporeon.github.io/sets/ATR-files/img/90_From the Grave.png"
 			}
 		},
 		{
@@ -1555,9 +1555,9 @@
 			"rarity": "cube",
 			"mana_cost": "{5}{G}{G}",
 			"type": "Creature — Ooze",
-			"collector_number": "119",
+			"collector_number": "173",
 			"image_uris": {
-				"en": "https://Flareporeon.github.io/sets/ATR-files/img/119_Town Eater.png"
+				"en": "https://Flareporeon.github.io/sets/ATR-files/img/173_Town Eater.png"
 			}
 		},
 		{
@@ -1565,9 +1565,9 @@
 			"rarity": "cube",
 			"mana_cost": "{B}{B}",
 			"type": "Creature — Human Warrior",
-			"collector_number": "71",
+			"collector_number": "103",
 			"image_uris": {
-				"en": "https://Flareporeon.github.io/sets/ATR-files/img/71_Raging Lunatic.png"
+				"en": "https://Flareporeon.github.io/sets/ATR-files/img/103_Raging Lunatic.png"
 			}
 		},
 		{
@@ -1575,9 +1575,9 @@
 			"rarity": "cube",
 			"mana_cost": "{R}{W}",
 			"type": "Creature — Human Warrior",
-			"collector_number": "126",
+			"collector_number": "181",
 			"image_uris": {
-				"en": "https://Flareporeon.github.io/sets/ATR-files/img/126_Ashheart Recruiter.png"
+				"en": "https://Flareporeon.github.io/sets/ATR-files/img/181_Ashheart Recruiter.png"
 			}
 		},
 		{
@@ -1585,9 +1585,9 @@
 			"rarity": "cube",
 			"mana_cost": "{2}{R}{G}",
 			"type": "Creature — Crab",
-			"collector_number": "130",
+			"collector_number": "186",
 			"image_uris": {
-				"en": "https://Flareporeon.github.io/sets/ATR-files/img/130_Bonecrush Crab.png"
+				"en": "https://Flareporeon.github.io/sets/ATR-files/img/186_Bonecrush Crab.png"
 			}
 		},
 		{
@@ -1595,9 +1595,9 @@
 			"rarity": "cube",
 			"mana_cost": "{2}{G}",
 			"type": "Sorcery",
-			"collector_number": "114",
+			"collector_number": "166",
 			"image_uris": {
-				"en": "https://Flareporeon.github.io/sets/ATR-files/img/114_Searching the Cosmos.png"
+				"en": "https://Flareporeon.github.io/sets/ATR-files/img/166_Searching the Cosmos.png"
 			}
 		},
 		{
@@ -1605,9 +1605,9 @@
 			"rarity": "cube",
 			"mana_cost": "{1}{B}{B}",
 			"type": "Creature — Wurm",
-			"collector_number": "57",
+			"collector_number": "85",
 			"image_uris": {
-				"en": "https://Flareporeon.github.io/sets/ATR-files/img/57_Devouring Wurm.png"
+				"en": "https://Flareporeon.github.io/sets/ATR-files/img/85_Devouring Wurm.png"
 			}
 		},
 		{
@@ -1615,9 +1615,9 @@
 			"rarity": "cube",
 			"mana_cost": "{B}{B}",
 			"type": "Creature — Horror Cleric",
-			"collector_number": "50",
+			"collector_number": "74",
 			"image_uris": {
-				"en": "https://Flareporeon.github.io/sets/ATR-files/img/50_Abhorrent Extractor.png"
+				"en": "https://Flareporeon.github.io/sets/ATR-files/img/74_Abhorrent Extractor.png"
 			}
 		},
 		{
@@ -1625,9 +1625,9 @@
 			"rarity": "cube",
 			"mana_cost": "{X}{B}{G}",
 			"type": "Sorcery",
-			"collector_number": "153",
+			"collector_number": "215",
 			"image_uris": {
-				"en": "https://Flareporeon.github.io/sets/ATR-files/img/153_Revitalize the Lands.png"
+				"en": "https://Flareporeon.github.io/sets/ATR-files/img/215_Revitalize the Lands.png"
 			}
 		},
 		{
@@ -1635,9 +1635,9 @@
 			"rarity": "cube",
 			"mana_cost": "{2}{U}",
 			"type": "Instant",
-			"collector_number": "49",
+			"collector_number": "73",
 			"image_uris": {
-				"en": "https://Flareporeon.github.io/sets/ATR-files/img/49_Bait.png"
+				"en": "https://Flareporeon.github.io/sets/ATR-files/img/73_Bait.png"
 			}
 		},
 		{
@@ -1645,9 +1645,9 @@
 			"rarity": "cube",
 			"mana_cost": "{2}{W}",
 			"type": "Artifact",
-			"collector_number": "6",
+			"collector_number": "10",
 			"image_uris": {
-				"en": "https://Flareporeon.github.io/sets/ATR-files/img/6_Council's Vision.png"
+				"en": "https://Flareporeon.github.io/sets/ATR-files/img/10_Council's Vision.png"
 			}
 		},
 		{
@@ -1655,9 +1655,9 @@
 			"rarity": "cube",
 			"mana_cost": "{3}{G}{G}",
 			"type": "Sorcery",
-			"collector_number": "122",
+			"collector_number": "176",
 			"image_uris": {
-				"en": "https://Flareporeon.github.io/sets/ATR-files/img/122_Ursine Vigor.png"
+				"en": "https://Flareporeon.github.io/sets/ATR-files/img/176_Ursine Vigor.png"
 			}
 		},
 		{
@@ -1665,9 +1665,9 @@
 			"rarity": "cube",
 			"mana_cost": "{2}{W}",
 			"type": "Enchantment Creature — Spirit",
-			"collector_number": "16",
+			"collector_number": "22",
 			"image_uris": {
-				"en": "https://Flareporeon.github.io/sets/ATR-files/img/16_Light Sower.png"
+				"en": "https://Flareporeon.github.io/sets/ATR-files/img/22_Light Sower.png"
 			}
 		},
 		{
@@ -1675,9 +1675,9 @@
 			"rarity": "cube",
 			"mana_cost": "{2}{R}",
 			"type": "Creature — Human Warrior",
-			"collector_number": "96",
+			"collector_number": "139",
 			"image_uris": {
-				"en": "https://Flareporeon.github.io/sets/ATR-files/img/96_Rooftop Infiltrator.png"
+				"en": "https://Flareporeon.github.io/sets/ATR-files/img/139_Rooftop Infiltrator.png"
 			}
 		},
 		{
@@ -1685,9 +1685,9 @@
 			"rarity": "cube",
 			"mana_cost": "{1}{U}{R}",
 			"type": "Creature — Weird Wizard",
-			"collector_number": "159",
+			"collector_number": "222",
 			"image_uris": {
-				"en": "https://Flareporeon.github.io/sets/ATR-files/img/159_Thoughtgorger Weird.png"
+				"en": "https://Flareporeon.github.io/sets/ATR-files/img/222_Thoughtgorger Weird.png"
 			}
 		},
 		{
@@ -1695,9 +1695,9 @@
 			"rarity": "cube",
 			"mana_cost": "{1}{R}",
 			"type": "Sorcery",
-			"collector_number": "99",
+			"collector_number": "142",
 			"image_uris": {
-				"en": "https://Flareporeon.github.io/sets/ATR-files/img/99_Tempt with Wrath.png"
+				"en": "https://Flareporeon.github.io/sets/ATR-files/img/142_Tempt with Wrath.png"
 			}
 		},
 		{
@@ -1705,9 +1705,9 @@
 			"rarity": "cube",
 			"mana_cost": "{2}{W}{U}",
 			"type": "Creature — Sphinx",
-			"collector_number": "125",
+			"collector_number": "180",
 			"image_uris": {
-				"en": "https://Flareporeon.github.io/sets/ATR-files/img/125_Arbiter of Knowledge.png"
+				"en": "https://Flareporeon.github.io/sets/ATR-files/img/180_Arbiter of Knowledge.png"
 			}
 		},
 		{
@@ -1715,9 +1715,9 @@
 			"rarity": "cube",
 			"mana_cost": "{4}{R}{G}",
 			"type": "Legendary Enchantment Creature — God",
-			"collector_number": "163",
+			"collector_number": "227",
 			"image_uris": {
-				"en": "https://Flareporeon.github.io/sets/ATR-files/img/163_Verkes, God of the Wilds.png"
+				"en": "https://Flareporeon.github.io/sets/ATR-files/img/227_Verkes, God of the Wilds.png"
 			}
 		},
 		{
@@ -1725,9 +1725,9 @@
 			"rarity": "cube",
 			"mana_cost": "{2}{B}{R}",
 			"type": "Creature — Phoenix Warrior",
-			"collector_number": "148",
+			"collector_number": "209",
 			"image_uris": {
-				"en": "https://Flareporeon.github.io/sets/ATR-files/img/148_Phoenix Champion.png"
+				"en": "https://Flareporeon.github.io/sets/ATR-files/img/209_Phoenix Champion.png"
 			}
 		},
 		{
@@ -1735,9 +1735,9 @@
 			"rarity": "cube",
 			"mana_cost": "{G}{W}",
 			"type": "Enchantment",
-			"collector_number": "157",
+			"collector_number": "219",
 			"image_uris": {
-				"en": "https://Flareporeon.github.io/sets/ATR-files/img/157_Spiritual Genesis.png"
+				"en": "https://Flareporeon.github.io/sets/ATR-files/img/219_Spiritual Genesis.png"
 			}
 		},
 		{
@@ -1745,9 +1745,9 @@
 			"rarity": "cube",
 			"mana_cost": "{2}{U}",
 			"type": "Sorcery",
-			"collector_number": "48",
+			"collector_number": "72",
 			"image_uris": {
-				"en": "https://Flareporeon.github.io/sets/ATR-files/img/48_Wing Beat.png"
+				"en": "https://Flareporeon.github.io/sets/ATR-files/img/72_Wing Beat.png"
 			}
 		},
 		{
@@ -1755,9 +1755,9 @@
 			"rarity": "cube",
 			"mana_cost": "{2}{B}{R}",
 			"type": "Creature — Elemental Incarnation",
-			"collector_number": "151",
+			"collector_number": "213",
 			"image_uris": {
-				"en": "https://Flareporeon.github.io/sets/ATR-files/img/151_Regret.png"
+				"en": "https://Flareporeon.github.io/sets/ATR-files/img/213_Regret.png"
 			}
 		},
 		{
@@ -1765,9 +1765,9 @@
 			"rarity": "cube",
 			"mana_cost": "{2}{G}",
 			"type": "Sorcery",
-			"collector_number": "113",
+			"collector_number": "165",
 			"image_uris": {
-				"en": "https://Flareporeon.github.io/sets/ATR-files/img/113_Rathmar's Upheaval.png"
+				"en": "https://Flareporeon.github.io/sets/ATR-files/img/165_Rathmar's Upheaval.png"
 			}
 		},
 		{
@@ -1775,9 +1775,9 @@
 			"rarity": "cube",
 			"mana_cost": "{2}{R}",
 			"type": "Creature — Human Rogue Noble",
-			"collector_number": "91",
+			"collector_number": "133",
 			"image_uris": {
-				"en": "https://Flareporeon.github.io/sets/ATR-files/img/91_Marchesa's Hand.png"
+				"en": "https://Flareporeon.github.io/sets/ATR-files/img/133_Marchesa's Hand.png"
 			}
 		},
 		{
@@ -1785,9 +1785,9 @@
 			"rarity": "cube",
 			"mana_cost": "{2}{B}{B}{B}",
 			"type": "Creature — Human Pirate",
-			"collector_number": "53",
+			"collector_number": "80",
 			"image_uris": {
-				"en": "https://Flareporeon.github.io/sets/ATR-files/img/53_Cutthroat Captain.png"
+				"en": "https://Flareporeon.github.io/sets/ATR-files/img/80_Cutthroat Captain.png"
 			}
 		},
 		{
@@ -1795,9 +1795,9 @@
 			"rarity": "cube",
 			"mana_cost": "{1}{R}",
 			"type": "Enchantment",
-			"collector_number": "94",
+			"collector_number": "137",
 			"image_uris": {
-				"en": "https://Flareporeon.github.io/sets/ATR-files/img/94_Risk of Glory.png"
+				"en": "https://Flareporeon.github.io/sets/ATR-files/img/137_Risk of Glory.png"
 			}
 		},
 		{
@@ -1805,9 +1805,829 @@
 			"rarity": "cube",
 			"mana_cost": "{1}{U}{B}",
 			"type": "Creature — Cat Rogue",
+			"collector_number": "216",
+			"image_uris": {
+				"en": "https://Flareporeon.github.io/sets/ATR-files/img/216_Rooftop Percher.png"
+			}
+		},
+		{
+			"name": "Wavestrider",
+			"rarity": "cube",
+			"mana_cost": "{2}{U}",
+			"type": "Creature — Elemental Horse",
+			"collector_number": "70",
+			"image_uris": {
+				"en": "https://Flareporeon.github.io/sets/ATR-files/img/70_Wavestrider.png"
+			}
+		},
+		{
+			"name": "Curious Kitten",
+			"rarity": "cube",
+			"mana_cost": "{2}{U}",
+			"type": "Creature — Cat",
+			"collector_number": "46",
+			"image_uris": {
+				"en": "https://Flareporeon.github.io/sets/ATR-files/img/46_Curious Kitten.png"
+			}
+		},
+		{
+			"name": "Drive Back",
+			"rarity": "cube",
+			"mana_cost": "{1}{G}{G}",
+			"type": "Sorcery",
+			"collector_number": "150",
+			"image_uris": {
+				"en": "https://Flareporeon.github.io/sets/ATR-files/img/150_Drive Back.png"
+			}
+		},
+		{
+			"name": "Thornheart Guide",
+			"rarity": "cube",
+			"mana_cost": "{W}",
+			"type": "Creature — Human Ally",
+			"collector_number": "36",
+			"image_uris": {
+				"en": "https://Flareporeon.github.io/sets/ATR-files/img/36_Thornheart Guide.png"
+			}
+		},
+		{
+			"name": "Prismari Prodigy",
+			"rarity": "cube",
+			"mana_cost": "{2}{U}",
+			"type": "Creature — Elf Wizard",
+			"collector_number": "63",
+			"image_uris": {
+				"en": "https://Flareporeon.github.io/sets/ATR-files/img/63_Prismari Prodigy.png"
+			}
+		},
+		{
+			"name": "Temple to Innovation",
+			"rarity": "cube",
+			"mana_cost": "",
+			"type": "Land — Island Mountain",
+			"collector_number": "257",
+			"image_uris": {
+				"en": "https://Flareporeon.github.io/sets/ATR-files/img/257_Temple to Innovation.png"
+			}
+		},
+		{
+			"name": "Rathmari Scout",
+			"rarity": "cube",
+			"mana_cost": "{1}{W}",
+			"type": "Creature — Human Ranger",
+			"collector_number": "28",
+			"image_uris": {
+				"en": "https://Flareporeon.github.io/sets/ATR-files/img/28_Rathmari Scout.png"
+			}
+		},
+		{
+			"name": "Elenda's Aspirant",
+			"rarity": "cube",
+			"mana_cost": "{2}{W}{W}",
+			"type": "Creature — Vampire Soldier",
+			"collector_number": "12",
+			"image_uris": {
+				"en": "https://Flareporeon.github.io/sets/ATR-files/img/12_Elenda's Aspirant.png"
+			}
+		},
+		{
+			"name": "Spirit of the Lamp",
+			"rarity": "cube",
+			"mana_cost": "{3}{W}",
+			"type": "Enchantment Creature — Wolf Spirit",
+			"collector_number": "33",
+			"image_uris": {
+				"en": "https://Flareporeon.github.io/sets/ATR-files/img/33_Spirit of the Lamp.png"
+			}
+		},
+		{
+			"name": "Ghostfire Hydra",
+			"rarity": "cube",
+			"mana_cost": "{3}{G}{G}",
+			"type": "Enchantment Creature — Hydra",
+			"collector_number": "155",
+			"image_uris": {
+				"en": "https://Flareporeon.github.io/sets/ATR-files/img/155_Ghostfire Hydra.png"
+			}
+		},
+		{
+			"name": "Addling Mage",
+			"rarity": "cube",
+			"mana_cost": "{1}{B}",
+			"type": "Creature — Wizard",
+			"collector_number": "75",
+			"image_uris": {
+				"en": "https://Flareporeon.github.io/sets/ATR-files/img/75_Addling Mage.png"
+			}
+		},
+		{
+			"name": "Battleworn Goblin",
+			"rarity": "cube",
+			"mana_cost": "{2}{R}",
+			"type": "Creature — Goblin Warrior",
+			"collector_number": "114",
+			"image_uris": {
+				"en": "https://Flareporeon.github.io/sets/ATR-files/img/114_Battleworn Goblin.png"
+			}
+		},
+		{
+			"name": "Forgotten Guide",
+			"rarity": "cube",
+			"mana_cost": "{1}{B}",
+			"type": "Creature — Elf Spirit",
+			"collector_number": "88",
+			"image_uris": {
+				"en": "https://Flareporeon.github.io/sets/ATR-files/img/88_Forgotten Guide.png"
+			}
+		},
+		{
+			"name": "Aurin, Shrine Spectre",
+			"rarity": "cube",
+			"mana_cost": "{1}{W}{B}",
+			"type": "Legendary Creature — Spirit",
+			"collector_number": "182",
+			"image_uris": {
+				"en": "https://Flareporeon.github.io/sets/ATR-files/img/182_Aurin, Shrine Spectre.png"
+			}
+		},
+		{
+			"name": "Crustacean Conquerer",
+			"rarity": "cube",
+			"mana_cost": "{3}{G}",
+			"type": "Creature — Crab Warrior",
+			"collector_number": "149",
+			"image_uris": {
+				"en": "https://Flareporeon.github.io/sets/ATR-files/img/149_Crustacean Conquerer.png"
+			}
+		},
+		{
+			"name": "Amon, Servant of the Throne",
+			"rarity": "cube",
+			"mana_cost": "{3}{B}{B}",
+			"type": "Legendary Creature — Demon",
+			"collector_number": "76",
+			"image_uris": {
+				"en": "https://Flareporeon.github.io/sets/ATR-files/img/76_Amon, Servant of the Throne.png"
+			}
+		},
+		{
+			"name": "Awakened Nolin",
+			"rarity": "cube",
+			"mana_cost": "{3}{G}{G}",
+			"type": "Artifact Creature — Plant Construct",
+			"collector_number": "145",
+			"image_uris": {
+				"en": "https://Flareporeon.github.io/sets/ATR-files/img/145_Awakened Nolin.png"
+			}
+		},
+		{
+			"name": "Remember Past Troubles",
+			"rarity": "cube",
+			"mana_cost": "{3}{U}",
+			"type": "Instant",
+			"collector_number": "65",
+			"image_uris": {
+				"en": "https://Flareporeon.github.io/sets/ATR-files/img/65_Remember Past Troubles.png"
+			}
+		},
+		{
+			"name": "Taming the Lands",
+			"rarity": "cube",
+			"mana_cost": "{3}{G}",
+			"type": "Sorcery",
+			"collector_number": "171",
+			"image_uris": {
+				"en": "https://Flareporeon.github.io/sets/ATR-files/img/171_Taming the Lands.png"
+			}
+		},
+		{
+			"name": "Brilliant Siren",
+			"rarity": "cube",
+			"mana_cost": "{4}{U}",
+			"type": "Creature — Siren",
+			"collector_number": "41",
+			"image_uris": {
+				"en": "https://Flareporeon.github.io/sets/ATR-files/img/41_Brilliant Siren.png"
+			}
+		},
+		{
+			"name": "Land-Drawn Abhorrent",
+			"rarity": "cube",
+			"mana_cost": "{1}{G}{G}",
+			"type": "Creature — Eldrazi",
+			"collector_number": "157",
+			"image_uris": {
+				"en": "https://Flareporeon.github.io/sets/ATR-files/img/157_Land-Drawn Abhorrent.png"
+			}
+		},
+		{
+			"name": "Caller of the Scions",
+			"rarity": "cube",
+			"mana_cost": "{2}{R}{W}",
+			"type": "Creature — Eldrazi Drone",
+			"collector_number": "189",
+			"image_uris": {
+				"en": "https://Flareporeon.github.io/sets/ATR-files/img/189_Caller of the Scions.png"
+			}
+		},
+		{
+			"name": "Cave Trapper",
+			"rarity": "cube",
+			"mana_cost": "{3}{W}",
+			"type": "Creature — Eldrazi Processor",
+			"collector_number": "9",
+			"image_uris": {
+				"en": "https://Flareporeon.github.io/sets/ATR-files/img/9_Cave Trapper.png"
+			}
+		},
+		{
+			"name": "Sunrise Champion",
+			"rarity": "cube",
+			"mana_cost": "{1}{W}{B}",
+			"type": "Creature — Elf Ally",
+			"collector_number": "220",
+			"image_uris": {
+				"en": "https://Flareporeon.github.io/sets/ATR-files/img/220_Sunrise Champion.png"
+			}
+		},
+		{
+			"name": "Mindless Chill",
+			"rarity": "cube",
+			"mana_cost": "{1}{U}{B}",
+			"type": "Enchantment",
+			"collector_number": "208",
+			"image_uris": {
+				"en": "https://Flareporeon.github.io/sets/ATR-files/img/208_Mindless Chill.png"
+			}
+		},
+		{
+			"name": "Temple to Remembrance",
+			"rarity": "cube",
+			"mana_cost": "",
+			"type": "Land — Swamp Forest",
+			"collector_number": "261",
+			"image_uris": {
+				"en": "https://Flareporeon.github.io/sets/ATR-files/img/261_Temple to Remembrance.png"
+			}
+		},
+		{
+			"name": "Temple to Fellowship",
+			"rarity": "cube",
+			"mana_cost": "",
+			"type": "Land — Forest Plains",
+			"collector_number": "254",
+			"image_uris": {
+				"en": "https://Flareporeon.github.io/sets/ATR-files/img/254_Temple to Fellowship.png"
+			}
+		},
+		{
+			"name": "Temple to Order",
+			"rarity": "cube",
+			"mana_cost": "",
+			"type": "Land — Plains Island",
+			"collector_number": "260",
+			"image_uris": {
+				"en": "https://Flareporeon.github.io/sets/ATR-files/img/260_Temple to Order.png"
+			}
+		},
+		{
+			"name": "Temple to Heirarchy",
+			"rarity": "cube",
+			"mana_cost": "",
+			"type": "Land — Plains Swamp",
+			"collector_number": "256",
+			"image_uris": {
+				"en": "https://Flareporeon.github.io/sets/ATR-files/img/256_Temple to Heirarchy.png"
+			}
+		},
+		{
+			"name": "Temple to Fortitude",
+			"rarity": "cube",
+			"mana_cost": "",
+			"type": "Land — Mountain Plains",
+			"collector_number": "255",
+			"image_uris": {
+				"en": "https://Flareporeon.github.io/sets/ATR-files/img/255_Temple to Fortitude.png"
+			}
+		},
+		{
+			"name": "Temple to Oblivion",
+			"rarity": "cube",
+			"mana_cost": "",
+			"type": "Land — Island Swamp",
+			"collector_number": "259",
+			"image_uris": {
+				"en": "https://Flareporeon.github.io/sets/ATR-files/img/259_Temple to Oblivion.png"
+			}
+		},
+		{
+			"name": "Temple to Advancement",
+			"rarity": "cube",
+			"mana_cost": "",
+			"type": "Land — Forest Island",
+			"collector_number": "253",
+			"image_uris": {
+				"en": "https://Flareporeon.github.io/sets/ATR-files/img/253_Temple to Advancement.png"
+			}
+		},
+		{
+			"name": "Temple to Vice",
+			"rarity": "cube",
+			"mana_cost": "",
+			"type": "Land — Swamp Mountain",
+			"collector_number": "262",
+			"image_uris": {
+				"en": "https://Flareporeon.github.io/sets/ATR-files/img/262_Temple to Vice.png"
+			}
+		},
+		{
+			"name": "Temple to Instinct",
+			"rarity": "cube",
+			"mana_cost": "",
+			"type": "Land — Mountain Forest",
+			"collector_number": "258",
+			"image_uris": {
+				"en": "https://Flareporeon.github.io/sets/ATR-files/img/258_Temple to Instinct.png"
+			}
+		},
+		{
+			"name": "Depths Diver",
+			"rarity": "cube",
+			"mana_cost": "{2}{B}",
+			"type": "Creature — Merfolk Ally",
+			"collector_number": "84",
+			"image_uris": {
+				"en": "https://Flareporeon.github.io/sets/ATR-files/img/84_Depths Diver.png"
+			}
+		},
+		{
+			"name": "Blaze of Defiance",
+			"rarity": "cube",
+			"mana_cost": "{1}{R}",
+			"type": "Instant",
+			"collector_number": "115",
+			"image_uris": {
+				"en": "https://Flareporeon.github.io/sets/ATR-files/img/115_Blaze of Defiance.png"
+			}
+		},
+		{
+			"name": "Unleashed Epiphany",
+			"rarity": "cube",
+			"mana_cost": "{3}{U}{R}",
+			"type": "Sorcery",
+			"collector_number": "225",
+			"image_uris": {
+				"en": "https://Flareporeon.github.io/sets/ATR-files/img/225_Unleashed Epiphany.png"
+			}
+		},
+		{
+			"name": "Celestial Aid",
+			"rarity": "cube",
+			"mana_cost": "{3}{U}{U}",
+			"type": "Sorcery",
+			"collector_number": "42",
+			"image_uris": {
+				"en": "https://Flareporeon.github.io/sets/ATR-files/img/42_Celestial Aid.png"
+			}
+		},
+		{
+			"name": "Comb the Seas",
+			"rarity": "cube",
+			"mana_cost": "{1}{B}{B}{B}{B}",
+			"type": "Sorcery",
+			"collector_number": "78",
+			"image_uris": {
+				"en": "https://Flareporeon.github.io/sets/ATR-files/img/78_Comb the Seas.png"
+			}
+		},
+		{
+			"name": "Empowered Skeleton",
+			"rarity": "cube",
+			"mana_cost": "{3}{B}{G}",
+			"type": "Creature — Skeleton Warlock",
+			"collector_number": "195",
+			"image_uris": {
+				"en": "https://Flareporeon.github.io/sets/ATR-files/img/195_Empowered Skeleton.png"
+			}
+		},
+		{
+			"name": "Just in Time",
+			"rarity": "cube",
+			"mana_cost": "{1}{W}",
+			"type": "Instant",
+			"collector_number": "19",
+			"image_uris": {
+				"en": "https://Flareporeon.github.io/sets/ATR-files/img/19_Just in Time.png"
+			}
+		},
+		{
+			"name": "Silent Feline",
+			"rarity": "cube",
+			"mana_cost": "{U}",
+			"type": "Creature — Cat Ninja",
+			"collector_number": "68",
+			"image_uris": {
+				"en": "https://Flareporeon.github.io/sets/ATR-files/img/68_Silent Feline.png"
+			}
+		},
+		{
+			"name": "Moonbound Horror",
+			"rarity": "cube",
+			"mana_cost": "{7}",
+			"type": "Creature — Eldrazi Werewolf",
+			"collector_number": "3",
+			"image_uris": {
+				"en": "https://Flareporeon.github.io/sets/ATR-files/img/3_Moonbound Horror.png"
+			}
+		},
+		{
+			"name": "Spiritual Resolve",
+			"rarity": "cube",
+			"mana_cost": "{1}{RW}{RW}",
+			"type": "Instant",
+			"collector_number": "232",
+			"image_uris": {
+				"en": "https://Flareporeon.github.io/sets/ATR-files/img/232_Spiritual Resolve.png"
+			}
+		},
+		{
+			"name": "Gweneviere, Mistress of Tales",
+			"rarity": "cube",
+			"mana_cost": "{3}{R}",
+			"type": "Legendary Creature — Human Bard",
+			"collector_number": "129",
+			"image_uris": {
+				"en": "https://Flareporeon.github.io/sets/ATR-files/img/129_Gweneviere, Mistress of Tales.png"
+			}
+		},
+		{
+			"name": "Wisdom of the Giant",
+			"rarity": "cube",
+			"mana_cost": "{2}{G}",
+			"type": "Enchantment — Aura",
+			"collector_number": "179",
+			"image_uris": {
+				"en": "https://Flareporeon.github.io/sets/ATR-files/img/179_Wisdom of the Giant.png"
+			}
+		},
+		{
+			"name": "Forest Terror",
+			"rarity": "cube",
+			"mana_cost": "{3}{G}{G}",
+			"type": "Creature — Nightmare Treefolk",
 			"collector_number": "154",
 			"image_uris": {
-				"en": "https://Flareporeon.github.io/sets/ATR-files/img/154_Rooftop Percher.png"
+				"en": "https://Flareporeon.github.io/sets/ATR-files/img/154_Forest Terror.png"
+			}
+		},
+		{
+			"name": "Fyodor's Dilemma",
+			"rarity": "cube",
+			"mana_cost": "{2}{B}{B}",
+			"type": "Sorcery",
+			"collector_number": "92",
+			"image_uris": {
+				"en": "https://Flareporeon.github.io/sets/ATR-files/img/92_Fyodor's Dilemma.png"
+			}
+		},
+		{
+			"name": "Aggressive Impetus",
+			"rarity": "cube",
+			"mana_cost": "{2}{R}",
+			"type": "Enchantment — Aura",
+			"collector_number": "110",
+			"image_uris": {
+				"en": "https://Flareporeon.github.io/sets/ATR-files/img/110_Aggressive Impetus.png"
+			}
+		},
+		{
+			"name": "Reticent Heir",
+			"rarity": "cube",
+			"mana_cost": "{W}{W}",
+			"type": "Creature — Azra Noble",
+			"collector_number": "29",
+			"image_uris": {
+				"en": "https://Flareporeon.github.io/sets/ATR-files/img/29_Reticent Heir.png"
+			}
+		},
+		{
+			"name": "Avishkari Scout Pod",
+			"rarity": "cube",
+			"mana_cost": "{3}",
+			"type": "Artifact — Vehicle",
+			"collector_number": "238",
+			"image_uris": {
+				"en": "https://Flareporeon.github.io/sets/ATR-files/img/238_Avishkari Scout Pod.png"
+			}
+		},
+		{
+			"name": "Aether Glove",
+			"rarity": "cube",
+			"mana_cost": "{1}{R}",
+			"type": "Artifact",
+			"collector_number": "109",
+			"image_uris": {
+				"en": "https://Flareporeon.github.io/sets/ATR-files/img/109_Aether Glove.png"
+			}
+		},
+		{
+			"name": "Forgotten Mystic",
+			"rarity": "cube",
+			"mana_cost": "{1}{B}",
+			"type": "Creature — Spirit Wizard Ally",
+			"collector_number": "89",
+			"image_uris": {
+				"en": "https://Flareporeon.github.io/sets/ATR-files/img/89_Forgotten Mystic.png"
+			}
+		},
+		{
+			"name": "Advanced Retrofitter",
+			"rarity": "cube",
+			"mana_cost": "{2}{W}",
+			"type": "Creature — Dwarf Artificer",
+			"collector_number": "4",
+			"image_uris": {
+				"en": "https://Flareporeon.github.io/sets/ATR-files/img/4_Advanced Retrofitter.png"
+			}
+		},
+		{
+			"name": "Mox Jacinth",
+			"rarity": "cube",
+			"mana_cost": "{0}",
+			"type": "Legendary Artifact",
+			"collector_number": "246",
+			"image_uris": {
+				"en": "https://Flareporeon.github.io/sets/ATR-files/img/246_Mox Jacinth.png"
+			}
+		},
+		{
+			"name": "Illuminating Lotus",
+			"rarity": "cube",
+			"mana_cost": "{0}",
+			"type": "Artifact",
+			"collector_number": "243",
+			"image_uris": {
+				"en": "https://Flareporeon.github.io/sets/ATR-files/img/243_Illuminating Lotus.png"
+			}
+		},
+		{
+			"name": "Gef, Zealot of Light",
+			"rarity": "cube",
+			"mana_cost": "{3}{R}{R}",
+			"type": "Legendary Creature — Dwarf Cleric",
+			"collector_number": "125",
+			"image_uris": {
+				"en": "https://Flareporeon.github.io/sets/ATR-files/img/125_Gef, Zealot of Light.png"
+			}
+		},
+		{
+			"name": "Valme, Champion of Darkness",
+			"rarity": "cube",
+			"mana_cost": "{3}{B}",
+			"type": "Legendary Creature — Human Rogue",
+			"collector_number": "108",
+			"image_uris": {
+				"en": "https://Flareporeon.github.io/sets/ATR-files/img/108_Valme, Champion of Darkness.png"
+			}
+		},
+		{
+			"name": "Machine Blueprints",
+			"rarity": "cube",
+			"mana_cost": "{2}{U}{R}",
+			"type": "Artifact",
+			"collector_number": "205",
+			"image_uris": {
+				"en": "https://Flareporeon.github.io/sets/ATR-files/img/205_Machine Blueprints.png"
+			}
+		},
+		{
+			"name": "Protect the Knowledge",
+			"rarity": "cube",
+			"mana_cost": "{1}{U}{U}",
+			"type": "Instant",
+			"collector_number": "64",
+			"image_uris": {
+				"en": "https://Flareporeon.github.io/sets/ATR-files/img/64_Protect the Knowledge.png"
+			}
+		},
+		{
+			"name": "Forgetfulness",
+			"rarity": "cube",
+			"mana_cost": "{2}{UB}{UB}",
+			"type": "Creature — Incarnation",
+			"collector_number": "228",
+			"image_uris": {
+				"en": "https://Flareporeon.github.io/sets/ATR-files/img/228_Forgetfulness.png"
+			}
+		},
+		{
+			"name": "Mounted Eagle",
+			"rarity": "cube",
+			"mana_cost": "{2}{W}",
+			"type": "Creature — Bird Soldier",
+			"collector_number": "24",
+			"image_uris": {
+				"en": "https://Flareporeon.github.io/sets/ATR-files/img/24_Mounted Eagle.png"
+			}
+		},
+		{
+			"name": "Torn",
+			"rarity": "cube",
+			"mana_cost": "{1}{R}",
+			"type": "Sorcery",
+			"collector_number": "143",
+			"image_uris": {
+				"en": "https://Flareporeon.github.io/sets/ATR-files/img/143_Torn.png"
+			}
+		},
+		{
+			"name": "Reticent Cursecrafter",
+			"rarity": "cube",
+			"mana_cost": "{2}{U}",
+			"type": "Creature — Merfolk Warlock",
+			"collector_number": "66",
+			"image_uris": {
+				"en": "https://Flareporeon.github.io/sets/ATR-files/img/66_Reticent Cursecrafter.png"
+			}
+		},
+		{
+			"name": "Twin Soarers",
+			"rarity": "cube",
+			"mana_cost": "{3}{W}",
+			"type": "Creature — Bird",
+			"collector_number": "37",
+			"image_uris": {
+				"en": "https://Flareporeon.github.io/sets/ATR-files/img/37_Twin Soarers.png"
+			}
+		},
+		{
+			"name": "Lazotep Talisman",
+			"rarity": "cube",
+			"mana_cost": "{3}",
+			"type": "Artifact",
+			"collector_number": "244",
+			"image_uris": {
+				"en": "https://Flareporeon.github.io/sets/ATR-files/img/244_Lazotep Talisman.png"
+			}
+		},
+		{
+			"name": "Frozen Undead",
+			"rarity": "cube",
+			"mana_cost": "{2}{B}{B}",
+			"type": "Snow Creature — Zombie Warrior",
+			"collector_number": "91",
+			"image_uris": {
+				"en": "https://Flareporeon.github.io/sets/ATR-files/img/91_Frozen Undead.png"
+			}
+		},
+		{
+			"name": "Cave Dweller",
+			"rarity": "cube",
+			"mana_cost": "{5}{G}{G}",
+			"type": "Creature — Spider",
+			"collector_number": "147",
+			"image_uris": {
+				"en": "https://Flareporeon.github.io/sets/ATR-files/img/147_Cave Dweller.png"
+			}
+		},
+		{
+			"name": "Rime-Frosted Horn",
+			"rarity": "cube",
+			"mana_cost": "{2}",
+			"type": "Snow Artifact",
+			"collector_number": "248",
+			"image_uris": {
+				"en": "https://Flareporeon.github.io/sets/ATR-files/img/248_Rime-Frosted Horn.png"
+			}
+		},
+		{
+			"name": "Rotting Terasaur",
+			"rarity": "cube",
+			"mana_cost": "{3}{B}{B}",
+			"type": "Creature — Zombie Dinosaur",
+			"collector_number": "105",
+			"image_uris": {
+				"en": "https://Flareporeon.github.io/sets/ATR-files/img/105_Rotting Terasaur.png"
+			}
+		},
+		{
+			"name": "Desire for the Unknown",
+			"rarity": "cube",
+			"mana_cost": "{G}{W}",
+			"type": "Enchantment — Aura",
+			"collector_number": "191",
+			"image_uris": {
+				"en": "https://Flareporeon.github.io/sets/ATR-files/img/191_Desire for the Unknown.png"
+			}
+		},
+		{
+			"name": "Greedy Goblin",
+			"rarity": "cube",
+			"mana_cost": "{2}{R}{R}",
+			"type": "Creature — Goblin Rogue",
+			"collector_number": "127",
+			"image_uris": {
+				"en": "https://Flareporeon.github.io/sets/ATR-files/img/127_Greedy Goblin.png"
+			}
+		},
+		{
+			"name": "Tend the Garden",
+			"rarity": "cube",
+			"mana_cost": "{2}{G}",
+			"type": "Sorcery",
+			"collector_number": "172",
+			"image_uris": {
+				"en": "https://Flareporeon.github.io/sets/ATR-files/img/172_Tend the Garden.png"
+			}
+		},
+		{
+			"name": "The Pool of Reflection",
+			"rarity": "cube",
+			"mana_cost": "{3}{G}{U}",
+			"type": "Enchantment — Saga",
+			"collector_number": "210",
+			"image_uris": {
+				"en": "https://Flareporeon.github.io/sets/ATR-files/img/210_The Pool of Reflection.png"
+			}
+		},
+		{
+			"name": "Brief Recall",
+			"rarity": "cube",
+			"mana_cost": "{3}{U}",
+			"type": "Sorcery",
+			"collector_number": "40",
+			"image_uris": {
+				"en": "https://Flareporeon.github.io/sets/ATR-files/img/40_Brief Recall.png"
+			}
+		},
+		{
+			"name": "Strength of the Grave",
+			"rarity": "cube",
+			"mana_cost": "{1}{WB}{WB}",
+			"type": "Enchantment",
+			"collector_number": "233",
+			"image_uris": {
+				"en": "https://Flareporeon.github.io/sets/ATR-files/img/233_Strength of the Grave.png"
+			}
+		},
+		{
+			"name": "Grizzled Brawler",
+			"rarity": "cube",
+			"mana_cost": "{3}{R}",
+			"type": "Creature — Bear Warrior",
+			"collector_number": "128",
+			"image_uris": {
+				"en": "https://Flareporeon.github.io/sets/ATR-files/img/128_Grizzled Brawler.png"
+			}
+		},
+		{
+			"name": "Fell Harvest",
+			"rarity": "cube",
+			"mana_cost": "{1}{G}",
+			"type": "Instant",
+			"collector_number": "153",
+			"image_uris": {
+				"en": "https://Flareporeon.github.io/sets/ATR-files/img/153_Fell Harvest.png"
+			}
+		},
+		{
+			"name": "Owlin Vigil",
+			"rarity": "cube",
+			"mana_cost": "{1}{U}",
+			"type": "Creature — Bird Monk",
+			"collector_number": "60",
+			"image_uris": {
+				"en": "https://Flareporeon.github.io/sets/ATR-files/img/60_Owlin Vigil.png"
+			}
+		},
+		{
+			"name": "Grasp of the Leylines",
+			"rarity": "cube",
+			"mana_cost": "{2}{U}",
+			"type": "Enchantment",
+			"collector_number": "52",
+			"image_uris": {
+				"en": "https://Flareporeon.github.io/sets/ATR-files/img/52_Grasp of the Leylines.png"
+			}
+		},
+		{
+			"name": "Caller of the Dead",
+			"rarity": "cube",
+			"mana_cost": "{2}{W}",
+			"type": "Creature — Spirit",
+			"collector_number": "6",
+			"image_uris": {
+				"en": "https://Flareporeon.github.io/sets/ATR-files/img/6_Caller of the Dead.png"
+			}
+		},
+		{
+			"name": "Riotous Instigator",
+			"rarity": "cube",
+			"mana_cost": "{3}{R}",
+			"type": "Creature",
+			"collector_number": "136",
+			"image_uris": {
+				"en": "https://Flareporeon.github.io/sets/ATR-files/img/136_Riotous Instigator.png"
 			}
 		},
 	]
@@ -1994,3 +2814,85 @@
 	5 Cutthroat Captain
 	5 Risk of Glory
 	5 Rooftop Percher
+	5 Wavestrider
+	5 Curious Kitten
+	5 Drive Back
+	5 Thornheart Guide
+	5 Prismari Prodigy
+	5 Temple to Innovation
+	5 Rathmari Scout
+	5 Elenda's Aspirant
+	5 Spirit of the Lamp
+	5 Ghostfire Hydra
+	5 Addling Mage
+	5 Battleworn Goblin
+	5 Forgotten Guide
+	5 Aurin, Shrine Spectre
+	5 Crustacean Conquerer
+	5 Amon, Servant of the Throne
+	5 Awakened Nolin
+	5 Remember Past Troubles
+	5 Taming the Lands
+	5 Brilliant Siren
+	5 Land-Drawn Abhorrent
+	5 Caller of the Scions
+	5 Cave Trapper
+	5 Sunrise Champion
+	5 Mindless Chill
+	5 Temple to Remembrance
+	5 Temple to Fellowship
+	5 Temple to Order
+	5 Temple to Heirarchy
+	5 Temple to Fortitude
+	5 Temple to Oblivion
+	5 Temple to Advancement
+	5 Temple to Vice
+	5 Temple to Instinct
+	5 Depths Diver
+	5 Blaze of Defiance
+	5 Unleashed Epiphany
+	5 Celestial Aid
+	5 Comb the Seas
+	5 Empowered Skeleton
+	5 Just in Time
+	5 Silent Feline
+	5 Moonbound Horror
+	5 Spiritual Resolve
+	5 Gweneviere, Mistress of Tales
+	5 Wisdom of the Giant
+	5 Forest Terror
+	5 Fyodor's Dilemma
+	5 Aggressive Impetus
+	5 Reticent Heir
+	5 Avishkari Scout Pod
+	5 Aether Glove
+	5 Forgotten Mystic
+	5 Advanced Retrofitter
+	5 Mox Jacinth
+	5 Illuminating Lotus
+	5 Gef, Zealot of Light
+	5 Valme, Champion of Darkness
+	5 Machine Blueprints
+	5 Protect the Knowledge
+	5 Forgetfulness
+	5 Mounted Eagle
+	5 Torn
+	5 Reticent Cursecrafter
+	5 Twin Soarers
+	5 Lazotep Talisman
+	5 Frozen Undead
+	5 Cave Dweller
+	5 Rime-Frosted Horn
+	5 Rotting Terasaur
+	5 Desire for the Unknown
+	5 Greedy Goblin
+	5 Tend the Garden
+	5 The Pool of Reflection
+	5 Brief Recall
+	5 Strength of the Grave
+	5 Grizzled Brawler
+	5 Fell Harvest
+	5 Owlin Vigil
+	5 Grasp of the Leylines
+	5 Caller of the Dead
+	5 Riotous Instigator
