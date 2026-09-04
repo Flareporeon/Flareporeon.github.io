@@ -1,44 +1,49 @@
-[CustomCards]
+ï»¿[CustomCards]
 	[
 		{
 			"name": "Kani, Teller of Stories",
 			"rarity": "rare",
 			"mana_cost": "{2}{R}{G}",
-			"type": "Legendary Creature — Human Bard",
+			"type": "Legendary Creature â€” Human Bard",
 			"collector_number": "1",
 			"image_uris": {
-				"en": "https://Flareporeon.github.io/sets/ATR-files/img/1_Kani, Teller of Stories.png"
+				"en": "https://flareporeon.github.io/sets/CHR-files/img/1_Kani, Teller of Stories.png"
 			}
 		},
 		{
 			"name": "Shezari, Banished by Shadow",
 			"rarity": "rare",
 			"mana_cost": "{1}{U}{B}{R}",
-			"type": "Legendary Creature — Elf Monk",
+			"type": "Legendary Creature â€” Elf Monk",
 			"collector_number": "3",
 			"image_uris": {
-				"en": "https://Flareporeon.github.io/sets/ATR-files/img/3_Shezari, Banished by Shadow.png"
+				"en": "https://flareporeon.github.io/sets/CHR-files/img/3_Shezari, Banished by Shadow.png"
 			}
 		},
 		{
 			"name": "Reuel, Gold-Hoarder",
 			"rarity": "rare",
 			"mana_cost": "{U}{B}{R}",
-			"type": "Legendary Creature — Dragon Rogue",
+			"type": "Legendary Creature â€” Dragon Rogue",
 			"collector_number": "2",
 			"image_uris": {
-				"en": "https://Flareporeon.github.io/sets/ATR-files/img/2_Reuel, Gold-Hoarder.png"
+				"en": "https://flareporeon.github.io/sets/CHR-files/img/2_Reuel, Gold-Hoarder.png"
 			}
-		},
+		}
 	]
 
 [rare(1)]
 	2 Kani, Teller of Stories
 	2 Shezari, Banished by Shadow
 	2 Reuel, Gold-Hoarder
-[uncommon(4)]
-[common(7)]
-[wildcard(2)]
-	5 Kani, Teller of Stories
-	5 Shezari, Banished by Shadow
-	5 Reuel, Gold-Hoarder
+[uncommon(3)]
+[common(6)]
+[common | masterpiece(1)]
+[foil(1)]
+	2 Kani, Teller of Stories
+	2 Shezari, Banished by Shadow
+	2 Reuel, Gold-Hoarder
+[wildcard(1)]
+	7 Kani, Teller of Stories
+	7 Shezari, Banished by Shadow
+	7 Reuel, Gold-Hoarder

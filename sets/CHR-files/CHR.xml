@@ -1,0 +1,68 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<cockatrice_carddatabase version='4'>
+	<sets>
+		<set>
+			<name>CHR</name>
+			<longname>RPG Characters</longname>
+			<settype>Custom</settype>
+			<releasedate>2026-09-04</releasedate>
+		</set>
+	</sets>
+	<cards>
+		<card>
+			<name>Kani, Teller of Stories</name>
+			<text>Whenever a creature you control transforms, creatures you control get +1/+1 and gain haste until end of turn.
+{2}{G}, {T}: Search your library for a double faced card, reveal it, then put it on top of your library</text>
+			<set rarity="rare" picurl="https://flareporeon.github.io/sets/CHR-files/img/1_Kani, Teller of Stories.png" num="1">CHR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Human Bard</type>
+				<maintype>Creature</maintype>
+				<manacost>2RG</manacost>
+				<cmc>4</cmc>
+				<colors>RG</colors>
+				<coloridentity>RG</coloridentity>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Shezari, Banished by Shadow</name>
+			<text>Double strike
+Tactical ninjutsu {2}{U}{B}{R} ({U}{B}{R}, Returned a blocker or unblocked attacker you control to hand: Put this card onto the battlefield from your hand tapped and attacking or blocking the same creature.) ({2}{U}{B}{R}, Return an unblocked attacker you control to hand: Put this card onto the battlefield from your hand tapped and attacking.)
+Whenever a creature you control enters, if a ninjutsu cost was paid, put two +1/+1 counters on that creature.</text>
+			<set rarity="rare" picurl="https://flareporeon.github.io/sets/CHR-files/img/3_Shezari, Banished by Shadow.png" num="3">CHR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Elf Monk</type>
+				<maintype>Creature</maintype>
+				<manacost>1UBR</manacost>
+				<cmc>4</cmc>
+				<colors>UBR</colors>
+				<coloridentity>UBR</coloridentity>
+				<pt>2/4</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Reuel, Gold-Hoarder</name>
+			<text>Deathtouch
+When Reuel enters, each opponent creates their choice of a Map, Food, or Blood token.
+Whenever Reuel deals combat damage to a player, gain control of target artifact that player controls.</text>
+			<set rarity="rare" picurl="https://flareporeon.github.io/sets/CHR-files/img/2_Reuel, Gold-Hoarder.png" num="2">CHR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Dragon Rogue</type>
+				<maintype>Creature</maintype>
+				<manacost>UBR</manacost>
+				<cmc>3</cmc>
+				<colors>UBR</colors>
+				<coloridentity>UBR</coloridentity>
+				<pt>2/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+	</cards>
+</cockatrice_carddatabase>

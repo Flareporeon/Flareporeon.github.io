@@ -1,0 +1,960 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<cockatrice_carddatabase version='4'>
+	<sets>
+		<set>
+			<name>BMR</name>
+			<longname>Behemoth&apos;s Rise Microset</longname>
+			<settype>Custom</settype>
+			<releasedate>2026-09-04</releasedate>
+		</set>
+	</sets>
+	<cards>
+		<card>
+			<name>Raeden, Behemoth&apos;s Heart</name>
+			<text>At the beginning of your upkeep, choose one:
+• This creature deals 3 damage to any target. Draw two cards, then discard a card.
+• Create a 1/1 Thopter creature tokens with flying and a 1/1 green Saproling creature token.
+• Target creature gains undying until end of turn. Put a +1/+1 counter on target creature.
+At the beginning of your end step, if this creature has five or more counters on it, transform it.
+---
+(Back): Raeden, Heart Unleashed</text>
+			<set rarity="mythic" picurl="https://flareporeon.github.io/sets/BMR-files/img/32_Raeden, Behemoth&apos;s Heart_front.png" num="32a">BMR</set>
+			<prop>
+				<layout>transform</layout>
+				<side>front</side>
+				<type>Legendary Planeswalker — Raeden</type>
+				<maintype>Planeswalker</maintype>
+				<manacost>WUBRG</manacost>
+				<cmc>5</cmc>
+				<colors>WUBRG</colors>
+				<coloridentity>WUBRG</coloridentity>
+				<loyalty>6</loyalty>
+			</prop>
+			<tablerow>1</tablerow>
+			<related attach="transform">Raeden, Heart Unleashed</related>
+		</card>
+		<card>
+			<name>Raeden, Heart Unleashed</name>
+			<text>Trample, Undying
+At the beginning of your upkeep, create four 1/1 colorless Thopter creature tokens with flying and four 1/1 green Saproling creature tokens.
+Whenever another creature you control dies, draw a card.
+---
+(Front): Raeden, Behemoth&apos;s Heart</text>
+			<set rarity="mythic" picurl="https://flareporeon.github.io/sets/BMR-files/img/32_Raeden, Behemoth&apos;s Heart_back.png" num="32b">BMR</set>
+			<prop>
+				<layout>transform</layout>
+				<side>back</side>
+				<type>Legendary Artifact Creature — Avatar</type>
+				<maintype>Creature</maintype>
+				<manacost></manacost>
+				<cmc>0</cmc>
+				<colors>WUBRG</colors>
+				<coloridentity>WUBRG</coloridentity>
+				<pt>12/12</pt>
+			</prop>
+			<tablerow>2</tablerow>
+			<related attach="transform">Raeden, Behemoth&apos;s Heart</related>
+		</card>
+		<card>
+			<name>Jorrin, Stormheart&apos;s Blade</name>
+			<text>Trample, haste
+Whenever one or more modified creatures you control deal combat damage to a player, you may draw a card. If you do, discard a card. (Equipment, Auras you control, and counters are modifications.)</text>
+			<set rarity="rare" picurl="https://flareporeon.github.io/sets/BMR-files/img/30_Jorrin, Stormheart&apos;s Blade.png" num="30">BMR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Human Pirate</type>
+				<maintype>Creature</maintype>
+				<manacost>1GUR</manacost>
+				<cmc>4</cmc>
+				<colors>URG</colors>
+				<coloridentity>URG</coloridentity>
+				<pt>2/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Evara, Ashheart&apos;s Flame</name>
+			<text>Double strike, undying (When this creature dies, if it had no +1/+1 counters on it, return it to the battlefield under its owner&apos;s control with a +1/+1 counter on it.)
+Other creatures you control have undying.</text>
+			<set rarity="rare" picurl="https://flareporeon.github.io/sets/BMR-files/img/28_Evara, Ashheart&apos;s Flame.png" num="28">BMR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Human Warlock</type>
+				<maintype>Creature</maintype>
+				<manacost>RWB</manacost>
+				<cmc>3</cmc>
+				<colors>WBR</colors>
+				<coloridentity>WBR</coloridentity>
+				<pt>2/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Aeron, Zephyrheart&apos;s Vale</name>
+			<text>Flying
+Other creatures you control with flying have ward {1}.
+Spells that you cast that target creatures with flying cost {1} less.</text>
+			<set rarity="rare" picurl="https://flareporeon.github.io/sets/BMR-files/img/26_Aeron, Zephyrheart&apos;s Vale.png" num="26">BMR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Angel Soldier</type>
+				<maintype>Creature</maintype>
+				<manacost>URW</manacost>
+				<cmc>3</cmc>
+				<colors>WUR</colors>
+				<coloridentity>WUR</coloridentity>
+				<pt>3/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Syris, Thornheart&apos;s Guard</name>
+			<text>Trample
+At the beginning of each upkeep, create a 1/1 green Saproling creature token.
+Sacrifice X Saprolings: Prevent the next X damage that would be dealt to any target.</text>
+			<set rarity="rare" picurl="https://flareporeon.github.io/sets/BMR-files/img/34_Syris, Thornheart&apos;s Guard.png" num="34">BMR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Human Druid</type>
+				<maintype>Creature</maintype>
+				<manacost>1WBG</manacost>
+				<cmc>4</cmc>
+				<colors>WBG</colors>
+				<coloridentity>WBG</coloridentity>
+				<pt>5/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Vessk, Forgeheart&apos;s Maw</name>
+			<text>At the beginning of your upkeep, create a 1/1 colorless Thopter creature token with flying.
+Sacrifice three artifacts: Put a +1/+1 counter on each creature you control.</text>
+			<set rarity="rare" picurl="https://flareporeon.github.io/sets/BMR-files/img/35_Vessk, Forgeheart&apos;s Maw.png" num="35">BMR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Elf Artificer</type>
+				<maintype>Creature</maintype>
+				<manacost>1BGU</manacost>
+				<cmc>4</cmc>
+				<colors>UBG</colors>
+				<coloridentity>UBG</coloridentity>
+				<pt>2/4</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Aeron&apos;s Vale</name>
+			<text>Flying
+Whenever one or more creatures you control with flying deal combat damage to a player, put a stun counter on target creature that player controls.</text>
+			<set rarity="uncommon" picurl="https://flareporeon.github.io/sets/BMR-files/img/27_Aeron&apos;s Vale.png" num="27">BMR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Elemental</type>
+				<maintype>Creature</maintype>
+				<manacost>1WU</manacost>
+				<cmc>3</cmc>
+				<colors>WU</colors>
+				<coloridentity>WU</coloridentity>
+				<pt>2/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Stormlash Warden</name>
+			<text>Trample
+When this creature enters, put a +1/+1 counter on each creature that attacked this turn.</text>
+			<set rarity="uncommon" picurl="https://flareporeon.github.io/sets/BMR-files/img/24_Stormlash Warden.png" num="24">BMR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Elemental</type>
+				<maintype>Creature</maintype>
+				<manacost>4GG</manacost>
+				<cmc>6</cmc>
+				<colors>G</colors>
+				<coloridentity>G</coloridentity>
+				<pt>6/6</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Resolute Guard</name>
+			<text>Defender
+Blocking creatures you control get +1/+0.</text>
+			<set rarity="uncommon" picurl="https://flareporeon.github.io/sets/BMR-files/img/3_Resolute Guard.png" num="3">BMR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Human Soldier</type>
+				<maintype>Creature</maintype>
+				<manacost>4W</manacost>
+				<cmc>5</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+				<pt>1/5</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Giant Owl</name>
+			<text>Flying
+Whenever this creature attacks, another target attacking creature gains flying until end of turn.</text>
+			<set rarity="uncommon" picurl="https://flareporeon.github.io/sets/BMR-files/img/6_Giant Owl.png" num="6">BMR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Bird</type>
+				<maintype>Creature</maintype>
+				<manacost>2UU</manacost>
+				<cmc>4</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+				<pt>4/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Forgeheart Sentinel</name>
+			<text>Menace
+When this creature enters or dies, return target creature spell with mana value 3 or less from your graveyard to your hand , then you lose life equal to that creature&apos;s mana value.</text>
+			<set rarity="uncommon" picurl="https://flareporeon.github.io/sets/BMR-files/img/13_Forgeheart Sentinel.png" num="13">BMR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Artifact Creature — Construct</type>
+				<maintype>Creature</maintype>
+				<manacost>3B</manacost>
+				<cmc>4</cmc>
+				<colors>B</colors>
+				<coloridentity>B</coloridentity>
+				<pt>4/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Smoldering Zealot</name>
+			<text>Haste
+When this creature enters, exile the top card of your library. You may play that card this turn.</text>
+			<set rarity="uncommon" picurl="https://flareporeon.github.io/sets/BMR-files/img/18_Smoldering Zealot.png" num="18">BMR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Goblin Warrior</type>
+				<maintype>Creature</maintype>
+				<manacost>1R</manacost>
+				<cmc>2</cmc>
+				<colors>R</colors>
+				<coloridentity>R</coloridentity>
+				<pt>2/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Shard of the Behemoth</name>
+			<text>Kicker {W}{U}{B}{R}{G} (You may pay an additional {W}{U}{B}{R}{G} as you cast this spell.)
+If this artifact was kicked, it enters with a luck counter. 
+{T}: Add one mana of any color. If this artifact has a luck counter on it, add three mana of any color instead.</text>
+			<set rarity="uncommon" picurl="https://flareporeon.github.io/sets/BMR-files/img/40_Shard of the Behemoth.png" num="40">BMR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Artifact</type>
+				<maintype>Artifact</maintype>
+				<manacost>2</manacost>
+				<cmc>2</cmc>
+				<coloridentity>WUBRG</coloridentity>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>Behemoth-Claw Blade</name>
+			<text>Equipped creature gets +1/+1 and has first strike.
+Equip {1}</text>
+			<set rarity="uncommon" picurl="https://flareporeon.github.io/sets/BMR-files/img/38_Behemoth-Claw Blade.png" num="38">BMR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Artifact — Equipment</type>
+				<maintype>Artifact</maintype>
+				<manacost>2</manacost>
+				<cmc>2</cmc>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>Vessk&apos;s Maw</name>
+			<text>Deathtouch
+Whenever a Thopter you control deals combat damage to a player or dies, create a Scrap token. (It&apos;s a colorless artifact token named Scrap)</text>
+			<set rarity="uncommon" picurl="https://flareporeon.github.io/sets/BMR-files/img/36_Vessk&apos;s Maw.png" num="36">BMR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Human Artificer</type>
+				<maintype>Creature</maintype>
+				<manacost>UB</manacost>
+				<cmc>2</cmc>
+				<colors>UB</colors>
+				<coloridentity>UB</coloridentity>
+				<pt>1/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Jorrin&apos;s Blade</name>
+			<text>Trample
+When this creature enters, create a Sword token and attach it to this creature (It&apos;s a colorless Equipment artifact token named Sword with &quot;Equipped creature gets +1/+1&quot; and equip {2})</text>
+			<set rarity="uncommon" picurl="https://flareporeon.github.io/sets/BMR-files/img/31_Jorrin&apos;s Blade.png" num="31">BMR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Human Pirate</type>
+				<maintype>Creature</maintype>
+				<manacost>RG</manacost>
+				<cmc>2</cmc>
+				<colors>RG</colors>
+				<coloridentity>RG</coloridentity>
+				<pt>2/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Syris&apos; Guard</name>
+			<text>When this creature enters, create a 1/1 green Saproling creature token.
+Whenever one or more Saproling tokens enter under your control, create that many 1/1 green Saproling creature tokens. This ability triggers only once each turn.</text>
+			<set rarity="uncommon" picurl="https://flareporeon.github.io/sets/BMR-files/img/33_Syris&apos; Guard.png" num="33">BMR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Saproling</type>
+				<maintype>Creature</maintype>
+				<manacost>4GW</manacost>
+				<cmc>6</cmc>
+				<colors>WG</colors>
+				<coloridentity>WG</coloridentity>
+				<pt>5/5</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Evara&apos;s Flame</name>
+			<text>Flying, undying (When this creature dies, if it had no +1/+1 counters on it, return it to the battlefield under its owner&apos;s control with a +1/+1 counter on it.)
+Whenever one or more creatures with counters on them attack, you may remove a counter from one of them.</text>
+			<set rarity="uncommon" picurl="https://flareporeon.github.io/sets/BMR-files/img/29_Evara&apos;s Flame.png" num="29">BMR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Phoenix</type>
+				<maintype>Creature</maintype>
+				<manacost>2BR</manacost>
+				<cmc>4</cmc>
+				<colors>BR</colors>
+				<coloridentity>BR</coloridentity>
+				<pt>2/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Wrath of the Thornheart</name>
+			<text>Choose one —
+• Destroy target creature with power 4 or greater
+• Creatures you control get +1/+1 until end of turn.</text>
+			<set rarity="common" picurl="https://flareporeon.github.io/sets/BMR-files/img/5_Wrath of the Thornheart.png" num="5">BMR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Instant</type>
+				<maintype>Instant</maintype>
+				<manacost>1W</manacost>
+				<cmc>2</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Suncrest Rider</name>
+			<text>This spell costs {1} less for each creature you control.
+When this creature enters, draw a card.</text>
+			<set rarity="common" picurl="https://flareporeon.github.io/sets/BMR-files/img/4_Suncrest Rider.png" num="4">BMR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Human Warrior</type>
+				<maintype>Creature</maintype>
+				<manacost>3WW</manacost>
+				<cmc>5</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+				<pt>4/4</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Flock Hawk</name>
+			<text>Flying
+When this creature enters, if another player controls more creatures than you, create a 1/1 white Bird creature token with flying.</text>
+			<set rarity="common" picurl="https://flareporeon.github.io/sets/BMR-files/img/2_Flock Hawk.png" num="2">BMR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Bird</type>
+				<maintype>Creature</maintype>
+				<manacost>3W</manacost>
+				<cmc>4</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+				<pt>2/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Ashheart Herald</name>
+			<text>When this creature dies, you gain 2 life.
+{7}{W}, {T}: Return target creature with mana value 3 or less from your graveyard to your hand.</text>
+			<set rarity="common" picurl="https://flareporeon.github.io/sets/BMR-files/img/1_Ashheart Herald.png" num="1">BMR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Spirit</type>
+				<maintype>Creature</maintype>
+				<manacost>W</manacost>
+				<cmc>1</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+				<pt>1/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Zephyrheart Blessing</name>
+			<text>Enchant creature
+Enchanted creature gets +1/+1 and has flying</text>
+			<set rarity="common" picurl="https://flareporeon.github.io/sets/BMR-files/img/10_Zephyrheart Blessing.png" num="10">BMR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Enchantment — Aura</type>
+				<maintype>Enchantment</maintype>
+				<manacost>U</manacost>
+				<cmc>1</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>Reforged Strix</name>
+			<text>Flying, vigilance
+When this creature dies, draw a card.</text>
+			<set rarity="common" picurl="https://flareporeon.github.io/sets/BMR-files/img/7_Reforged Strix.png" num="7">BMR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Artifact Creature — Construct</type>
+				<maintype>Creature</maintype>
+				<manacost>2U</manacost>
+				<cmc>3</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+				<pt>2/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Vault</name>
+			<text>Target creature gains flying until end of turn.
+Draw a card.</text>
+			<set rarity="common" picurl="https://flareporeon.github.io/sets/BMR-files/img/9_Vault.png" num="9">BMR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Instant</type>
+				<maintype>Instant</maintype>
+				<manacost>1U</manacost>
+				<cmc>2</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Stormline Severence</name>
+			<text>Choose one —
+• Counter target spell unless its controller pays {X}, where X is the number of modified creature you contol. (Equipment, Auras you control, and counters are modifications.)
+• Draw two cards, then discard a card.</text>
+			<set rarity="common" picurl="https://flareporeon.github.io/sets/BMR-files/img/8_Stormline Severence.png" num="8">BMR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Instant</type>
+				<maintype>Instant</maintype>
+				<manacost>1UU</manacost>
+				<cmc>3</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Sever the Heartline</name>
+			<text>Destroy target creature. If you control five or more tokens, you gain 5 life.</text>
+			<set rarity="common" picurl="https://flareporeon.github.io/sets/BMR-files/img/15_Sever the Heartline.png" num="15">BMR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Instant</type>
+				<maintype>Instant</maintype>
+				<manacost>2BB</manacost>
+				<cmc>4</cmc>
+				<colors>B</colors>
+				<coloridentity>B</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Forgeheart Researcher</name>
+			<text>Menace
+Whenever another creature with power 1 or less enters under your control, surveil 1. (To surveil 1, look at the top card of your library. You may put it into your graveyard.)</text>
+			<set rarity="common" picurl="https://flareporeon.github.io/sets/BMR-files/img/12_Forgeheart Researcher.png" num="12">BMR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Scientist</type>
+				<maintype>Creature</maintype>
+				<manacost>B</manacost>
+				<cmc>1</cmc>
+				<colors>B</colors>
+				<coloridentity>B</coloridentity>
+				<pt>1/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Ashmaw Direhound</name>
+			<text>Deathtouch, undying (When this creature dies, if it had no +1/+1 counters on it, return it to the battlefield under its owner&apos;s control with a +1/+1 counter on it.)
+This creature enters with a +1/+1 counter on it if a creature died this turn.</text>
+			<set rarity="common" picurl="https://flareporeon.github.io/sets/BMR-files/img/11_Ashmaw Direhound.png" num="11">BMR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Dog</type>
+				<maintype>Creature</maintype>
+				<manacost>4B</manacost>
+				<cmc>5</cmc>
+				<colors>B</colors>
+				<coloridentity>B</coloridentity>
+				<pt>2/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Saproling Incubator</name>
+			<text>Menace
+When this creature dies, create a 1/1 green Saproling creature token</text>
+			<set rarity="common" picurl="https://flareporeon.github.io/sets/BMR-files/img/14_Saproling Incubator.png" num="14">BMR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Fungus</type>
+				<maintype>Creature</maintype>
+				<manacost>1B</manacost>
+				<cmc>2</cmc>
+				<colors>B</colors>
+				<coloridentity>B</coloridentity>
+				<pt>2/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Windshear</name>
+			<text>Choose one —
+• Windshear deals 2 damage to up to two targets.
+• Destroy target artifact</text>
+			<set rarity="common" picurl="https://flareporeon.github.io/sets/BMR-files/img/19_Windshear.png" num="19">BMR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Instant</type>
+				<maintype>Instant</maintype>
+				<manacost>2R</manacost>
+				<cmc>3</cmc>
+				<colors>R</colors>
+				<coloridentity>R</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Gather the Weapons</name>
+			<text>Creatures you control get +2/+0 until end of turn. If you control a modified creature, draw a card. (Equipment, Auras you control, and counters are modifications.)</text>
+			<set rarity="common" picurl="https://flareporeon.github.io/sets/BMR-files/img/17_Gather the Weapons.png" num="17">BMR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Instant</type>
+				<maintype>Instant</maintype>
+				<manacost>2R</manacost>
+				<cmc>3</cmc>
+				<colors>R</colors>
+				<coloridentity>R</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Ashheart Spawn</name>
+			<text>Haste
+When this creature dies, it deals 1 damage to target creature.</text>
+			<set rarity="common" picurl="https://flareporeon.github.io/sets/BMR-files/img/16_Ashheart Spawn.png" num="16">BMR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Devil</type>
+				<maintype>Creature</maintype>
+				<manacost>R</manacost>
+				<cmc>1</cmc>
+				<colors>R</colors>
+				<coloridentity>R</coloridentity>
+				<pt>1/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Zephyrheart Fledgling</name>
+			<text>When this creature enters, you may discard a card. If you do, draw a card.</text>
+			<set rarity="common" picurl="https://flareporeon.github.io/sets/BMR-files/img/20_Zephyrheart Fledgling.png" num="20">BMR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature</type>
+				<maintype>Creature</maintype>
+				<manacost>1R</manacost>
+				<cmc>2</cmc>
+				<colors>R</colors>
+				<coloridentity>R</coloridentity>
+				<pt>2/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Discover the Heartland</name>
+			<text>Search your library for a basic land card, put it onto the battlefield, then shuffle.
+Create a Sword token. (It&apos;s a colorless Equipment artifact token named Sword with &quot;Equipped creature gets +1/+1&quot; and equip {2})</text>
+			<set rarity="common" picurl="https://flareporeon.github.io/sets/BMR-files/img/21_Discover the Heartland.png" num="21">BMR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Sorcery</type>
+				<maintype>Sorcery</maintype>
+				<manacost>2G</manacost>
+				<cmc>3</cmc>
+				<colors>G</colors>
+				<coloridentity>G</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Growth Elemental</name>
+			<text>Whenever a token you control enters, this creature gets +1/+0 until end of turn.</text>
+			<set rarity="common" picurl="https://flareporeon.github.io/sets/BMR-files/img/22_Growth Elemental.png" num="22">BMR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Elemental</type>
+				<maintype>Creature</maintype>
+				<manacost>2G</manacost>
+				<cmc>3</cmc>
+				<colors>G</colors>
+				<coloridentity>G</coloridentity>
+				<pt>2/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Thornheart Sapling</name>
+			<text>{T}, Tap another untapped creature you control: Add one mana of any color.</text>
+			<set rarity="common" picurl="https://flareporeon.github.io/sets/BMR-files/img/25_Thornheart Sapling.png" num="25">BMR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Plant</type>
+				<maintype>Creature</maintype>
+				<manacost>G</manacost>
+				<cmc>1</cmc>
+				<colors>G</colors>
+				<coloridentity>G</coloridentity>
+				<pt>1/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Stormheart Captain</name>
+			<text>Whenever this creature deals combat damage to a player, put a +1/+1 counter on it.
+Modified creatures you control have trample (Equipment, Auras you control, and counters are modifications.)</text>
+			<set rarity="common" picurl="https://flareporeon.github.io/sets/BMR-files/img/23_Stormheart Captain.png" num="23">BMR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Beast</type>
+				<maintype>Creature</maintype>
+				<manacost>4G</manacost>
+				<cmc>5</cmc>
+				<colors>G</colors>
+				<coloridentity>G</coloridentity>
+				<pt>4/4</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Ashheart Shard</name>
+			<text>{T}: Add {R}, {W}, or {B}
+{R}{W}{B}, {T}, Sacrifice this artifact: Create a 1/1 red Phoenix creature token with flying and &quot;When this creature dies, create a 1/1 red Phoenix creature token with flying, then put a +1/+1 counter on it.&quot;</text>
+			<set rarity="common" picurl="https://flareporeon.github.io/sets/BMR-files/img/37_Ashheart Shard.png" num="37">BMR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Artifact</type>
+				<maintype>Artifact</maintype>
+				<manacost>3</manacost>
+				<cmc>3</cmc>
+				<coloridentity>WBR</coloridentity>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>Thornheart Shard</name>
+			<text>{T}: Add {W}, {B}, or {G}
+{W}{B}{G}, {T}, Sacrifice this artifact: Create two 1/1 green Saproling creature tokens.</text>
+			<set rarity="common" picurl="https://flareporeon.github.io/sets/BMR-files/img/43_Thornheart Shard.png" num="43">BMR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Artifact</type>
+				<maintype>Artifact</maintype>
+				<manacost>3</manacost>
+				<cmc>3</cmc>
+				<coloridentity>WBG</coloridentity>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>Zephyrheart Shard</name>
+			<text>{T}: Add {U}, {R}, or {W}
+{U}{R}{W}, {T}, Sacrifice this artifact: Create a 1/1 white Bird creature token with flying.</text>
+			<set rarity="common" picurl="https://flareporeon.github.io/sets/BMR-files/img/45_Zephyrheart Shard.png" num="45">BMR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Artifact</type>
+				<maintype>Artifact</maintype>
+				<manacost>3</manacost>
+				<cmc>3</cmc>
+				<coloridentity>WUR</coloridentity>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>Zephyr Wings</name>
+			<text>When this Equipment enters, draw a card.
+Equipped creature has flying.
+Equip {2}</text>
+			<set rarity="common" picurl="https://flareporeon.github.io/sets/BMR-files/img/44_Zephyr Wings.png" num="44">BMR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Artifact — Equipment</type>
+				<maintype>Artifact</maintype>
+				<manacost>2</manacost>
+				<cmc>2</cmc>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>Stormheart Scout</name>
+			<text>When this creature enters, search your library for a basic land card, reveal it, shuffle, then you may sacrifice an artifact or remove two counters from a permanent you control. If you do, put that card onto the battlefield. Otherwise, put it on top of your library.</text>
+			<set rarity="common" picurl="https://flareporeon.github.io/sets/BMR-files/img/41_Stormheart Scout.png" num="41">BMR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Artifact Creature — Construct</type>
+				<maintype>Creature</maintype>
+				<manacost>2</manacost>
+				<cmc>2</cmc>
+				<pt>2/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Forgeheart Shard</name>
+			<text>{T}: Add {B}, {G}, or {U}
+{B}{G}{U}, {T}, Sacrifice this artifact: Create a 1/1 colorless Thopter creature token with flying.</text>
+			<set rarity="common" picurl="https://flareporeon.github.io/sets/BMR-files/img/39_Forgeheart Shard.png" num="39">BMR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Artifact</type>
+				<maintype>Artifact</maintype>
+				<manacost>3</manacost>
+				<cmc>3</cmc>
+				<coloridentity>UBG</coloridentity>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>Stormheart Shard</name>
+			<text>{T}: Add {G}, {U}, or {R}
+{G}{U}{R}, {T}, Sacrifice this artifact: Create a 1/1 white Human Soldier creature token, then put a +1/+1 counter on it.</text>
+			<set rarity="common" picurl="https://flareporeon.github.io/sets/BMR-files/img/42_Stormheart Shard.png" num="42">BMR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Artifact</type>
+				<maintype>Artifact</maintype>
+				<manacost>3</manacost>
+				<cmc>3</cmc>
+				<coloridentity>URG</coloridentity>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>Thopter BMR</name>
+			<text>Flying</text>
+			<set rarity="common" picurl="https://flareporeon.github.io/sets/BMR-files/img/8t_Thopter.png" num="8">BMR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Token Artifact Creature — Thopter</type>
+				<maintype>Creature</maintype>
+				<manacost></manacost>
+				<cmc>0</cmc>
+				<pt>1/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+			<token>1</token>
+		</card>
+		<card>
+			<name>Saproling BMR</name>
+			<text></text>
+			<set rarity="common" picurl="https://flareporeon.github.io/sets/BMR-files/img/5t_Saproling.png" num="5">BMR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Token Creature — Saproling</type>
+				<maintype>Creature</maintype>
+				<manacost></manacost>
+				<cmc>0</cmc>
+				<colors>G</colors>
+				<coloridentity>G</coloridentity>
+				<pt>1/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+			<token>1</token>
+		</card>
+		<card>
+			<name>Bird BMR</name>
+			<text>Flying</text>
+			<set rarity="common" picurl="https://flareporeon.github.io/sets/BMR-files/img/1t_Bird.png" num="1">BMR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Token Creature — Bird</type>
+				<maintype>Creature</maintype>
+				<manacost></manacost>
+				<cmc>0</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+				<pt>1/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+			<token>1</token>
+		</card>
+		<card>
+			<name>Sword BMR</name>
+			<text>Equipped creature gets +1/+1.
+Equip {2}</text>
+			<set rarity="common" picurl="https://flareporeon.github.io/sets/BMR-files/img/7t_Sword.png" num="7">BMR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Token Artifact — Equipment</type>
+				<maintype>Artifact</maintype>
+				<manacost></manacost>
+				<cmc>0</cmc>
+			</prop>
+			<tablerow>1</tablerow>
+			<token>1</token>
+		</card>
+		<card>
+			<name>Phoenix BMR</name>
+			<text>Flying
+When this creature dies, create a 1/1 red Phoenix creature token with flying, then put a +1/+1 counter on it.</text>
+			<set rarity="common" picurl="https://flareporeon.github.io/sets/BMR-files/img/3t_Phoenix.png" num="3">BMR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Token Creature — Phoenix</type>
+				<maintype>Creature</maintype>
+				<manacost></manacost>
+				<cmc>0</cmc>
+				<colors>R</colors>
+				<coloridentity>R</coloridentity>
+			</prop>
+			<tablerow>2</tablerow>
+			<token>1</token>
+		</card>
+		<card>
+			<name>Human Soldier BMR</name>
+			<text></text>
+			<set rarity="common" picurl="https://flareporeon.github.io/sets/BMR-files/img/2t_Human Soldier.png" num="2">BMR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Token Creature — Human Soldier</type>
+				<maintype>Creature</maintype>
+				<manacost></manacost>
+				<cmc>0</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+				<pt>1/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+			<token>1</token>
+		</card>
+		<card>
+			<name>Scrap BMR</name>
+			<text></text>
+			<set rarity="common" picurl="https://flareporeon.github.io/sets/BMR-files/img/6t_Scrap.png" num="6">BMR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Token Artifact</type>
+				<maintype>Artifact</maintype>
+				<manacost></manacost>
+				<cmc>0</cmc>
+			</prop>
+			<tablerow>1</tablerow>
+			<token>1</token>
+		</card>
+		<card>
+			<name>Phoenix BMR</name>
+			<text>Flying</text>
+			<set rarity="common" picurl="https://flareporeon.github.io/sets/BMR-files/img/4t_Phoenix.png" num="4">BMR</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Token Creature — Phoenix</type>
+				<maintype>Creature</maintype>
+				<manacost></manacost>
+				<cmc>0</cmc>
+				<colors>R</colors>
+				<coloridentity>R</coloridentity>
+			</prop>
+			<tablerow>2</tablerow>
+			<token>1</token>
+		</card>
+	</cards>
+</cockatrice_carddatabase>

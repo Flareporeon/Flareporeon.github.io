@@ -1,10 +1,17 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-	<link rel="icon" type="image/png" href="/sets/YOM-files/icon.png"/>
-	<link rel="stylesheet" href="/resources/header.css">
+	<link rel="icon" type="image/png" href="../sets/YOM-files/icon.png"/>
+	<link rel="stylesheet" href="../resources/header.css">
 	<title>YOM visual preview</title>
+	<script title="root">
+		const rootPath = "..";
+	</script>
 	<style>
+		@font-face {
+			font-family: Beleren;
+			src: url('../resources/beleren.ttf');
+		}
 		body {
 			font-family: Arial, sans-serif;
 			margin: 0;
@@ -35,19 +42,21 @@
 			position: relative;
 		}
 		.sidebar-h-img {
-			display: none;
-			transform: rotate(90deg);
+			opacity: 0;
+			transform: rotateY(0deg) rotate(90deg);
 			position: absolute;
 			left: 10%;
 			top: 10%;
 			width: 85%;
+			border-radius: 3.733% / 2.677%;
 		}
 		.sidebar-img {
 			vertical-align: middle;
 			width: 100%;
+			border-radius: 3.733% / 2.677%;
 		}
 		.close-btn {
-			background: url('/img/close.png') no-repeat;
+			background: url('../img/close.png') no-repeat;
 			background-size: contain;
 			background-position: center;
 			width: 10%;
@@ -58,7 +67,7 @@
 			right: 4%;
 		}
 		.close-btn:hover {
-			background: url('/img/close-hover.png') no-repeat;
+			background: url('../img/close-hover.png') no-repeat;
 			background-size: contain;
 			background-position: center;
 		}
@@ -78,11 +87,12 @@
 			display: block;
 			visibility: hidden;
 			cursor: pointer;
+			border-radius: 3.733% / 2.677%;
 		}
 		.banner {
 			width: 100%;
 			height: auto;
-			padding-top: 20px;
+			padding-top: 80px;
 			padding-bottom: 50px;
 		}
 		.logo {
@@ -98,9 +108,10 @@
 		.container img {
 			width: 100%;
 			height: auto;
+			border-radius: 3.733% / 2.677%;
 		}
 		.flip-btn {
-			background: url('/img/flip.png') no-repeat;
+			background: url('../img/flip.png') no-repeat;
 			background-size: contain;
 			background-position: center;
 			width: 15%;
@@ -114,40 +125,54 @@
 			opacity: 0.5;
 		}
 		.flip-btn:hover {
-			background: url('/img/flip-hover.png') no-repeat;
+			background: url('../img/flip-hover.png') no-repeat;
 			background-size: contain;
 			background-position: center;
 		}
-		.icon-bar {
+		.dropdown {
+			background: rgba(23, 23, 23, 0.8);
+			border-radius: 8px;
+			position: absolute;
+			left: 5%;
+			width: fit-content;
+			max-width: 90%;
+			margin: 20px 0;
+			padding: 5px 0;
 			display: grid;
-			grid-template-columns: repeat(10, 3fr 2fr) 3fr;
-			gap: 1px;
-			padding-left: 5%;
-			padding-right: 5%;
-			padding-top: 2%;
-			padding-bottom: 1%;
-			justify-items: center;
+			grid-template-columns: 1fr;
+			z-index: 3;
+		}
+		.dropdown .set-bar {
+			font-family: Beleren;
+			font-size: 20px;
+			text-decoration: none;
+			color: #e3e3e3;
+			display: flex;
+			gap: 10px;
 			align-items: center;
+			padding: 0 12px;
+			margin: 5px;
 		}
-		.icon-bar .icon img {
-			width: 90%;
-			max-width: 80px;
-			height: auto;
-			display: block;
-			padding: 5%;
-			margin: auto;
-			text-align: center;
+		.dropdown .set-bar:hover {
+			background: rgba(163, 163, 163, 0.5);
+			color: #f3f3f3;
 		}
-		.icon-bar .dot img {
-			width: 50%;
-			max-width: 65px;
-			height: auto;
-			display: block;
-			margin: auto;
-			text-align: center;
+		.dropdown .set-bar img {
+			width: 32px;
+		}
+		.dropdown .inactive {
+			height: 0px;
+			overflow: hidden;
+			margin: 0px 5px;
 		}
 		.preload-hidden {
 			display: none;
+		}
+		.addenda-container {
+			text-align: center;
+			width: fit-content;
+			max-width: 1200px;
+			padding: 0 5%;
 		}
 		/* This is here to enable the stickiness in a Float environment. I don't know why it works but it does */
 		.footer {
@@ -156,360 +181,478 @@
 	</style>
 </head>
 <body>
-	<img class="preload-hidden" src="/img/dot.png" />
-	<img class="preload-hidden" src="/sets/YOM-files/logo.png" />
-	<img class="preload-hidden" src="/sets/BMR-files/icon.png" />
-		<img class="preload-hidden" src="/sets/CHR-files/icon.png" />
-		<img class="preload-hidden" src="/sets/YOM-files/icon.png" />
+	<img class="preload-hidden" src="../img/dot.png" />
+	<img class="preload-hidden" src="../sets/YOM-files/logo.png" />
+	<img class="preload-hidden" src="../sets/BMR-files/icon.png" />
+		<img class="preload-hidden" src="../sets/CHR-files/icon.png" />
+		<img class="preload-hidden" src="../sets/YOM-files/icon.png" />
 		<div class="header">
 		<div class="search-grid">
-			<a href="/"><img class="sg-logo" src="/img/banner.png"></a>
-			<img class="sg-icon" src="/img/search.png">
-			<input type="text" inputmode="search" placeholder="Search ..." name="search" id="search" spellcheck="false" autocomplete="off" autocorrect="off" spellcheck="false">
-			<a href="/all-sets"><img src="/img/sets.png" class="sg-icon">Sets</a>
-			<a href="/deckbuilder"><img src="/img/deck.png" class="sg-icon">Deckbuilder</a>
-			<a onclick="randomCard()"><img src="/img/random.png" class="sg-icon">Random</a>
+			<a onclick="window.location.href = rootPath + '/'"><img class="sg-logo" id="header-banner"></a>
+			<img class="sg-icon" id="header-search" onclick="goToSearch()">
+			<div style="position: relative; width: 100%;">
+				<input type="text" inputmode="search" placeholder="Search ..." name="search" id="search" spellcheck="false" autocomplete="off" autocorrect="off" spellcheck="false">
+				<div id="tag-dropdown" style="display: none; position: absolute; top: 100%; left: 0; width: 100%; background: white; border: 1px solid #d5d9d9; z-index: 1000; max-height: 200px; overflow-y: auto; color: black; box-shadow: 0 4px 8px rgba(0,0,0,0.1);"></div>
+			</div>
+			<a onclick="window.location.href = rootPath + '/all-sets'"><img id="header-sets" class="sg-icon">Sets</a>
+			<a id="header-articles-link" onclick="window.location.href = rootPath + '/all-articles'" style="display: none;"><img id="header-articles" class="sg-icon">Articles</a>
+			<a id="header-decks-link" onclick="window.location.href = rootPath + '/decks'" style="display: none;"><img id="header-decks" class="sg-icon">Decks</a>
+			<a onclick="window.location.href = rootPath + '/deckbuilder'"><img id="header-deckbuilder" class="sg-icon">Deckbuilder</a>
+			<a onclick="randomCard()"><img id="header-random" class="sg-icon">Random</a>
 		</div>
 	</div>
+	<script>
+		document.addEventListener("DOMContentLoaded", function () {
+			document.getElementById("header-banner").src = rootPath + "/img/banner.png";
+			document.getElementById("header-search").src = rootPath + "/img/search.png";
+			document.getElementById("header-sets").src = rootPath + "/img/sets.png";
+			document.getElementById("header-articles").src = rootPath + "/img/articles.png";
+			document.getElementById("header-decks").src = rootPath + "/img/deck.png";
+			document.getElementById("header-deckbuilder").src = rootPath + "/img/deckbuilder.png";
+			document.getElementById("header-random").src = rootPath + "/img/random.png";
 
-	<div class="icon-bar">
-			<div class="icon"><a href="BMR"><img src="/sets/BMR-files/icon.png"></img></a></div>
-		 <div class="dot"><img src="/img/dot.png"></img></div>
-		<div class="icon"><a href="CHR"><img src="/sets/CHR-files/icon.png"></img></a></div>
-		 <div class="dot"><img src="/img/dot.png"></img></div>
-		<div class="icon"><a href="YOM"><img src="/sets/YOM-files/icon.png"></img></a></div>
+			// Hide Articles if none exist
+			fetch(rootPath + '/all-articles.html', { method: 'HEAD' })
+				.then(response => {
+					if (response.ok) document.getElementById('header-articles-link').style.display = 'flex';
+				}).catch(() => {});
 
+			// Hide Decks if none exist
+			fetch(rootPath + '/decks.html', { method: 'HEAD' })
+				.then(response => {
+					if (response.ok) document.getElementById('header-decks-link').style.display = 'flex';
+				}).catch(() => {});
+		});
+
+		function goToSearch() {
+			window.location.href = rootPath + "/search";
+		}
+	</script>
+
+	<div class="dropdown" id="dropdown" onmouseenter="rolldown()" onmouseleave="rollup()">
+	
+		<a class="set-bar" href="../previews/YOM"><img src="../sets/YOM-files/icon.png">Year of Mechanics Accepted</a>
+	
+		<a class="set-bar inactive" href="../previews/BMR"><img src="../sets/BMR-files/icon.png">Behemoth’s Rise Microset</a>
+	
+		<a class="set-bar inactive" href="../previews/CHR"><img src="../sets/CHR-files/icon.png">RPG Characters</a>
+	
 		</div>
 		<div class="banner">
-		<img class="logo" src="/sets/YOM-files/logo.png">
+		<img class="logo" src="../sets/YOM-files/logo.png">
 		</div>
 		<div class="main-content" id="main-content">
 			<div class="grid-container">
-				<div class="container"><img alt="/sets\YOM-files\img\4_Advanced Retrofitter.png" id="4_Advanced Retrofitter" data-flag="@X" onclick="openSidebar('4_Advanced Retrofitter',false)"></div>
-			<div class="container"><img alt="/sets\YOM-files\img\39_Arbiter of Future Sight.png" id="39_Arbiter of Future Sight" data-flag="@X" onclick="openSidebar('39_Arbiter of Future Sight',false)"></div>
-			<div class="container"><img alt="/sets\YOM-files\img\74_Abhorrent Extractor.png" id="74_Abhorrent Extractor" data-flag="@X" onclick="openSidebar('74_Abhorrent Extractor',false)"></div>
-			<div class="container"><img alt="/sets\YOM-files\img\109_Aether Glove.png" id="109_Aether Glove" data-flag="@X" onclick="openSidebar('109_Aether Glove',false)"></div>
-			<div class="container"><img alt="/sets\YOM-files\img\145_Awakened Nolin.png" id="145_Awakened Nolin" data-flag="@X" onclick="openSidebar('145_Awakened Nolin',false)"></div>
-			<div class="container"><img alt="/sets\YOM-files\img\5_Call the Spirit.png" id="5_Call the Spirit" data-flag="@X" onclick="openSidebar('5_Call the Spirit',false)"></div>
-			<div class="container"><img alt="/sets\YOM-files\img\40_Brief Recall.png" id="40_Brief Recall" data-flag="@X" onclick="openSidebar('40_Brief Recall',false)"></div>
-			<div class="container"><img alt="/sets\YOM-files\img\75_Addling Mage.png" id="75_Addling Mage" data-flag="@X" onclick="openSidebar('75_Addling Mage',false)"></div>
-			<div class="container"><img alt="/sets\YOM-files\img\110_Aggressive Impetus.png" id="110_Aggressive Impetus" data-flag="@X" onclick="openSidebar('110_Aggressive Impetus',false)"></div>
-			<div class="container"><img alt="/sets\YOM-files\img\146_Beetle Rhino.png" id="146_Beetle Rhino" data-flag="@X" onclick="openSidebar('146_Beetle Rhino',false)"></div>
-			<div class="container"><img alt="/sets\YOM-files\img\6_Caller of the Dead.png" id="6_Caller of the Dead" data-flag="@X" onclick="openSidebar('6_Caller of the Dead',false)"></div>
-			<div class="container"><img alt="/sets\YOM-files\img\41_Brilliant Siren.png" id="41_Brilliant Siren" data-flag="@X" onclick="openSidebar('41_Brilliant Siren',false)"></div>
-			<div class="container"><img data-alt_src="/sets\YOM-files\img\76_Amon, Servant of the Throne_back.png" alt="/sets\YOM-files\img\76_Amon, Servant of the Throne_front.png" id="76_Amon, Servant of the Throne" data-flag="@XD" onclick="openSidebar('76_Amon, Servant of the Throne',false)"><button class="flip-btn" onclick="imgFlip('76_Amon, Servant of the Throne')"></button></div>
-			<div class="container"><img alt="/sets\YOM-files\img\111_Ainok Highroller.png" id="111_Ainok Highroller" data-flag="@X" onclick="openSidebar('111_Ainok Highroller',false)"></div>
-			<div class="container"><img alt="/sets\YOM-files\img\147_Cave Dweller.png" id="147_Cave Dweller" data-flag="@X" onclick="openSidebar('147_Cave Dweller',false)"></div>
-			<div class="container"><img alt="/sets\YOM-files\img\7_Calming Presence.png" id="7_Calming Presence" data-flag="@X" onclick="openSidebar('7_Calming Presence',false)"></div>
-			<div class="container"><img alt="/sets\YOM-files\img\42_Celestial Aid.png" id="42_Celestial Aid" data-flag="@X" onclick="openSidebar('42_Celestial Aid',false)"></div>
-			<div class="container"><img alt="/sets\YOM-files\img\77_Bringer of Death.png" id="77_Bringer of Death" data-flag="@X" onclick="openSidebar('77_Bringer of Death',false)"></div>
-			<div class="container"><img alt="/sets\YOM-files\img\112_Arcanum Boots.png" id="112_Arcanum Boots" data-flag="@X" onclick="openSidebar('112_Arcanum Boots',false)"></div>
-			<div class="container"><img alt="/sets\YOM-files\img\148_Charged Dreadmaw.png" id="148_Charged Dreadmaw" data-flag="@X" onclick="openSidebar('148_Charged Dreadmaw',false)"></div>
-			<div class="container"><img alt="/sets\YOM-files\img\8_Capture Ball.png" id="8_Capture Ball" data-flag="@X" onclick="openSidebar('8_Capture Ball',false)"></div>
-			<div class="container"><img alt="/sets\YOM-files\img\43_Chain of Thought.png" id="43_Chain of Thought" data-flag="@X" onclick="openSidebar('43_Chain of Thought',false)"></div>
-			<div class="container"><img alt="/sets\YOM-files\img\78_Comb the Seas.png" id="78_Comb the Seas" data-flag="@X" onclick="openSidebar('78_Comb the Seas',false)"></div>
-			<div class="container"><img alt="/sets\YOM-files\img\113_Arcing Blaze.png" id="113_Arcing Blaze" data-flag="@X" onclick="openSidebar('113_Arcing Blaze',false)"></div>
-			<div class="container"><img alt="/sets\YOM-files\img\149_Crustacean Conquerer.png" id="149_Crustacean Conquerer" data-flag="@X" onclick="openSidebar('149_Crustacean Conquerer',false)"></div>
-			<div class="container"><img alt="/sets\YOM-files\img\10_Council's Vision.png" id="10_Councils Vision" data-flag="@X" onclick="openSidebar('10_Councils Vision',false)"></div>
-			<div class="container"><img alt="/sets\YOM-files\img\44_Chi Block.png" id="44_Chi Block" data-flag="@X" onclick="openSidebar('44_Chi Block',false)"></div>
-			<div class="container"><img alt="/sets\YOM-files\img\79_Considerations of Danger.png" id="79_Considerations of Danger" data-flag="@X" onclick="openSidebar('79_Considerations of Danger',false)"></div>
-			<div class="container"><img alt="/sets\YOM-files\img\114_Battleworn Goblin.png" id="114_Battleworn Goblin" data-flag="@X" onclick="openSidebar('114_Battleworn Goblin',false)"></div>
-			<div class="container"><img alt="/sets\YOM-files\img\150_Drive Back.png" id="150_Drive Back" data-flag="@X" onclick="openSidebar('150_Drive Back',false)"></div>
-			<div class="container"><img alt="/sets\YOM-files\img\11_Distributed Gifts.png" id="11_Distributed Gifts" data-flag="@X" onclick="openSidebar('11_Distributed Gifts',false)"></div>
-			<div class="container"><img alt="/sets\YOM-files\img\45_Crystal of Refraction.png" id="45_Crystal of Refraction" data-flag="@X" onclick="openSidebar('45_Crystal of Refraction',false)"></div>
-			<div class="container"><img alt="/sets\YOM-files\img\80_Cutthroat Captain.png" id="80_Cutthroat Captain" data-flag="@X" onclick="openSidebar('80_Cutthroat Captain',false)"></div>
-			<div class="container"><img alt="/sets\YOM-files\img\115_Blaze of Defiance.png" id="115_Blaze of Defiance" data-flag="@X" onclick="openSidebar('115_Blaze of Defiance',false)"></div>
-			<div class="container"><img alt="/sets\YOM-files\img\151_Earthen Surge.png" id="151_Earthen Surge" data-flag="@X" onclick="openSidebar('151_Earthen Surge',false)"></div>
-			<div class="container"><img alt="/sets\YOM-files\img\12_Elenda's Aspirant.png" id="12_Elendas Aspirant" data-flag="@X" onclick="openSidebar('12_Elendas Aspirant',false)"></div>
-			<div class="container"><img alt="/sets\YOM-files\img\46_Curious Kitten.png" id="46_Curious Kitten" data-flag="@X" onclick="openSidebar('46_Curious Kitten',false)"></div>
-			<div class="container"><img alt="/sets\YOM-files\img\81_Dark One's Stooge.png" id="81_Dark Ones Stooge" data-flag="@X" onclick="openSidebar('81_Dark Ones Stooge',false)"></div>
-			<div class="container"><img alt="/sets\YOM-files\img\116_Bloodthirsty Devourer.png" id="116_Bloodthirsty Devourer" data-flag="@X" onclick="openSidebar('116_Bloodthirsty Devourer',false)"></div>
-			<div class="container"><img alt="/sets\YOM-files\img\152_Elvish Ranger.png" id="152_Elvish Ranger" data-flag="@X" onclick="openSidebar('152_Elvish Ranger',false)"></div>
-			<div class="container"><img alt="/sets\YOM-files\img\13_Endless Ranks of the Living.png" id="13_Endless Ranks of the Living" data-flag="@X" onclick="openSidebar('13_Endless Ranks of the Living',false)"></div>
-			<div class="container"><img alt="/sets\YOM-files\img\47_Flicker Strike.png" id="47_Flicker Strike" data-flag="@X" onclick="openSidebar('47_Flicker Strike',false)"></div>
-			<div class="container"><img alt="/sets\YOM-files\img\82_Death-Drawn Vampire.png" id="82_Death-Drawn Vampire" data-flag="@X" onclick="openSidebar('82_Death-Drawn Vampire',false)"></div>
-			<div class="container"><img alt="/sets\YOM-files\img\117_Chandra's Bolt.png" id="117_Chandras Bolt" data-flag="@X" onclick="openSidebar('117_Chandras Bolt',false)"></div>
-			<div class="container"><img alt="/sets\YOM-files\img\153_Fell Harvest.png" id="153_Fell Harvest" data-flag="@X" onclick="openSidebar('153_Fell Harvest',false)"></div>
-			<div class="container"><img alt="/sets\YOM-files\img\14_Etia, Valiant Protector.png" id="14_Etia, Valiant Protector" data-flag="@X" onclick="openSidebar('14_Etia, Valiant Protector',false)"></div>
-			<div class="container"><img alt="/sets\YOM-files\img\48_Forgeheart Invoker.png" id="48_Forgeheart Invoker" data-flag="@X" onclick="openSidebar('48_Forgeheart Invoker',false)"></div>
-			<div class="container"><img alt="/sets\YOM-files\img\83_Demon of the Ritual.png" id="83_Demon of the Ritual" data-flag="@X" onclick="openSidebar('83_Demon of the Ritual',false)"></div>
-			<div class="container"><img alt="/sets\YOM-files\img\118_Coinshot.png" id="118_Coinshot" data-flag="@X" onclick="openSidebar('118_Coinshot',false)"></div>
-			<div class="container"><img alt="/sets\YOM-files\img\154_Forest Terror.png" id="154_Forest Terror" data-flag="@X" onclick="openSidebar('154_Forest Terror',false)"></div>
-			<div class="container"><img alt="/sets\YOM-files\img\15_A God's Grace.png" id="15_A Gods Grace" data-flag="@X" onclick="openSidebar('15_A Gods Grace',false)"></div>
-			<div class="container"><img alt="/sets\YOM-files\img\49_Formtheft Amalgam.png" id="49_Formtheft Amalgam" data-flag="@X" onclick="openSidebar('49_Formtheft Amalgam',false)"></div>
-			<div class="container"><img alt="/sets\YOM-files\img\84_Depths Diver.png" id="84_Depths Diver" data-flag="@X" onclick="openSidebar('84_Depths Diver',false)"></div>
-			<div class="container"><img alt="/sets\YOM-files\img\119_Distractable Giant.png" id="119_Distractable Giant" data-flag="@X" onclick="openSidebar('119_Distractable Giant',false)"></div>
-			<div class="container"><img alt="/sets\YOM-files\img\155_Ghostfire Hydra.png" id="155_Ghostfire Hydra" data-flag="@X" onclick="openSidebar('155_Ghostfire Hydra',false)"></div>
-			<div class="container"><img alt="/sets\YOM-files\img\16_Guarded Storage.png" id="16_Guarded Storage" data-flag="@X" onclick="openSidebar('16_Guarded Storage',false)"></div>
-			<div class="container"><img alt="/sets\YOM-files\img\50_Fourth Player's Key.png" id="50_Fourth Players Key" data-flag="@X" onclick="openSidebar('50_Fourth Players Key',false)"></div>
-			<div class="container"><img alt="/sets\YOM-files\img\85_Devouring Wurm.png" id="85_Devouring Wurm" data-flag="@X" onclick="openSidebar('85_Devouring Wurm',false)"></div>
-			<div class="container"><img alt="/sets\YOM-files\img\120_Dragon of the Dawn.png" id="120_Dragon of the Dawn" data-flag="@X" onclick="openSidebar('120_Dragon of the Dawn',false)"></div>
-			<div class="container"><img alt="/sets\YOM-files\img\156_Hydra of the Devouring.png" id="156_Hydra of the Devouring" data-flag="@X" onclick="openSidebar('156_Hydra of the Devouring',false)"></div>
-			<div class="container"><img alt="/sets\YOM-files\img\17_Harro, Spiritual Ally.png" id="17_Harro, Spiritual Ally" data-flag="@X" onclick="openSidebar('17_Harro, Spiritual Ally',false)"></div>
-			<div class="container"><img alt="/sets\YOM-files\img\51_Furtive Fae.png" id="51_Furtive Fae" data-flag="@X" onclick="openSidebar('51_Furtive Fae',false)"></div>
-			<div class="container"><img alt="/sets\YOM-files\img\86_Dexter Iss, Friend of Thieves.png" id="86_Dexter Iss, Friend of Thieves" data-flag="@X" onclick="openSidebar('86_Dexter Iss, Friend of Thieves',false)"></div>
-			<div class="container"><img alt="/sets\YOM-files\img\121_Eager Soldier.png" id="121_Eager Soldier" data-flag="@X" onclick="openSidebar('121_Eager Soldier',false)"></div>
-			<div class="container"><img alt="/sets\YOM-files\img\158_Landborn Acolyte.png" id="158_Landborn Acolyte" data-flag="@X" onclick="openSidebar('158_Landborn Acolyte',false)"></div>
-			<div class="container"><img alt="/sets\YOM-files\img\18_Inspiring Verse.png" id="18_Inspiring Verse" data-flag="@X" onclick="openSidebar('18_Inspiring Verse',false)"></div>
-			<div class="container"><img alt="/sets\YOM-files\img\52_Grasp of the Leylines.png" id="52_Grasp of the Leylines" data-flag="@X" onclick="openSidebar('52_Grasp of the Leylines',false)"></div>
-			<div class="container"><img alt="/sets\YOM-files\img\87_Drainer of Hope.png" id="87_Drainer of Hope" data-flag="@X" onclick="openSidebar('87_Drainer of Hope',false)"></div>
-			<div class="container"><img alt="/sets\YOM-files\img\122_Final Gambit.png" id="122_Final Gambit" data-flag="@X" onclick="openSidebar('122_Final Gambit',false)"></div>
-			<div class="container"><img alt="/sets\YOM-files\img\159_Parental Dreadmaw.png" id="159_Parental Dreadmaw" data-flag="@X" onclick="openSidebar('159_Parental Dreadmaw',false)"></div>
-			<div class="container"><img alt="/sets\YOM-files\img\19_Just in Time.png" id="19_Just in Time" data-flag="@X" onclick="openSidebar('19_Just in Time',false)"></div>
-			<div class="container"><img alt="/sets\YOM-files\img\53_Ice Block.png" id="53_Ice Block" data-flag="@X" onclick="openSidebar('53_Ice Block',false)"></div>
-			<div class="container"><img alt="/sets\YOM-files\img\88_Forgotten Guide.png" id="88_Forgotten Guide" data-flag="@X" onclick="openSidebar('88_Forgotten Guide',false)"></div>
-			<div class="container"><img alt="/sets\YOM-files\img\123_Fireburst.png" id="123_Fireburst" data-flag="@X" onclick="openSidebar('123_Fireburst',false)"></div>
-			<div class="container"><img alt="/sets\YOM-files\img\160_Perfected Bear.png" id="160_Perfected Bear" data-flag="@X" onclick="openSidebar('160_Perfected Bear',false)"></div>
-			<div class="container"><img alt="/sets\YOM-files\img\20_Knowledge of the Forefathers.png" id="20_Knowledge of the Forefathers" data-flag="@X" onclick="openSidebar('20_Knowledge of the Forefathers',false)"></div>
-			<div class="container"><img alt="/sets\YOM-files\img\54_It That Watches.png" id="54_It That Watches" data-flag="@X" onclick="openSidebar('54_It That Watches',false)"></div>
-			<div class="container"><img alt="/sets\YOM-files\img\89_Forgotten Mystic.png" id="89_Forgotten Mystic" data-flag="@X" onclick="openSidebar('89_Forgotten Mystic',false)"></div>
-			<div class="container"><img alt="/sets\YOM-files\img\124_Forest-Burning Dragon.png" id="124_Forest-Burning Dragon" data-flag="@X" onclick="openSidebar('124_Forest-Burning Dragon',false)"></div>
-			<div class="container"><img alt="/sets\YOM-files\img\161_Prized Goat.png" id="161_Prized Goat" data-flag="@X" onclick="openSidebar('161_Prized Goat',false)"></div>
-			<div class="container"><img alt="/sets\YOM-files\img\21_Kor Slingcaster.png" id="21_Kor Slingcaster" data-flag="@X" onclick="openSidebar('21_Kor Slingcaster',false)"></div>
-			<div class="container"><img alt="/sets\YOM-files\img\55_Master Hopper.png" id="55_Master Hopper" data-flag="@X" onclick="openSidebar('55_Master Hopper',false)"></div>
-			<div class="container"><img alt="/sets\YOM-files\img\90_From the Grave.png" id="90_From the Grave" data-flag="@X" onclick="openSidebar('90_From the Grave',false)"></div>
-			<div class="container"><img alt="/sets\YOM-files\img\125_Gef, Zealot of Light.png" id="125_Gef, Zealot of Light" data-flag="@X" onclick="openSidebar('125_Gef, Zealot of Light',false)"></div>
-			<div class="container"><img alt="/sets\YOM-files\img\162_Protection of the Wilds.png" id="162_Protection of the Wilds" data-flag="@X" onclick="openSidebar('162_Protection of the Wilds',false)"></div>
-			<div class="container"><img alt="/sets\YOM-files\img\22_Light Sower.png" id="22_Light Sower" data-flag="@X" onclick="openSidebar('22_Light Sower',false)"></div>
-			<div class="container"><img alt="/sets\YOM-files\img\56_Meditation of Thassa.png" id="56_Meditation of Thassa" data-flag="@X" onclick="openSidebar('56_Meditation of Thassa',false)"></div>
-			<div class="container"><img alt="/sets\YOM-files\img\91_Frozen Undead.png" id="91_Frozen Undead" data-flag="@X" onclick="openSidebar('91_Frozen Undead',false)"></div>
-			<div class="container"><img alt="/sets\YOM-files\img\126_Goblin Wayfinder.png" id="126_Goblin Wayfinder" data-flag="@X" onclick="openSidebar('126_Goblin Wayfinder',false)"></div>
-			<div class="container"><img alt="/sets\YOM-files\img\163_Rathmari Protector.png" id="163_Rathmari Protector" data-flag="@X" onclick="openSidebar('163_Rathmari Protector',false)"></div>
-			<div class="container"><img alt="/sets\YOM-files\img\23_Moondrop Construct.png" id="23_Moondrop Construct" data-flag="@X" onclick="openSidebar('23_Moondrop Construct',false)"></div>
-			<div class="container"><img alt="/sets\YOM-files\img\57_Mind's Release.png" id="57_Minds Release" data-flag="@X" onclick="openSidebar('57_Minds Release',false)"></div>
-			<div class="container"><img alt="/sets\YOM-files\img\92_Fyodor's Dilemma.png" id="92_Fyodors Dilemma" data-flag="@X" onclick="openSidebar('92_Fyodors Dilemma',false)"></div>
-			<div class="container"><img alt="/sets\YOM-files\img\127_Greedy Goblin.png" id="127_Greedy Goblin" data-flag="@X" onclick="openSidebar('127_Greedy Goblin',false)"></div>
-			<div class="container"><img alt="/sets\YOM-files\img\164_Rathmar's Reclaimer.png" id="164_Rathmars Reclaimer" data-flag="@X" onclick="openSidebar('164_Rathmars Reclaimer',false)"></div>
-			<div class="container"><img alt="/sets\YOM-files\img\24_Mounted Eagle.png" id="24_Mounted Eagle" data-flag="@X" onclick="openSidebar('24_Mounted Eagle',false)"></div>
-			<div class="container"><img alt="/sets\YOM-files\img\58_Mischievous Fae.png" id="58_Mischievous Fae" data-flag="@X" onclick="openSidebar('58_Mischievous Fae',false)"></div>
-			<div class="container"><img alt="/sets\YOM-files\img\93_Gaze into Eternity.png" id="93_Gaze into Eternity" data-flag="@X" onclick="openSidebar('93_Gaze into Eternity',false)"></div>
-			<div class="container"><img alt="/sets\YOM-files\img\128_Grizzled Brawler.png" id="128_Grizzled Brawler" data-flag="@X" onclick="openSidebar('128_Grizzled Brawler',false)"></div>
-			<div class="container"><img alt="/sets\YOM-files\img\165_Rathmar's Upheaval.png" id="165_Rathmars Upheaval" data-flag="@X" onclick="openSidebar('165_Rathmars Upheaval',false)"></div>
-			<div class="container"><img alt="/sets\YOM-files\img\25_Othrenn's Protection.png" id="25_Othrenns Protection" data-flag="@X" onclick="openSidebar('25_Othrenns Protection',false)"></div>
-			<div class="container"><img alt="/sets\YOM-files\img\59_Ninja of the Hidden Wind.png" id="59_Ninja of the Hidden Wind" data-flag="@X" onclick="openSidebar('59_Ninja of the Hidden Wind',false)"></div>
-			<div class="container"><img alt="/sets\YOM-files\img\94_It That Approaches.png" id="94_It That Approaches" data-flag="@X" onclick="openSidebar('94_It That Approaches',false)"></div>
-			<div class="container"><img data-alt_src="/sets\YOM-files\img\129_Gweneviere, Mistress of Tales_back.png" alt="/sets\YOM-files\img\129_Gweneviere, Mistress of Tales_front.png" id="129_Gweneviere, Mistress of Tales" data-flag="@XD" onclick="openSidebar('129_Gweneviere, Mistress of Tales',false)"><button class="flip-btn" onclick="imgFlip('129_Gweneviere, Mistress of Tales')"></button></div>
-			<div class="container"><img alt="/sets\YOM-files\img\166_Searching the Cosmos.png" id="166_Searching the Cosmos" data-flag="@X" onclick="openSidebar('166_Searching the Cosmos',false)"></div>
-			<div class="container"><img alt="/sets\YOM-files\img\26_Path of Stars.png" id="26_Path of Stars" data-flag="@X" onclick="openSidebar('26_Path of Stars',false)"></div>
-			<div class="container"><img alt="/sets\YOM-files\img\60_Owlin Vigil.png" id="60_Owlin Vigil" data-flag="@X" onclick="openSidebar('60_Owlin Vigil',false)"></div>
-			<div class="container"><img alt="/sets\YOM-files\img\95_Joint Disintegration.png" id="95_Joint Disintegration" data-flag="@X" onclick="openSidebar('95_Joint Disintegration',false)"></div>
-			<div class="container"><img alt="/sets\YOM-files\img\130_Kaervek's Reinforcements.png" id="130_Kaerveks Reinforcements" data-flag="@X" onclick="openSidebar('130_Kaerveks Reinforcements',false)"></div>
-			<div class="container"><img alt="/sets\YOM-files\img\167_Seedcult Soulguide.png" id="167_Seedcult Soulguide" data-flag="@X" onclick="openSidebar('167_Seedcult Soulguide',false)"></div>
-			<div class="container"><img alt="/sets\YOM-files\img\27_Phyrexian Thinker.png" id="27_Phyrexian Thinker" data-flag="@X" onclick="openSidebar('27_Phyrexian Thinker',false)"></div>
-			<div class="container"><img alt="/sets\YOM-files\img\61_Perfected Knowledge.png" id="61_Perfected Knowledge" data-flag="@X" onclick="openSidebar('61_Perfected Knowledge',false)"></div>
-			<div class="container"><img alt="/sets\YOM-files\img\96_Knowledge in Death.png" id="96_Knowledge in Death" data-flag="@X" onclick="openSidebar('96_Knowledge in Death',false)"></div>
-			<div class="container"><img alt="/sets\YOM-files\img\131_Lightning Mace.png" id="131_Lightning Mace" data-flag="@X" onclick="openSidebar('131_Lightning Mace',false)"></div>
-			<div class="container"><img alt="/sets\YOM-files\img\168_Splitting Wilds.png" id="168_Splitting Wilds" data-flag="@X" onclick="openSidebar('168_Splitting Wilds',false)"></div>
-			<div class="container"><img alt="/sets\YOM-files\img\28_Rathmari Scout.png" id="28_Rathmari Scout" data-flag="@X" onclick="openSidebar('28_Rathmari Scout',false)"></div>
-			<div class="container"><img alt="/sets\YOM-files\img\62_Phantasmal Flock.png" id="62_Phantasmal Flock" data-flag="@X" onclick="openSidebar('62_Phantasmal Flock',false)"></div>
-			<div class="container"><img alt="/sets\YOM-files\img\97_Lurking Devout.png" id="97_Lurking Devout" data-flag="@X" onclick="openSidebar('97_Lurking Devout',false)"></div>
-			<div class="container"><img alt="/sets\YOM-files\img\132_Lightning Wielder.png" id="132_Lightning Wielder" data-flag="@X" onclick="openSidebar('132_Lightning Wielder',false)"></div>
-			<div class="container"><img alt="/sets\YOM-files\img\169_Spore Shaman.png" id="169_Spore Shaman" data-flag="@X" onclick="openSidebar('169_Spore Shaman',false)"></div>
-			<div class="container"><img alt="/sets\YOM-files\img\29_Reticent Heir.png" id="29_Reticent Heir" data-flag="@X" onclick="openSidebar('29_Reticent Heir',false)"></div>
-			<div class="container"><img alt="/sets\YOM-files\img\63_Prismari Prodigy.png" id="63_Prismari Prodigy" data-flag="@X" onclick="openSidebar('63_Prismari Prodigy',false)"></div>
-			<div class="container"><img alt="/sets\YOM-files\img\98_Marauding Killer.png" id="98_Marauding Killer" data-flag="@X" onclick="openSidebar('98_Marauding Killer',false)"></div>
-			<div class="container"><img alt="/sets\YOM-files\img\133_Marchesa's Hand.png" id="133_Marchesas Hand" data-flag="@X" onclick="openSidebar('133_Marchesas Hand',false)"></div>
-			<div class="container"><img alt="/sets\YOM-files\img\170_Streetside Brawl.png" id="170_Streetside Brawl" data-flag="@X" onclick="openSidebar('170_Streetside Brawl',false)"></div>
-			<div class="container"><img alt="/sets\YOM-files\img\30_Sakura Blossom.png" id="30_Sakura Blossom" data-flag="@X" onclick="openSidebar('30_Sakura Blossom',false)"></div>
-			<div class="container"><img alt="/sets\YOM-files\img\64_Protect the Knowledge.png" id="64_Protect the Knowledge" data-flag="@X" onclick="openSidebar('64_Protect the Knowledge',false)"></div>
-			<div class="container"><img alt="/sets\YOM-files\img\99_Moonlight Merchant.png" id="99_Moonlight Merchant" data-flag="@X" onclick="openSidebar('99_Moonlight Merchant',false)"></div>
-			<div class="container"><img alt="/sets\YOM-files\img\134_Memories of Avernus.png" id="134_Memories of Avernus" data-flag="@X" onclick="openSidebar('134_Memories of Avernus',false)"></div>
-			<div class="container"><img alt="/sets\YOM-files\img\171_Taming the Lands.png" id="171_Taming the Lands" data-flag="@X" onclick="openSidebar('171_Taming the Lands',false)"></div>
-			<div class="container"><img alt="/sets\YOM-files\img\31_Searching the Stories.png" id="31_Searching the Stories" data-flag="@X" onclick="openSidebar('31_Searching the Stories',false)"></div>
-			<div class="container"><img alt="/sets\YOM-files\img\65_Remember Past Troubles.png" id="65_Remember Past Troubles" data-flag="@X" onclick="openSidebar('65_Remember Past Troubles',false)"></div>
-			<div class="container"><img alt="/sets\YOM-files\img\100_Oni of the Blade.png" id="100_Oni of the Blade" data-flag="@X" onclick="openSidebar('100_Oni of the Blade',false)"></div>
-			<div class="container"><img alt="/sets\YOM-files\img\135_Phoenix Umbra.png" id="135_Phoenix Umbra" data-flag="@X" onclick="openSidebar('135_Phoenix Umbra',false)"></div>
-			<div class="container"><img alt="/sets\YOM-files\img\172_Tend the Garden.png" id="172_Tend the Garden" data-flag="@X" onclick="openSidebar('172_Tend the Garden',false)"></div>
-			<div class="container"><img alt="/sets\YOM-files\img\32_Shieldbearer's Guide.png" id="32_Shieldbearers Guide" data-flag="@X" onclick="openSidebar('32_Shieldbearers Guide',false)"></div>
-			<div class="container"><img alt="/sets\YOM-files\img\66_Reticent Cursecrafter.png" id="66_Reticent Cursecrafter" data-flag="@X" onclick="openSidebar('66_Reticent Cursecrafter',false)"></div>
-			<div class="container"><img alt="/sets\YOM-files\img\101_Orc Gourmand.png" id="101_Orc Gourmand" data-flag="@X" onclick="openSidebar('101_Orc Gourmand',false)"></div>
-			<div class="container"><img alt="/sets\YOM-files\img\136_Riotous Instigator.png" id="136_Riotous Instigator" data-flag="@X" onclick="openSidebar('136_Riotous Instigator',false)"></div>
-			<div class="container"><img alt="/sets\YOM-files\img\173_Town Eater.png" id="173_Town Eater" data-flag="@X" onclick="openSidebar('173_Town Eater',false)"></div>
-			<div class="container"><img alt="/sets\YOM-files\img\33_Spirit of the Lamp.png" id="33_Spirit of the Lamp" data-flag="@X" onclick="openSidebar('33_Spirit of the Lamp',false)"></div>
-			<div class="container"><img alt="/sets\YOM-files\img\67_Seeking the Leylines.png" id="67_Seeking the Leylines" data-flag="@X" onclick="openSidebar('67_Seeking the Leylines',false)"></div>
-			<div class="container"><img alt="/sets\YOM-files\img\102_Poisoning the Water Hole.png" id="102_Poisoning the Water Hole" data-flag="@X" onclick="openSidebar('102_Poisoning the Water Hole',false)"></div>
-			<div class="container"><img alt="/sets\YOM-files\img\137_Risk of Glory.png" id="137_Risk of Glory" data-flag="@X" onclick="openSidebar('137_Risk of Glory',false)"></div>
-			<div class="container"><img alt="/sets\YOM-files\img\174_Treebound Sliver.png" id="174_Treebound Sliver" data-flag="@X" onclick="openSidebar('174_Treebound Sliver',false)"></div>
-			<div class="container"><img alt="/sets\YOM-files\img\34_Spirited Devout.png" id="34_Spirited Devout" data-flag="@X" onclick="openSidebar('34_Spirited Devout',false)"></div>
-			<div class="container"><img alt="/sets\YOM-files\img\68_Silent Feline.png" id="68_Silent Feline" data-flag="@X" onclick="openSidebar('68_Silent Feline',false)"></div>
-			<div class="container"><img alt="/sets\YOM-files\img\103_Raging Lunatic.png" id="103_Raging Lunatic" data-flag="@X" onclick="openSidebar('103_Raging Lunatic',false)"></div>
-			<div class="container"><img alt="/sets\YOM-files\img\138_Rogue Opportunist.png" id="138_Rogue Opportunist" data-flag="@X" onclick="openSidebar('138_Rogue Opportunist',false)"></div>
-			<div class="container"><img alt="/sets\YOM-files\img\175_Truffle Hunter.png" id="175_Truffle Hunter" data-flag="@X" onclick="openSidebar('175_Truffle Hunter',false)"></div>
-			<div class="container"><img alt="/sets\YOM-files\img\35_Temporary Reprieve.png" id="35_Temporary Reprieve" data-flag="@X" onclick="openSidebar('35_Temporary Reprieve',false)"></div>
-			<div class="container"><img alt="/sets\YOM-files\img\69_Sneaky Thief.png" id="69_Sneaky Thief" data-flag="@X" onclick="openSidebar('69_Sneaky Thief',false)"></div>
-			<div class="container"><img alt="/sets\YOM-files\img\104_Reaper of Death.png" id="104_Reaper of Death" data-flag="@X" onclick="openSidebar('104_Reaper of Death',false)"></div>
-			<div class="container"><img alt="/sets\YOM-files\img\139_Rooftop Infiltrator.png" id="139_Rooftop Infiltrator" data-flag="@X" onclick="openSidebar('139_Rooftop Infiltrator',false)"></div>
-			<div class="container"><img alt="/sets\YOM-files\img\176_Ursine Vigor.png" id="176_Ursine Vigor" data-flag="@X" onclick="openSidebar('176_Ursine Vigor',false)"></div>
-			<div class="container"><img alt="/sets\YOM-files\img\36_Thornheart Guide.png" id="36_Thornheart Guide" data-flag="@X" onclick="openSidebar('36_Thornheart Guide',false)"></div>
-			<div class="container"><img alt="/sets\YOM-files\img\70_Wavestrider.png" id="70_Wavestrider" data-flag="@X" onclick="openSidebar('70_Wavestrider',false)"></div>
-			<div class="container"><img alt="/sets\YOM-files\img\105_Rotting Terasaur.png" id="105_Rotting Terasaur" data-flag="@X" onclick="openSidebar('105_Rotting Terasaur',false)"></div>
-			<div class="container"><img alt="/sets\YOM-files\img\140_Rugged Tigress.png" id="140_Rugged Tigress" data-flag="@X" onclick="openSidebar('140_Rugged Tigress',false)"></div>
-			<div class="container"><img alt="/sets\YOM-files\img\177_Venomous Copperhead.png" id="177_Venomous Copperhead" data-flag="@X" onclick="openSidebar('177_Venomous Copperhead',false)"></div>
-			<div class="container"><img alt="/sets\YOM-files\img\37_Twin Soarers.png" id="37_Twin Soarers" data-flag="@X" onclick="openSidebar('37_Twin Soarers',false)"></div>
-			<div class="container"><img alt="/sets\YOM-files\img\71_What May Come.png" id="71_What May Come" data-flag="@X" onclick="openSidebar('71_What May Come',false)"></div>
-			<div class="container"><img alt="/sets\YOM-files\img\106_Shiza, Cleric of the Forgotten.png" id="106_Shiza, Cleric of the Forgotten" data-flag="@X" onclick="openSidebar('106_Shiza, Cleric of the Forgotten',false)"></div>
-			<div class="container"><img alt="/sets\YOM-files\img\141_Swarming Goblin.png" id="141_Swarming Goblin" data-flag="@X" onclick="openSidebar('141_Swarming Goblin',false)"></div>
-			<div class="container"><img alt="/sets\YOM-files\img\178_Wildgrowth Adept.png" id="178_Wildgrowth Adept" data-flag="@X" onclick="openSidebar('178_Wildgrowth Adept',false)"></div>
-			<div class="container"><img alt="/sets\YOM-files\img\38_Xyn, Phasing Elite.png" id="38_Xyn, Phasing Elite" data-flag="@X" onclick="openSidebar('38_Xyn, Phasing Elite',false)"></div>
-			<div class="container"><img alt="/sets\YOM-files\img\72_Wing Beat.png" id="72_Wing Beat" data-flag="@X" onclick="openSidebar('72_Wing Beat',false)"></div>
-			<div class="container"><img alt="/sets\YOM-files\img\107_Spirit of the Machine.png" id="107_Spirit of the Machine" data-flag="@X" onclick="openSidebar('107_Spirit of the Machine',false)"></div>
-			<div class="container"><img alt="/sets\YOM-files\img\142_Tempt with Wrath.png" id="142_Tempt with Wrath" data-flag="@X" onclick="openSidebar('142_Tempt with Wrath',false)"></div>
-			<div class="container"><img alt="/sets\YOM-files\img\179_Wisdom of the Giant.png" id="179_Wisdom of the Giant" data-flag="@X" onclick="openSidebar('179_Wisdom of the Giant',false)"></div>
-			<div class="container"><img alt="/img\e.png" id="e" data-flag="@E" onclick="openSidebar('e',false)"></div>
-			<div class="container"><img alt="/sets\YOM-files\img\73_Bait.png" id="73_Bait" data-flag="@X" onclick="openSidebar('73_Bait',true)"></div>
-			<div class="container"><img alt="/sets\YOM-files\img\108_Valme, Champion of Darkness.png" id="108_Valme, Champion of Darkness" data-flag="@X" onclick="openSidebar('108_Valme, Champion of Darkness',false)"></div>
-			<div class="container"><img alt="/sets\YOM-files\img\143_Torn.png" id="143_Torn" data-flag="@X" onclick="openSidebar('143_Torn',false)"></div>
-			<div class="container"><img alt="/sets\YOM-files\img\235_Growth.png" id="235_Growth" data-flag="@X" onclick="openSidebar('235_Growth',true)"></div>
-			<div class="container"><img alt="/img\e.png" id="e" data-flag="@E" onclick="openSidebar('e',false)"></div>
-			<div class="container"><img alt="/img\e.png" id="e" data-flag="@E" onclick="openSidebar('e',false)"></div>
-			<div class="container"><img alt="/img\e.png" id="e" data-flag="@E" onclick="openSidebar('e',false)"></div>
-			<div class="container"><img alt="/sets\YOM-files\img\144_Voldaren Striker.png" id="144_Voldaren Striker" data-flag="@X" onclick="openSidebar('144_Voldaren Striker',false)"></div>
-			<div class="container"><img alt="/img\e.png" id="e" data-flag="@E" onclick="openSidebar('e',false)"></div>
-			<div class="container"><img alt="/img\er.png" id="er" data-flag="@E" onclick="openSidebar('er',false)"></div>
-			<div class="container"><img alt="/img\er.png" id="er" data-flag="@E" onclick="openSidebar('er',false)"></div>
-			<div class="container"><img alt="/img\er.png" id="er" data-flag="@E" onclick="openSidebar('er',false)"></div>
-			<div class="container"><img alt="/img\er.png" id="er" data-flag="@E" onclick="openSidebar('er',false)"></div>
-<div id="gold" class="anchor"></div>
-			<div class="container"><img alt="/sets\YOM-files\img\180_Arbiter of Knowledge.png" id="180_Arbiter of Knowledge" data-flag="@X" onclick="openSidebar('180_Arbiter of Knowledge',false)"></div>
-			<div class="container"><img alt="/sets\YOM-files\img\187_Brain Sprout.png" id="187_Brain Sprout" data-flag="@X" onclick="openSidebar('187_Brain Sprout',false)"></div>
-			<div class="container"><img alt="/sets\YOM-files\img\183_Barbed Devil.png" id="183_Barbed Devil" data-flag="@X" onclick="openSidebar('183_Barbed Devil',false)"></div>
-			<div class="container"><img alt="/sets\YOM-files\img\186_Bonecrush Crab.png" id="186_Bonecrush Crab" data-flag="@X" onclick="openSidebar('186_Bonecrush Crab',false)"></div>
-			<div class="container"><img alt="/sets\YOM-files\img\191_Desire for the Unknown.png" id="191_Desire for the Unknown" data-flag="@X" onclick="openSidebar('191_Desire for the Unknown',false)"></div>
-			<div class="container"><img alt="/sets\YOM-files\img\199_Frozen Over.png" id="199_Frozen Over" data-flag="@X" onclick="openSidebar('199_Frozen Over',false)"></div>
-			<div class="container"><img alt="/sets\YOM-files\img\204_Kihona, Mistress of Masks.png" id="204_Kihona, Mistress of Masks" data-flag="@X" onclick="openSidebar('204_Kihona, Mistress of Masks',false)"></div>
-			<div class="container"><img alt="/sets\YOM-files\img\190_Corpse Broker.png" id="190_Corpse Broker" data-flag="@X" onclick="openSidebar('190_Corpse Broker',false)"></div>
-			<div class="container"><img alt="/sets\YOM-files\img\201_Guardian of the Plains.png" id="201_Guardian of the Plains" data-flag="@X" onclick="openSidebar('201_Guardian of the Plains',false)"></div>
-			<div class="container"><img alt="/sets\YOM-files\img\194_Elven Planner.png" id="194_Elven Planner" data-flag="@X" onclick="openSidebar('194_Elven Planner',false)"></div>
-			<div class="container"><img alt="/sets\YOM-files\img\203_Jynn, Protector of the Nest.png" id="203_Jynn, Protector of the Nest" data-flag="@X" onclick="openSidebar('203_Jynn, Protector of the Nest',false)"></div>
-			<div class="container"><img alt="/sets\YOM-files\img\208_Mindless Chill.png" id="208_Mindless Chill" data-flag="@X" onclick="openSidebar('208_Mindless Chill',false)"></div>
-			<div class="container"><img alt="/sets\YOM-files\img\209_Phoenix Champion.png" id="209_Phoenix Champion" data-flag="@X" onclick="openSidebar('209_Phoenix Champion',false)"></div>
-			<div class="container"><img alt="/sets\YOM-files\img\206_Masked of Duskmourn.png" id="206_Masked of Duskmourn" data-flag="@X" onclick="openSidebar('206_Masked of Duskmourn',false)"></div>
-			<div class="container"><img alt="/sets\YOM-files\img\211_Ranger's Gathering.png" id="211_Rangers Gathering" data-flag="@X" onclick="openSidebar('211_Rangers Gathering',false)"></div>
-			<div class="container"><img alt="/sets\YOM-files\img\229_Friend of the Forest.png" id="229_Friend of the Forest" data-flag="@X" onclick="openSidebar('229_Friend of the Forest',false)"></div>
-			<div class="container"><img alt="/sets\YOM-files\img\216_Rooftop Percher.png" id="216_Rooftop Percher" data-flag="@X" onclick="openSidebar('216_Rooftop Percher',false)"></div>
-			<div class="container"><img alt="/sets\YOM-files\img\213_Regret.png" id="213_Regret" data-flag="@X" onclick="openSidebar('213_Regret',false)"></div>
-			<div class="container"><img alt="/sets\YOM-files\img\207_Master of the Throne.png" id="207_Master of the Throne" data-flag="@X" onclick="openSidebar('207_Master of the Throne',false)"></div>
-			<div class="container"><img alt="/sets\YOM-files\img\219_Spiritual Genesis.png" id="219_Spiritual Genesis" data-flag="@X" onclick="openSidebar('219_Spiritual Genesis',false)"></div>
-			<div class="container"><img alt="/img\e.png" id="e" data-flag="@E" onclick="openSidebar('e',false)"></div>
-			<div class="container"><img alt="/sets\YOM-files\img\221_Thieving Rodent.png" id="221_Thieving Rodent" data-flag="@X" onclick="openSidebar('221_Thieving Rodent',false)"></div>
-			<div class="container"><img alt="/sets\YOM-files\img\217_Searcher of the Damned.png" id="217_Searcher of the Damned" data-flag="@X" onclick="openSidebar('217_Searcher of the Damned',false)"></div>
-			<div class="container"><img alt="/sets\YOM-files\img\226_Urban Ransacker.png" id="226_Urban Ransacker" data-flag="@X" onclick="openSidebar('226_Urban Ransacker',false)"></div>
-			<div class="container"><img alt="/sets\YOM-files\img\231_Public Funeral.png" id="231_Public Funeral" data-flag="@X" onclick="openSidebar('231_Public Funeral',false)"></div>
-			<div class="container"><img alt="/img\e.png" id="e" data-flag="@E" onclick="openSidebar('e',false)"></div>
-			<div class="container"><img alt="/sets\YOM-files\img\228_Forgetfulness.png" id="228_Forgetfulness" data-flag="@X" onclick="openSidebar('228_Forgetfulness',false)"></div>
-			<div class="container"><img alt="/img\e.png" id="e" data-flag="@E" onclick="openSidebar('e',false)"></div>
-			<div class="container"><img alt="/sets\YOM-files\img\227_Verkes, God of the Wilds.png" id="227_Verkes, God of the Wilds" data-flag="@X" onclick="openSidebar('227_Verkes, God of the Wilds',false)"></div>
-			<div class="container"><img alt="/img\e.png" id="e" data-flag="@E" onclick="openSidebar('e',false)"></div>
-			<div class="container"><img alt="/img\er.png" id="er" data-flag="@E" onclick="openSidebar('er',false)"></div>
-			<div class="container"><img alt="/img\er.png" id="er" data-flag="@E" onclick="openSidebar('er',false)"></div>
-			<div class="container"><img alt="/img\er.png" id="er" data-flag="@E" onclick="openSidebar('er',false)"></div>
-			<div class="container"><img alt="/img\er.png" id="er" data-flag="@E" onclick="openSidebar('er',false)"></div>
-			<div class="container"><img alt="/img\er.png" id="er" data-flag="@E" onclick="openSidebar('er',false)"></div>
-			<div class="container"><img alt="/sets\YOM-files\img\182_Aurin, Shrine Spectre.png" id="182_Aurin, Shrine Spectre" data-flag="@X" onclick="openSidebar('182_Aurin, Shrine Spectre',false)"></div>
-			<div class="container"><img data-alt_src="/sets\YOM-files\img\188_Budding Pyromancer_back.png" alt="/sets\YOM-files\img\188_Budding Pyromancer_front.png" id="188_Budding Pyromancer" data-flag="@XD" onclick="openSidebar('188_Budding Pyromancer',false)"><button class="flip-btn" onclick="imgFlip('188_Budding Pyromancer')"></button></div>
-			<div class="container"><img alt="/sets\YOM-files\img\185_Bog-Sworn Protector.png" id="185_Bog-Sworn Protector" data-flag="@X" onclick="openSidebar('185_Bog-Sworn Protector',false)"></div>
-			<div class="container"><img alt="/sets\YOM-files\img\181_Ashheart Recruiter.png" id="181_Ashheart Recruiter" data-flag="@X" onclick="openSidebar('181_Ashheart Recruiter',false)"></div>
-			<div class="container"><img alt="/sets\YOM-files\img\192_Differing Tales.png" id="192_Differing Tales" data-flag="@X" onclick="openSidebar('192_Differing Tales',false)"></div>
-			<div class="container"><img alt="/sets\YOM-files\img\196_The Everyman's Guide.png" id="196_The Everymans Guide" data-flag="@X" onclick="openSidebar('196_The Everymans Guide',false)"></div>
-			<div class="container"><img alt="/sets\YOM-files\img\205_Machine Blueprints.png" id="205_Machine Blueprints" data-flag="@X" onclick="openSidebar('205_Machine Blueprints',false)"></div>
-			<div class="container"><img alt="/sets\YOM-files\img\195_Empowered Skeleton.png" id="195_Empowered Skeleton" data-flag="@X" onclick="openSidebar('195_Empowered Skeleton',false)"></div>
-			<div class="container"><img alt="/sets\YOM-files\img\184_Blade Dancer.png" id="184_Blade Dancer" data-flag="@X" onclick="openSidebar('184_Blade Dancer',false)"></div>
-			<div class="container"><img alt="/sets\YOM-files\img\193_Efficient Fisherman.png" id="193_Efficient Fisherman" data-flag="@X" onclick="openSidebar('193_Efficient Fisherman',false)"></div>
-			<div class="container"><img alt="/sets\YOM-files\img\197_A Fleeting Life.png" id="197_A Fleeting Life" data-flag="@X" onclick="openSidebar('197_A Fleeting Life',false)"></div>
-			<div class="container"><img alt="/sets\YOM-files\img\222_Thoughtgorger Weird.png" id="222_Thoughtgorger Weird" data-flag="@X" onclick="openSidebar('222_Thoughtgorger Weird',false)"></div>
-			<div class="container"><img alt="/sets\YOM-files\img\200_Gravetender.png" id="200_Gravetender" data-flag="@X" onclick="openSidebar('200_Gravetender',false)"></div>
-			<div class="container"><img alt="/sets\YOM-files\img\202_Heroic Knight.png" id="202_Heroic Knight" data-flag="@X" onclick="openSidebar('202_Heroic Knight',false)"></div>
-			<div class="container"><img alt="/sets\YOM-files\img\210_The Pool of Reflection.png" id="210_The Pool of Reflection" data-flag="@X" onclick="openSidebar('210_The Pool of Reflection',false)"></div>
-			<div class="container"><img alt="/sets\YOM-files\img\198_Friend of the Lost.png" id="198_Friend of the Lost" data-flag="@X" onclick="openSidebar('198_Friend of the Lost',false)"></div>
-			<div class="container"><img alt="/sets\YOM-files\img\223_Thousand Year Replicant.png" id="223_Thousand Year Replicant" data-flag="@X" onclick="openSidebar('223_Thousand Year Replicant',false)"></div>
-			<div class="container"><img alt="/sets\YOM-files\img\215_Revitalize the Lands.png" id="215_Revitalize the Lands" data-flag="@X" onclick="openSidebar('215_Revitalize the Lands',false)"></div>
-			<div class="container"><img alt="/sets\YOM-files\img\212_Ravnican Titan.png" id="212_Ravnican Titan" data-flag="@X" onclick="openSidebar('212_Ravnican Titan',false)"></div>
-			<div class="container"><img alt="/sets\YOM-files\img\218_Spiraling Growth.png" id="218_Spiraling Growth" data-flag="@X" onclick="openSidebar('218_Spiraling Growth',false)"></div>
-			<div class="container"><img alt="/sets\YOM-files\img\214_Return to Spirit.png" id="214_Return to Spirit" data-flag="@X" onclick="openSidebar('214_Return to Spirit',false)"></div>
-			<div class="container"><img alt="/sets\YOM-files\img\224_Trash Heap Architect.png" id="224_Trash Heap Architect" data-flag="@X" onclick="openSidebar('224_Trash Heap Architect',false)"></div>
-			<div class="container"><img alt="/sets\YOM-files\img\234_Unfallen Phyrexian.png" id="234_Unfallen Phyrexian" data-flag="@X" onclick="openSidebar('234_Unfallen Phyrexian',false)"></div>
-			<div class="container"><img alt="/sets\YOM-files\img\232_Spiritual Resolve.png" id="232_Spiritual Resolve" data-flag="@X" onclick="openSidebar('232_Spiritual Resolve',false)"></div>
-			<div class="container"><img alt="/sets\YOM-files\img\230_Guardian of the Wilds.png" id="230_Guardian of the Wilds" data-flag="@X" onclick="openSidebar('230_Guardian of the Wilds',false)"></div>
-			<div class="container"><img alt="/sets\YOM-files\img\220_Sunrise Champion.png" id="220_Sunrise Champion" data-flag="@X" onclick="openSidebar('220_Sunrise Champion',false)"></div>
-			<div class="container"><img alt="/sets\YOM-files\img\225_Unleashed Epiphany.png" id="225_Unleashed Epiphany" data-flag="@X" onclick="openSidebar('225_Unleashed Epiphany',false)"></div>
-			<div class="container"><img alt="/img\e.png" id="e" data-flag="@E" onclick="openSidebar('e',false)"></div>
-			<div class="container"><img alt="/img\e.png" id="e" data-flag="@E" onclick="openSidebar('e',false)"></div>
-			<div class="container"><img alt="/img\e.png" id="e" data-flag="@E" onclick="openSidebar('e',false)"></div>
-			<div class="container"><img alt="/sets\YOM-files\img\233_Strength of the Grave.png" id="233_Strength of the Grave" data-flag="@X" onclick="openSidebar('233_Strength of the Grave',false)"></div>
-			<div class="container"><img alt="/img\e.png" id="e" data-flag="@E" onclick="openSidebar('e',false)"></div>
-			<div class="container"><img alt="/img\e.png" id="e" data-flag="@E" onclick="openSidebar('e',false)"></div>
-			<div class="container"><img alt="/img\e.png" id="e" data-flag="@E" onclick="openSidebar('e',false)"></div>
-			<div class="container"><img alt="/img\e.png" id="e" data-flag="@E" onclick="openSidebar('e',false)"></div>
-			<div class="container"><img alt="/img\er.png" id="er" data-flag="@E" onclick="openSidebar('er',false)"></div>
-			<div class="container"><img alt="/img\er.png" id="er" data-flag="@E" onclick="openSidebar('er',false)"></div>
-			<div class="container"><img alt="/img\er.png" id="er" data-flag="@E" onclick="openSidebar('er',false)"></div>
-			<div class="container"><img alt="/img\er.png" id="er" data-flag="@E" onclick="openSidebar('er',false)"></div>
-<div id="colorless" class="anchor"></div>
-			<div class="container"><img alt="/sets\YOM-files\img\1_Envoy of Kozilek.png" id="1_Envoy of Kozilek" data-flag="@X" onclick="openSidebar('1_Envoy of Kozilek',false)"></div>
-			<div class="container"><img alt="/sets\YOM-files\img\2_Gifted Warlock.png" id="2_Gifted Warlock" data-flag="@X" onclick="openSidebar('2_Gifted Warlock',false)"></div>
-			<div class="container"><img alt="/sets\YOM-files\img\3_Moonbound Horror.png" id="3_Moonbound Horror" data-flag="@X" onclick="openSidebar('3_Moonbound Horror',false)"></div>
-			<div class="container"><img alt="/sets\YOM-files\img\9_Cave Trapper.png" id="9_Cave Trapper" data-flag="@X" onclick="openSidebar('9_Cave Trapper',false)"></div>
-			<div class="container"><img alt="/sets\YOM-files\img\157_Land-Drawn Abhorrent.png" id="157_Land-Drawn Abhorrent" data-flag="@X" onclick="openSidebar('157_Land-Drawn Abhorrent',false)"></div>
-			<div class="container"><img alt="/sets\YOM-files\img\189_Caller of the Scions.png" id="189_Caller of the Scions" data-flag="@X" onclick="openSidebar('189_Caller of the Scions',false)"></div>
-			<div class="container"><img alt="/sets\YOM-files\img\236_The Aegis Shield.png" id="236_The Aegis Shield" data-flag="@X" onclick="openSidebar('236_The Aegis Shield',false)"></div>
-			<div class="container"><img alt="/sets\YOM-files\img\237_Arcbound Prism.png" id="237_Arcbound Prism" data-flag="@X" onclick="openSidebar('237_Arcbound Prism',false)"></div>
-			<div class="container"><img alt="/sets\YOM-files\img\238_Avishkari Scout Pod.png" id="238_Avishkari Scout Pod" data-flag="@X" onclick="openSidebar('238_Avishkari Scout Pod',false)"></div>
-			<div class="container"><img alt="/sets\YOM-files\img\239_Basin of Phyrexian Ichor.png" id="239_Basin of Phyrexian Ichor" data-flag="@X" onclick="openSidebar('239_Basin of Phyrexian Ichor',false)"></div>
-			<div class="container"><img alt="/sets\YOM-files\img\240_Broken Mimic.png" id="240_Broken Mimic" data-flag="@X" onclick="openSidebar('240_Broken Mimic',false)"></div>
-			<div class="container"><img alt="/sets\YOM-files\img\241_Darksteel's Ambition.png" id="241_Darksteels Ambition" data-flag="@X" onclick="openSidebar('241_Darksteels Ambition',false)"></div>
-			<div class="container"><img alt="/sets\YOM-files\img\242_The False Grail.png" id="242_The False Grail" data-flag="@X" onclick="openSidebar('242_The False Grail',false)"></div>
-			<div class="container"><img alt="/sets\YOM-files\img\243_Illuminating Lotus.png" id="243_Illuminating Lotus" data-flag="@X" onclick="openSidebar('243_Illuminating Lotus',false)"></div>
-			<div class="container"><img alt="/sets\YOM-files\img\244_Lazotep Talisman.png" id="244_Lazotep Talisman" data-flag="@X" onclick="openSidebar('244_Lazotep Talisman',false)"></div>
-			<div class="container"><img alt="/sets\YOM-files\img\245_Lotus Planter.png" id="245_Lotus Planter" data-flag="@X" onclick="openSidebar('245_Lotus Planter',false)"></div>
-			<div class="container"><img alt="/sets\YOM-files\img\246_Mox Jacinth.png" id="246_Mox Jacinth" data-flag="@X" onclick="openSidebar('246_Mox Jacinth',false)"></div>
-			<div class="container"><img alt="/sets\YOM-files\img\247_Pavel's Talisman.png" id="247_Pavels Talisman" data-flag="@X" onclick="openSidebar('247_Pavels Talisman',false)"></div>
-			<div class="container"><img alt="/sets\YOM-files\img\248_Rime-Frosted Horn.png" id="248_Rime-Frosted Horn" data-flag="@X" onclick="openSidebar('248_Rime-Frosted Horn',false)"></div>
-			<div class="container"><img alt="/sets\YOM-files\img\249_Scrap Collector.png" id="249_Scrap Collector" data-flag="@X" onclick="openSidebar('249_Scrap Collector',false)"></div>
-			<div class="container"><img alt="/sets\YOM-files\img\250_Solar Plant.png" id="250_Solar Plant" data-flag="@X" onclick="openSidebar('250_Solar Plant',false)"></div>
-			<div class="container"><img alt="/sets\YOM-files\img\251_Unassuming Tuxedo.png" id="251_Unassuming Tuxedo" data-flag="@X" onclick="openSidebar('251_Unassuming Tuxedo',false)"></div>
-			<div class="container"><img alt="/img\e.png" id="e" data-flag="@E" onclick="openSidebar('e',false)"></div>
-			<div class="container"><img alt="/img\e.png" id="e" data-flag="@E" onclick="openSidebar('e',false)"></div>
-			<div class="container"><img alt="/img\e.png" id="e" data-flag="@E" onclick="openSidebar('e',false)"></div>
-			<div class="container"><img alt="/img\er.png" id="er" data-flag="@E" onclick="openSidebar('er',false)"></div>
-			<div class="container"><img alt="/img\er.png" id="er" data-flag="@E" onclick="openSidebar('er',false)"></div>
-			<div class="container"><img alt="/img\er.png" id="er" data-flag="@E" onclick="openSidebar('er',false)"></div>
-			<div class="container"><img alt="/img\er.png" id="er" data-flag="@E" onclick="openSidebar('er',false)"></div>
-			<div class="container"><img alt="/img\er.png" id="er" data-flag="@E" onclick="openSidebar('er',false)"></div>
-			<div class="container"><img alt="/sets\YOM-files\img\260_Temple to Order.png" id="260_Temple to Order" data-flag="@X" onclick="openSidebar('260_Temple to Order',false)"></div>
-			<div class="container"><img alt="/sets\YOM-files\img\259_Temple to Oblivion.png" id="259_Temple to Oblivion" data-flag="@X" onclick="openSidebar('259_Temple to Oblivion',false)"></div>
-			<div class="container"><img alt="/sets\YOM-files\img\262_Temple to Vice.png" id="262_Temple to Vice" data-flag="@X" onclick="openSidebar('262_Temple to Vice',false)"></div>
-			<div class="container"><img alt="/sets\YOM-files\img\258_Temple to Instinct.png" id="258_Temple to Instinct" data-flag="@X" onclick="openSidebar('258_Temple to Instinct',false)"></div>
-			<div class="container"><img alt="/sets\YOM-files\img\254_Temple to Fellowship.png" id="254_Temple to Fellowship" data-flag="@X" onclick="openSidebar('254_Temple to Fellowship',false)"></div>
-			<div class="container"><img alt="/img\er.png" id="er" data-flag="@E" onclick="openSidebar('er',false)"></div>
-			<div class="container"><img alt="/img\er.png" id="er" data-flag="@E" onclick="openSidebar('er',false)"></div>
-			<div class="container"><img alt="/img\er.png" id="er" data-flag="@E" onclick="openSidebar('er',false)"></div>
-			<div class="container"><img alt="/img\er.png" id="er" data-flag="@E" onclick="openSidebar('er',false)"></div>
-			<div class="container"><img alt="/img\er.png" id="er" data-flag="@E" onclick="openSidebar('er',false)"></div>
-			<div class="container"><img alt="/sets\YOM-files\img\256_Temple to Heirarchy.png" id="256_Temple to Heirarchy" data-flag="@X" onclick="openSidebar('256_Temple to Heirarchy',false)"></div>
-			<div class="container"><img alt="/sets\YOM-files\img\257_Temple to Innovation.png" id="257_Temple to Innovation" data-flag="@X" onclick="openSidebar('257_Temple to Innovation',false)"></div>
-			<div class="container"><img alt="/sets\YOM-files\img\261_Temple to Remembrance.png" id="261_Temple to Remembrance" data-flag="@X" onclick="openSidebar('261_Temple to Remembrance',false)"></div>
-			<div class="container"><img alt="/sets\YOM-files\img\255_Temple to Fortitude.png" id="255_Temple to Fortitude" data-flag="@X" onclick="openSidebar('255_Temple to Fortitude',false)"></div>
-			<div class="container"><img alt="/sets\YOM-files\img\253_Temple to Advancement.png" id="253_Temple to Advancement" data-flag="@X" onclick="openSidebar('253_Temple to Advancement',false)"></div>
-			<div class="container"><img alt="/img\er.png" id="er" data-flag="@E" onclick="openSidebar('er',false)"></div>
-			<div class="container"><img alt="/img\er.png" id="er" data-flag="@E" onclick="openSidebar('er',false)"></div>
-			<div class="container"><img alt="/img\er.png" id="er" data-flag="@E" onclick="openSidebar('er',false)"></div>
-			<div class="container"><img alt="/img\er.png" id="er" data-flag="@E" onclick="openSidebar('er',false)"></div>
-			<div class="container"><img alt="/img\er.png" id="er" data-flag="@E" onclick="openSidebar('er',false)"></div>
-			<div class="container"><img alt="/sets\YOM-files\img\252_City of Belonging.png" id="252_City of Belonging" data-flag="@X" onclick="openSidebar('252_City of Belonging',false)"></div>
-			<div class="container"><img alt="/sets\YOM-files\img\263_Thran Factory.png" id="263_Thran Factory" data-flag="@X" onclick="openSidebar('263_Thran Factory',false)"></div>
-			<div class="container"><img alt="/img\e.png" id="e" data-flag="@E" onclick="openSidebar('e',false)"></div>
-			<div class="container"><img alt="/img\e.png" id="e" data-flag="@E" onclick="openSidebar('e',false)"></div>
-			<div class="container"><img alt="/img\e.png" id="e" data-flag="@E" onclick="openSidebar('e',false)"></div>
-			<div class="container"><img alt="/img\er.png" id="er" data-flag="@E" onclick="openSidebar('er',false)"></div>
-			<div class="container"><img alt="/img\er.png" id="er" data-flag="@E" onclick="openSidebar('er',false)"></div>
-			<div class="container"><img alt="/img\er.png" id="er" data-flag="@E" onclick="openSidebar('er',false)"></div>
-			<div class="container"><img alt="/img\er.png" id="er" data-flag="@E" onclick="openSidebar('er',false)"></div>
-			<div class="container"><img alt="/img\er.png" id="er" data-flag="@E" onclick="openSidebar('er',false)"></div>
+					<div class="container"><img loading="lazy" alt="sets\YOM-files\img\228.png" id="YOM_228" data-flag="@X" onclick="openSidebar('YOM_228',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\YOM-files\img\119.png" id="YOM_119" data-flag="@X" onclick="openSidebar('YOM_119',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\YOM-files\img\158.png" id="YOM_158" data-flag="@X" onclick="openSidebar('YOM_158',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\YOM-files\img\303.png" id="YOM_303" data-flag="@X" onclick="openSidebar('YOM_303',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\YOM-files\img\192.png" id="YOM_192" data-flag="@X" onclick="openSidebar('YOM_192',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\YOM-files\img\268.png" id="YOM_268" data-flag="@X" onclick="openSidebar('YOM_268',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\YOM-files\img\275.png" id="YOM_275" data-flag="@X" onclick="openSidebar('YOM_275',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\YOM-files\img\187.png" id="YOM_187" data-flag="@X" onclick="openSidebar('YOM_187',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\YOM-files\img\226.png" id="YOM_226" data-flag="@X" onclick="openSidebar('YOM_226',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\YOM-files\img\124.png" id="YOM_124" data-flag="@X" onclick="openSidebar('YOM_124',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\YOM-files\img\280.png" id="YOM_280" data-flag="@X" onclick="openSidebar('YOM_280',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\YOM-files\img\248.png" id="YOM_248" data-flag="@X" onclick="openSidebar('YOM_248',false)"></div>
+				<div class="container"><img loading="lazy" data-alt_src="sets\YOM-files\img\382_back.png" alt="sets\YOM-files\img\382_front.png" id="YOM_382" data-flag="@XD" onclick="openSidebar('YOM_382',false)"><button class="flip-btn" onclick="imgFlip('YOM_382')"></button></div>
+				<div class="container"><img loading="lazy" alt="sets\YOM-files\img\223.png" id="YOM_223" data-flag="@X" onclick="openSidebar('YOM_223',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\YOM-files\img\242.png" id="YOM_242" data-flag="@X" onclick="openSidebar('YOM_242',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\YOM-files\img\142.png" id="YOM_142" data-flag="@X" onclick="openSidebar('YOM_142',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\YOM-files\img\195.png" id="YOM_195" data-flag="@X" onclick="openSidebar('YOM_195',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\YOM-files\img\272.png" id="YOM_272" data-flag="@X" onclick="openSidebar('YOM_272',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\YOM-files\img\99.png" id="YOM_99" data-flag="@X" onclick="openSidebar('YOM_99',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\YOM-files\img\26.png" id="YOM_26" data-flag="@X" onclick="openSidebar('YOM_26',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\YOM-files\img\254.png" id="YOM_254" data-flag="@X" onclick="openSidebar('YOM_254',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\YOM-files\img\213.png" id="YOM_213" data-flag="@X" onclick="openSidebar('YOM_213',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\YOM-files\img\40.png" id="YOM_40" data-flag="@X" onclick="openSidebar('YOM_40',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\YOM-files\img\291.png" id="YOM_291" data-flag="@X" onclick="openSidebar('YOM_291',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\YOM-files\img\191.png" id="YOM_191" data-flag="@X" onclick="openSidebar('YOM_191',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\YOM-files\img\149.png" id="YOM_149" data-flag="@X" onclick="openSidebar('YOM_149',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\YOM-files\img\127.png" id="YOM_127" data-flag="@X" onclick="openSidebar('YOM_127',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\YOM-files\img\256.png" id="YOM_256" data-flag="@X" onclick="openSidebar('YOM_256',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\YOM-files\img\89.png" id="YOM_89" data-flag="@X" onclick="openSidebar('YOM_89',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\YOM-files\img\179.png" id="YOM_179" data-flag="@X" onclick="openSidebar('YOM_179',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\YOM-files\img\29.png" id="YOM_29" data-flag="@X" onclick="openSidebar('YOM_29',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\YOM-files\img\85.png" id="YOM_85" data-flag="@X" onclick="openSidebar('YOM_85',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\YOM-files\img\214.png" id="YOM_214" data-flag="@X" onclick="openSidebar('YOM_214',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\YOM-files\img\86.png" id="YOM_86" data-flag="@X" onclick="openSidebar('YOM_86',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\YOM-files\img\3.png" id="YOM_3" data-flag="@X" onclick="openSidebar('YOM_3',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\YOM-files\img\198.png" id="YOM_198" data-flag="@X" onclick="openSidebar('YOM_198',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\YOM-files\img\269.png" id="YOM_269" data-flag="@X" onclick="openSidebar('YOM_269',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\YOM-files\img\150.png" id="YOM_150" data-flag="@X" onclick="openSidebar('YOM_150',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\YOM-files\img\188.png" id="YOM_188" data-flag="@X" onclick="openSidebar('YOM_188',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\YOM-files\img\14.png" id="YOM_14" data-flag="@X" onclick="openSidebar('YOM_14',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\YOM-files\img\298.png" id="YOM_298" data-flag="@X" onclick="openSidebar('YOM_298',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\YOM-files\img\70.png" id="YOM_70" data-flag="@X" onclick="openSidebar('YOM_70',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\YOM-files\img\174.png" id="YOM_174" data-flag="@X" onclick="openSidebar('YOM_174',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\YOM-files\img\211.png" id="YOM_211" data-flag="@X" onclick="openSidebar('YOM_211',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\YOM-files\img\9.png" id="YOM_9" data-flag="@X" onclick="openSidebar('YOM_9',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\YOM-files\img\289.png" id="YOM_289" data-flag="@X" onclick="openSidebar('YOM_289',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\YOM-files\img\178.png" id="YOM_178" data-flag="@X" onclick="openSidebar('YOM_178',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\YOM-files\img\95.png" id="YOM_95" data-flag="@X" onclick="openSidebar('YOM_95',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\YOM-files\img\283.png" id="YOM_283" data-flag="@X" onclick="openSidebar('YOM_283',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\YOM-files\img\251.png" id="YOM_251" data-flag="@X" onclick="openSidebar('YOM_251',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\YOM-files\img\160.png" id="YOM_160" data-flag="@X" onclick="openSidebar('YOM_160',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\YOM-files\img\300.png" id="YOM_300" data-flag="@X" onclick="openSidebar('YOM_300',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\YOM-files\img\141.png" id="YOM_141" data-flag="@X" onclick="openSidebar('YOM_141',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\YOM-files\img\111.png" id="YOM_111" data-flag="@X" onclick="openSidebar('YOM_111',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\YOM-files\img\221.png" id="YOM_221" data-flag="@X" onclick="openSidebar('YOM_221',false)"></div>
+				<div class="container"><img loading="lazy" data-alt_src="sets\YOM-files\img\393_back.png" alt="sets\YOM-files\img\393_front.png" id="YOM_393" data-flag="@XD" onclick="openSidebar('YOM_393',false)"><button class="flip-btn" onclick="imgFlip('YOM_393')"></button></div>
+				<div class="container"><img loading="lazy" alt="sets\YOM-files\img\35.png" id="YOM_35" data-flag="@X" onclick="openSidebar('YOM_35',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\YOM-files\img\20.png" id="YOM_20" data-flag="@X" onclick="openSidebar('YOM_20',false)"></div>
+				<div class="container"><img loading="lazy" data-alt_src="sets\YOM-files\img\391_back.png" alt="sets\YOM-files\img\391_front.png" id="YOM_391" data-flag="@XD" onclick="openSidebar('YOM_391',false)"><button class="flip-btn" onclick="imgFlip('YOM_391')"></button></div>
+				<div class="container"><img loading="lazy" alt="sets\YOM-files\img\186.png" id="YOM_186" data-flag="@X" onclick="openSidebar('YOM_186',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\YOM-files\img\120.png" id="YOM_120" data-flag="@X" onclick="openSidebar('YOM_120',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\YOM-files\img\267.png" id="YOM_267" data-flag="@X" onclick="openSidebar('YOM_267',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\YOM-files\img\210.png" id="YOM_210" data-flag="@X" onclick="openSidebar('YOM_210',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\YOM-files\img\277.png" id="YOM_277" data-flag="@X" onclick="openSidebar('YOM_277',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\YOM-files\img\64.png" id="YOM_64" data-flag="@X" onclick="openSidebar('YOM_64',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\YOM-files\img\184.png" id="YOM_184" data-flag="@X" onclick="openSidebar('YOM_184',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\YOM-files\img\131.png" id="YOM_131" data-flag="@X" onclick="openSidebar('YOM_131',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\YOM-files\img\157.png" id="YOM_157" data-flag="@X" onclick="openSidebar('YOM_157',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\YOM-files\img\22.png" id="YOM_22" data-flag="@X" onclick="openSidebar('YOM_22',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\YOM-files\img\196.png" id="YOM_196" data-flag="@X" onclick="openSidebar('YOM_196',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\YOM-files\img\66.png" id="YOM_66" data-flag="@X" onclick="openSidebar('YOM_66',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\YOM-files\img\97.png" id="YOM_97" data-flag="@X" onclick="openSidebar('YOM_97',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\YOM-files\img\102.png" id="YOM_102" data-flag="@X" onclick="openSidebar('YOM_102',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\YOM-files\img\43.png" id="YOM_43" data-flag="@X" onclick="openSidebar('YOM_43',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\YOM-files\img\108.png" id="YOM_108" data-flag="@X" onclick="openSidebar('YOM_108',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\YOM-files\img\144.png" id="YOM_144" data-flag="@X" onclick="openSidebar('YOM_144',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\YOM-files\img\56.png" id="YOM_56" data-flag="@X" onclick="openSidebar('YOM_56',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\YOM-files\img\0.png" id="YOM_0" data-flag="@X" onclick="openSidebar('YOM_0',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\YOM-files\img\285.png" id="YOM_285" data-flag="@X" onclick="openSidebar('YOM_285',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\YOM-files\img\13.png" id="YOM_13" data-flag="@X" onclick="openSidebar('YOM_13',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\YOM-files\img\129.png" id="YOM_129" data-flag="@X" onclick="openSidebar('YOM_129',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\YOM-files\img\147.png" id="YOM_147" data-flag="@X" onclick="openSidebar('YOM_147',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\YOM-files\img\189.png" id="YOM_189" data-flag="@X" onclick="openSidebar('YOM_189',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\YOM-files\img\94.png" id="YOM_94" data-flag="@X" onclick="openSidebar('YOM_94',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\YOM-files\img\132.png" id="YOM_132" data-flag="@X" onclick="openSidebar('YOM_132',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\YOM-files\img\105.png" id="YOM_105" data-flag="@X" onclick="openSidebar('YOM_105',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\YOM-files\img\253.png" id="YOM_253" data-flag="@X" onclick="openSidebar('YOM_253',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\YOM-files\img\227.png" id="YOM_227" data-flag="@X" onclick="openSidebar('YOM_227',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\YOM-files\img\79.png" id="YOM_79" data-flag="@X" onclick="openSidebar('YOM_79',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\YOM-files\img\146.png" id="YOM_146" data-flag="@X" onclick="openSidebar('YOM_146',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\YOM-files\img\117.png" id="YOM_117" data-flag="@X" onclick="openSidebar('YOM_117',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\YOM-files\img\39.png" id="YOM_39" data-flag="@X" onclick="openSidebar('YOM_39',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\YOM-files\img\151.png" id="YOM_151" data-flag="@X" onclick="openSidebar('YOM_151',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\YOM-files\img\134.png" id="YOM_134" data-flag="@X" onclick="openSidebar('YOM_134',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\YOM-files\img\138.png" id="YOM_138" data-flag="@X" onclick="openSidebar('YOM_138',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\YOM-files\img\36.png" id="YOM_36" data-flag="@X" onclick="openSidebar('YOM_36',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\YOM-files\img\24.png" id="YOM_24" data-flag="@X" onclick="openSidebar('YOM_24',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\YOM-files\img\241.png" id="YOM_241" data-flag="@X" onclick="openSidebar('YOM_241',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\YOM-files\img\279.png" id="YOM_279" data-flag="@X" onclick="openSidebar('YOM_279',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\YOM-files\img\90.png" id="YOM_90" data-flag="@X" onclick="openSidebar('YOM_90',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\YOM-files\img\216.png" id="YOM_216" data-flag="@X" onclick="openSidebar('YOM_216',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\YOM-files\img\287.png" id="YOM_287" data-flag="@X" onclick="openSidebar('YOM_287',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\YOM-files\img\222.png" id="YOM_222" data-flag="@X" onclick="openSidebar('YOM_222',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\YOM-files\img\55.png" id="YOM_55" data-flag="@X" onclick="openSidebar('YOM_55',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\YOM-files\img\11.png" id="YOM_11" data-flag="@X" onclick="openSidebar('YOM_11',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\YOM-files\img\115.png" id="YOM_115" data-flag="@X" onclick="openSidebar('YOM_115',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\YOM-files\img\53.png" id="YOM_53" data-flag="@X" onclick="openSidebar('YOM_53',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\YOM-files\img\82.png" id="YOM_82" data-flag="@X" onclick="openSidebar('YOM_82',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\YOM-files\img\33.png" id="YOM_33" data-flag="@X" onclick="openSidebar('YOM_33',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\YOM-files\img\172.png" id="YOM_172" data-flag="@X" onclick="openSidebar('YOM_172',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\YOM-files\img\112.png" id="YOM_112" data-flag="@X" onclick="openSidebar('YOM_112',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\YOM-files\img\91.png" id="YOM_91" data-flag="@X" onclick="openSidebar('YOM_91',false)"></div>
+				<div class="container"><img loading="lazy" data-alt_src="sets\YOM-files\img\295_back.png" alt="sets\YOM-files\img\295_front.png" id="YOM_295" data-flag="@XD" onclick="openSidebar('YOM_295',true)"><button class="flip-btn" onclick="imgFlip('YOM_295')"></button></div>
+				<div class="container"><img loading="lazy" alt="sets\YOM-files\img\385.png" id="YOM_385" data-flag="@X" onclick="openSidebar('YOM_385',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\YOM-files\img\156.png" id="YOM_156" data-flag="@X" onclick="openSidebar('YOM_156',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\YOM-files\img\162.png" id="YOM_162" data-flag="@X" onclick="openSidebar('YOM_162',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\YOM-files\img\110.png" id="YOM_110" data-flag="@X" onclick="openSidebar('YOM_110',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\YOM-files\img\4.png" id="YOM_4" data-flag="@X" onclick="openSidebar('YOM_4',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\YOM-files\img\130.png" id="YOM_130" data-flag="@X" onclick="openSidebar('YOM_130',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\YOM-files\img\286.png" id="YOM_286" data-flag="@X" onclick="openSidebar('YOM_286',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\YOM-files\img\57.png" id="YOM_57" data-flag="@X" onclick="openSidebar('YOM_57',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\YOM-files\img\63.png" id="YOM_63" data-flag="@X" onclick="openSidebar('YOM_63',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\YOM-files\img\140.png" id="YOM_140" data-flag="@X" onclick="openSidebar('YOM_140',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\YOM-files\img\231.png" id="YOM_231" data-flag="@X" onclick="openSidebar('YOM_231',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\YOM-files\img\145.png" id="YOM_145" data-flag="@X" onclick="openSidebar('YOM_145',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\YOM-files\img\236.png" id="YOM_236" data-flag="@X" onclick="openSidebar('YOM_236',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\YOM-files\img\252.png" id="YOM_252" data-flag="@X" onclick="openSidebar('YOM_252',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\YOM-files\img\30.png" id="YOM_30" data-flag="@X" onclick="openSidebar('YOM_30',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\YOM-files\img\42.png" id="YOM_42" data-flag="@X" onclick="openSidebar('YOM_42',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\YOM-files\img\123.png" id="YOM_123" data-flag="@X" onclick="openSidebar('YOM_123',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\YOM-files\img\44.png" id="YOM_44" data-flag="@X" onclick="openSidebar('YOM_44',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\YOM-files\img\270.png" id="YOM_270" data-flag="@X" onclick="openSidebar('YOM_270',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\YOM-files\img\282.png" id="YOM_282" data-flag="@X" onclick="openSidebar('YOM_282',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\YOM-files\img\246.png" id="YOM_246" data-flag="@X" onclick="openSidebar('YOM_246',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\YOM-files\img\87.png" id="YOM_87" data-flag="@X" onclick="openSidebar('YOM_87',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\YOM-files\img\62.png" id="YOM_62" data-flag="@X" onclick="openSidebar('YOM_62',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\YOM-files\img\133.png" id="YOM_133" data-flag="@X" onclick="openSidebar('YOM_133',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\YOM-files\img\37.png" id="YOM_37" data-flag="@X" onclick="openSidebar('YOM_37',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\YOM-files\img\250.png" id="YOM_250" data-flag="@X" onclick="openSidebar('YOM_250',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\YOM-files\img\288.png" id="YOM_288" data-flag="@X" onclick="openSidebar('YOM_288',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\YOM-files\img\83.png" id="YOM_83" data-flag="@X" onclick="openSidebar('YOM_83',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\YOM-files\img\137.png" id="YOM_137" data-flag="@X" onclick="openSidebar('YOM_137',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\YOM-files\img\34.png" id="YOM_34" data-flag="@X" onclick="openSidebar('YOM_34',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\YOM-files\img\384.png" id="YOM_384" data-flag="@X" onclick="openSidebar('YOM_384',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\YOM-files\img\28.png" id="YOM_28" data-flag="@X" onclick="openSidebar('YOM_28',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\YOM-files\img\183.png" id="YOM_183" data-flag="@X" onclick="openSidebar('YOM_183',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\YOM-files\img\296.png" id="YOM_296" data-flag="@X" onclick="openSidebar('YOM_296',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\YOM-files\img\78.png" id="YOM_78" data-flag="@X" onclick="openSidebar('YOM_78',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\YOM-files\img\293.png" id="YOM_293" data-flag="@X" onclick="openSidebar('YOM_293',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\YOM-files\img\194.png" id="YOM_194" data-flag="@X" onclick="openSidebar('YOM_194',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\YOM-files\img\224.png" id="YOM_224" data-flag="@X" onclick="openSidebar('YOM_224',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\YOM-files\img\181.png" id="YOM_181" data-flag="@X" onclick="openSidebar('YOM_181',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\YOM-files\img\60.png" id="YOM_60" data-flag="@X" onclick="openSidebar('YOM_60',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\YOM-files\img\122.png" id="YOM_122" data-flag="@X" onclick="openSidebar('YOM_122',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\YOM-files\img\247.png" id="YOM_247" data-flag="@X" onclick="openSidebar('YOM_247',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\YOM-files\img\65.png" id="YOM_65" data-flag="@X" onclick="openSidebar('YOM_65',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\YOM-files\img\234.png" id="YOM_234" data-flag="@X" onclick="openSidebar('YOM_234',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\YOM-files\img\19.png" id="YOM_19" data-flag="@X" onclick="openSidebar('YOM_19',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\YOM-files\img\135.png" id="YOM_135" data-flag="@X" onclick="openSidebar('YOM_135',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\YOM-files\img\152.png" id="YOM_152" data-flag="@X" onclick="openSidebar('YOM_152',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\YOM-files\img\16.png" id="YOM_16" data-flag="@X" onclick="openSidebar('YOM_16',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\YOM-files\img\193.png" id="YOM_193" data-flag="@X" onclick="openSidebar('YOM_193',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\YOM-files\img\107.png" id="YOM_107" data-flag="@X" onclick="openSidebar('YOM_107',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\YOM-files\img\104.png" id="YOM_104" data-flag="@X" onclick="openSidebar('YOM_104',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\YOM-files\img\32.png" id="YOM_32" data-flag="@X" onclick="openSidebar('YOM_32',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\YOM-files\img\88.png" id="YOM_88" data-flag="@X" onclick="openSidebar('YOM_88',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\YOM-files\img\238.png" id="YOM_238" data-flag="@X" onclick="openSidebar('YOM_238',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\YOM-files\img\153.png" id="YOM_153" data-flag="@X" onclick="openSidebar('YOM_153',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\YOM-files\img\173.png" id="YOM_173" data-flag="@X" onclick="openSidebar('YOM_173',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\YOM-files\img\51.png" id="YOM_51" data-flag="@X" onclick="openSidebar('YOM_51',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\YOM-files\img\185.png" id="YOM_185" data-flag="@X" onclick="openSidebar('YOM_185',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\YOM-files\img\113.png" id="YOM_113" data-flag="@X" onclick="openSidebar('YOM_113',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\YOM-files\img\49.png" id="YOM_49" data-flag="@X" onclick="openSidebar('YOM_49',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\YOM-files\img\148.png" id="YOM_148" data-flag="@X" onclick="openSidebar('YOM_148',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\YOM-files\img\161.png" id="YOM_161" data-flag="@X" onclick="openSidebar('YOM_161',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\YOM-files\img\61.png" id="YOM_61" data-flag="@X" onclick="openSidebar('YOM_61',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\YOM-files\img\217.png" id="YOM_217" data-flag="@X" onclick="openSidebar('YOM_217',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\YOM-files\img\244.png" id="YOM_244" data-flag="@X" onclick="openSidebar('YOM_244',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\YOM-files\img\128.png" id="YOM_128" data-flag="@X" onclick="openSidebar('YOM_128',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\YOM-files\img\93.png" id="YOM_93" data-flag="@X" onclick="openSidebar('YOM_93',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\YOM-files\img\81.png" id="YOM_81" data-flag="@X" onclick="openSidebar('YOM_81',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\YOM-files\img\18.png" id="YOM_18" data-flag="@X" onclick="openSidebar('YOM_18',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\YOM-files\img\114.png" id="YOM_114" data-flag="@X" onclick="openSidebar('YOM_114',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\YOM-files\img\255.png" id="YOM_255" data-flag="@X" onclick="openSidebar('YOM_255',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\YOM-files\img\294.png" id="YOM_294" data-flag="@X" onclick="openSidebar('YOM_294',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\YOM-files\img\396.png" id="YOM_396" data-flag="@X" onclick="openSidebar('YOM_396',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\YOM-files\img\389.png" id="YOM_389" data-flag="@X" onclick="openSidebar('YOM_389',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\YOM-files\img\73.png" id="YOM_73" data-flag="@X" onclick="openSidebar('YOM_73',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\YOM-files\img\175.png" id="YOM_175" data-flag="@X" onclick="openSidebar('YOM_175',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\YOM-files\img\278.png" id="YOM_278" data-flag="@X" onclick="openSidebar('YOM_278',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\YOM-files\img\180.png" id="YOM_180" data-flag="@X" onclick="openSidebar('YOM_180',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\YOM-files\img\177.png" id="YOM_177" data-flag="@X" onclick="openSidebar('YOM_177',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\YOM-files\img\299.png" id="YOM_299" data-flag="@X" onclick="openSidebar('YOM_299',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\YOM-files\img\77.png" id="YOM_77" data-flag="@X" onclick="openSidebar('YOM_77',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\YOM-files\img\48.png" id="YOM_48" data-flag="@X" onclick="openSidebar('YOM_48',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\YOM-files\img\239.png" id="YOM_239" data-flag="@X" onclick="openSidebar('YOM_239',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\YOM-files\img\23.png" id="YOM_23" data-flag="@X" onclick="openSidebar('YOM_23',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\YOM-files\img\257.png" id="YOM_257" data-flag="@X" onclick="openSidebar('YOM_257',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\YOM-files\img\163.png" id="YOM_163" data-flag="@X" onclick="openSidebar('YOM_163',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\YOM-files\img\220.png" id="YOM_220" data-flag="@X" onclick="openSidebar('YOM_220',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\YOM-files\img\281.png" id="YOM_281" data-flag="@X" onclick="openSidebar('YOM_281',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\YOM-files\img\170.png" id="YOM_170" data-flag="@X" onclick="openSidebar('YOM_170',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\YOM-files\img\232.png" id="YOM_232" data-flag="@X" onclick="openSidebar('YOM_232',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\YOM-files\img\7.png" id="YOM_7" data-flag="@X" onclick="openSidebar('YOM_7',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\YOM-files\img\59.png" id="YOM_59" data-flag="@X" onclick="openSidebar('YOM_59',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\YOM-files\img\27.png" id="YOM_27" data-flag="@X" onclick="openSidebar('YOM_27',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\YOM-files\img\381.png" id="YOM_381" data-flag="@X" onclick="openSidebar('YOM_381',true)"></div>
+				<div class="container"><img loading="lazy" alt="img\e.png" id="YOM_e" data-flag="@E" onclick="openSidebar('YOM_e',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\YOM-files\img\52.png" id="YOM_52" data-flag="@X" onclick="openSidebar('YOM_52',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\e.png" id="YOM_e" data-flag="@E" onclick="openSidebar('YOM_e',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\e.png" id="YOM_e" data-flag="@E" onclick="openSidebar('YOM_e',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\e.png" id="YOM_e" data-flag="@E" onclick="openSidebar('YOM_e',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\e.png" id="YOM_e" data-flag="@E" onclick="openSidebar('YOM_e',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\YOM-files\img\165.png" id="YOM_165" data-flag="@X" onclick="openSidebar('YOM_165',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\e.png" id="YOM_e" data-flag="@E" onclick="openSidebar('YOM_e',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\e.png" id="YOM_e" data-flag="@E" onclick="openSidebar('YOM_e',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\e.png" id="YOM_e" data-flag="@E" onclick="openSidebar('YOM_e',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\e.png" id="YOM_e" data-flag="@E" onclick="openSidebar('YOM_e',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\YOM-files\img\237.png" id="YOM_237" data-flag="@X" onclick="openSidebar('YOM_237',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\e.png" id="YOM_e" data-flag="@E" onclick="openSidebar('YOM_e',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\e.png" id="YOM_e" data-flag="@E" onclick="openSidebar('YOM_e',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\e.png" id="YOM_e" data-flag="@E" onclick="openSidebar('YOM_e',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\e.png" id="YOM_e" data-flag="@E" onclick="openSidebar('YOM_e',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\YOM-files\img\276.png" id="YOM_276" data-flag="@X" onclick="openSidebar('YOM_276',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\e.png" id="YOM_e" data-flag="@E" onclick="openSidebar('YOM_e',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\e.png" id="YOM_e" data-flag="@E" onclick="openSidebar('YOM_e',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\e.png" id="YOM_e" data-flag="@E" onclick="openSidebar('YOM_e',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\e.png" id="YOM_e" data-flag="@E" onclick="openSidebar('YOM_e',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\YOM-files\img\47.png" id="YOM_47" data-flag="@X" onclick="openSidebar('YOM_47',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\e.png" id="YOM_e" data-flag="@E" onclick="openSidebar('YOM_e',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\e.png" id="YOM_e" data-flag="@E" onclick="openSidebar('YOM_e',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\e.png" id="YOM_e" data-flag="@E" onclick="openSidebar('YOM_e',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\e.png" id="YOM_e" data-flag="@E" onclick="openSidebar('YOM_e',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\YOM-files\img\388.png" id="YOM_388" data-flag="@X" onclick="openSidebar('YOM_388',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\e.png" id="YOM_e" data-flag="@E" onclick="openSidebar('YOM_e',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\er.png" id="YOM_er" data-flag="@E" onclick="openSidebar('YOM_er',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\er.png" id="YOM_er" data-flag="@E" onclick="openSidebar('YOM_er',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\er.png" id="YOM_er" data-flag="@E" onclick="openSidebar('YOM_er',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\er.png" id="YOM_er" data-flag="@E" onclick="openSidebar('YOM_er',false)"></div>
+				<div id="gold" class="anchor"></div>
+				<div class="container"><img loading="lazy" alt="sets\YOM-files\img\166.png" id="YOM_166" data-flag="@X" onclick="openSidebar('YOM_166',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\YOM-files\img\302.png" id="YOM_302" data-flag="@X" onclick="openSidebar('YOM_302',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\YOM-files\img\5.png" id="YOM_5" data-flag="@X" onclick="openSidebar('YOM_5',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\YOM-files\img\155.png" id="YOM_155" data-flag="@X" onclick="openSidebar('YOM_155',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\YOM-files\img\301.png" id="YOM_301" data-flag="@X" onclick="openSidebar('YOM_301',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\YOM-files\img\263.png" id="YOM_263" data-flag="@X" onclick="openSidebar('YOM_263',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\YOM-files\img\15.png" id="YOM_15" data-flag="@X" onclick="openSidebar('YOM_15',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\YOM-files\img\143.png" id="YOM_143" data-flag="@X" onclick="openSidebar('YOM_143',false)"></div>
+				<div class="container"><img loading="lazy" data-alt_src="sets\YOM-files\img\398_back.png" alt="sets\YOM-files\img\398_front.png" id="YOM_398" data-flag="@XD" onclick="openSidebar('YOM_398',false)"><button class="flip-btn" onclick="imgFlip('YOM_398')"></button></div>
+				<div class="container"><img loading="lazy" alt="sets\YOM-files\img\274.png" id="YOM_274" data-flag="@X" onclick="openSidebar('YOM_274',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\YOM-files\img\31.png" id="YOM_31" data-flag="@X" onclick="openSidebar('YOM_31',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\YOM-files\img\378.png" id="YOM_378" data-flag="@X" onclick="openSidebar('YOM_378',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\YOM-files\img\271.png" id="YOM_271" data-flag="@X" onclick="openSidebar('YOM_271',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\YOM-files\img\72.png" id="YOM_72" data-flag="@X" onclick="openSidebar('YOM_72',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\YOM-files\img\245.png" id="YOM_245" data-flag="@X" onclick="openSidebar('YOM_245',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\YOM-files\img\6.png" id="YOM_6" data-flag="@X" onclick="openSidebar('YOM_6',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\YOM-files\img\200.png" id="YOM_200" data-flag="@X" onclick="openSidebar('YOM_200',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\YOM-files\img\264.png" id="YOM_264" data-flag="@X" onclick="openSidebar('YOM_264',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\YOM-files\img\76.png" id="YOM_76" data-flag="@X" onclick="openSidebar('YOM_76',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\YOM-files\img\68.png" id="YOM_68" data-flag="@X" onclick="openSidebar('YOM_68',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\YOM-files\img\284.png" id="YOM_284" data-flag="@X" onclick="openSidebar('YOM_284',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\YOM-files\img\176.png" id="YOM_176" data-flag="@X" onclick="openSidebar('YOM_176',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\YOM-files\img\168.png" id="YOM_168" data-flag="@X" onclick="openSidebar('YOM_168',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\YOM-files\img\101.png" id="YOM_101" data-flag="@X" onclick="openSidebar('YOM_101',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\YOM-files\img\169.png" id="YOM_169" data-flag="@X" onclick="openSidebar('YOM_169',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\YOM-files\img\80.png" id="YOM_80" data-flag="@X" onclick="openSidebar('YOM_80',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\YOM-files\img\46.png" id="YOM_46" data-flag="@X" onclick="openSidebar('YOM_46',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\YOM-files\img\171.png" id="YOM_171" data-flag="@X" onclick="openSidebar('YOM_171',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\YOM-files\img\116.png" id="YOM_116" data-flag="@X" onclick="openSidebar('YOM_116',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\YOM-files\img\397.png" id="YOM_397" data-flag="@X" onclick="openSidebar('YOM_397',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\YOM-files\img\395.png" id="YOM_395" data-flag="@X" onclick="openSidebar('YOM_395',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\YOM-files\img\235.png" id="YOM_235" data-flag="@X" onclick="openSidebar('YOM_235',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\YOM-files\img\71.png" id="YOM_71" data-flag="@X" onclick="openSidebar('YOM_71',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\YOM-files\img\167.png" id="YOM_167" data-flag="@X" onclick="openSidebar('YOM_167',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\YOM-files\img\54.png" id="YOM_54" data-flag="@X" onclick="openSidebar('YOM_54',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\e.png" id="YOM_e" data-flag="@E" onclick="openSidebar('YOM_e',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\e.png" id="YOM_e" data-flag="@E" onclick="openSidebar('YOM_e',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\e.png" id="YOM_e" data-flag="@E" onclick="openSidebar('YOM_e',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\YOM-files\img\292.png" id="YOM_292" data-flag="@X" onclick="openSidebar('YOM_292',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\YOM-files\img\96.png" id="YOM_96" data-flag="@X" onclick="openSidebar('YOM_96',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\er.png" id="YOM_er" data-flag="@E" onclick="openSidebar('YOM_er',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\er.png" id="YOM_er" data-flag="@E" onclick="openSidebar('YOM_er',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\er.png" id="YOM_er" data-flag="@E" onclick="openSidebar('YOM_er',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\er.png" id="YOM_er" data-flag="@E" onclick="openSidebar('YOM_er',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\er.png" id="YOM_er" data-flag="@E" onclick="openSidebar('YOM_er',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\YOM-files\img\190.png" id="YOM_190" data-flag="@X" onclick="openSidebar('YOM_190',false)"></div>
+				<div class="container"><img loading="lazy" data-alt_src="sets\YOM-files\img\379_back.png" alt="sets\YOM-files\img\379_front.png" id="YOM_379" data-flag="@XD" onclick="openSidebar('YOM_379',false)"><button class="flip-btn" onclick="imgFlip('YOM_379')"></button></div>
+				<div class="container"><img loading="lazy" alt="sets\YOM-files\img\12.png" id="YOM_12" data-flag="@X" onclick="openSidebar('YOM_12',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\YOM-files\img\154.png" id="YOM_154" data-flag="@X" onclick="openSidebar('YOM_154',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\YOM-files\img\390.png" id="YOM_390" data-flag="@X" onclick="openSidebar('YOM_390',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\YOM-files\img\1.png" id="YOM_1" data-flag="@X" onclick="openSidebar('YOM_1',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\YOM-files\img\265.png" id="YOM_265" data-flag="@X" onclick="openSidebar('YOM_265',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\YOM-files\img\215.png" id="YOM_215" data-flag="@X" onclick="openSidebar('YOM_215',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\YOM-files\img\50.png" id="YOM_50" data-flag="@X" onclick="openSidebar('YOM_50',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\YOM-files\img\103.png" id="YOM_103" data-flag="@X" onclick="openSidebar('YOM_103',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\YOM-files\img\41.png" id="YOM_41" data-flag="@X" onclick="openSidebar('YOM_41',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\YOM-files\img\233.png" id="YOM_233" data-flag="@X" onclick="openSidebar('YOM_233',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\YOM-files\img\259.png" id="YOM_259" data-flag="@X" onclick="openSidebar('YOM_259',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\YOM-files\img\197.png" id="YOM_197" data-flag="@X" onclick="openSidebar('YOM_197',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\YOM-files\img\67.png" id="YOM_67" data-flag="@X" onclick="openSidebar('YOM_67',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\YOM-files\img\106.png" id="YOM_106" data-flag="@X" onclick="openSidebar('YOM_106',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\YOM-files\img\164.png" id="YOM_164" data-flag="@X" onclick="openSidebar('YOM_164',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\YOM-files\img\45.png" id="YOM_45" data-flag="@X" onclick="openSidebar('YOM_45',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\YOM-files\img\25.png" id="YOM_25" data-flag="@X" onclick="openSidebar('YOM_25',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\YOM-files\img\387.png" id="YOM_387" data-flag="@X" onclick="openSidebar('YOM_387',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\YOM-files\img\84.png" id="YOM_84" data-flag="@X" onclick="openSidebar('YOM_84',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\YOM-files\img\74.png" id="YOM_74" data-flag="@X" onclick="openSidebar('YOM_74',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\YOM-files\img\297.png" id="YOM_297" data-flag="@X" onclick="openSidebar('YOM_297',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\YOM-files\img\266.png" id="YOM_266" data-flag="@X" onclick="openSidebar('YOM_266',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\YOM-files\img\121.png" id="YOM_121" data-flag="@X" onclick="openSidebar('YOM_121',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\YOM-files\img\199.png" id="YOM_199" data-flag="@X" onclick="openSidebar('YOM_199',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\YOM-files\img\98.png" id="YOM_98" data-flag="@X" onclick="openSidebar('YOM_98',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\YOM-files\img\159.png" id="YOM_159" data-flag="@X" onclick="openSidebar('YOM_159',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\YOM-files\img\2.png" id="YOM_2" data-flag="@X" onclick="openSidebar('YOM_2',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\YOM-files\img\109.png" id="YOM_109" data-flag="@X" onclick="openSidebar('YOM_109',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\YOM-files\img\249.png" id="YOM_249" data-flag="@X" onclick="openSidebar('YOM_249',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\YOM-files\img\212.png" id="YOM_212" data-flag="@X" onclick="openSidebar('YOM_212',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\YOM-files\img\260.png" id="YOM_260" data-flag="@X" onclick="openSidebar('YOM_260',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\YOM-files\img\262.png" id="YOM_262" data-flag="@X" onclick="openSidebar('YOM_262',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\e.png" id="YOM_e" data-flag="@E" onclick="openSidebar('YOM_e',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\e.png" id="YOM_e" data-flag="@E" onclick="openSidebar('YOM_e',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\e.png" id="YOM_e" data-flag="@E" onclick="openSidebar('YOM_e',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\YOM-files\img\136.png" id="YOM_136" data-flag="@X" onclick="openSidebar('YOM_136',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\YOM-files\img\219.png" id="YOM_219" data-flag="@X" onclick="openSidebar('YOM_219',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\e.png" id="YOM_e" data-flag="@E" onclick="openSidebar('YOM_e',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\e.png" id="YOM_e" data-flag="@E" onclick="openSidebar('YOM_e',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\e.png" id="YOM_e" data-flag="@E" onclick="openSidebar('YOM_e',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\YOM-files\img\377.png" id="YOM_377" data-flag="@X" onclick="openSidebar('YOM_377',true)"></div>
+				<div class="container"><img loading="lazy" alt="img\e.png" id="YOM_e" data-flag="@E" onclick="openSidebar('YOM_e',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\e.png" id="YOM_e" data-flag="@E" onclick="openSidebar('YOM_e',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\er.png" id="YOM_er" data-flag="@E" onclick="openSidebar('YOM_er',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\er.png" id="YOM_er" data-flag="@E" onclick="openSidebar('YOM_er',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\er.png" id="YOM_er" data-flag="@E" onclick="openSidebar('YOM_er',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\er.png" id="YOM_er" data-flag="@E" onclick="openSidebar('YOM_er',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\er.png" id="YOM_er" data-flag="@E" onclick="openSidebar('YOM_er',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\YOM-files\img\273.png" id="YOM_273" data-flag="@X" onclick="openSidebar('YOM_273',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\e.png" id="YOM_e" data-flag="@E" onclick="openSidebar('YOM_e',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\e.png" id="YOM_e" data-flag="@E" onclick="openSidebar('YOM_e',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\e.png" id="YOM_e" data-flag="@E" onclick="openSidebar('YOM_e',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\e.png" id="YOM_e" data-flag="@E" onclick="openSidebar('YOM_e',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\er.png" id="YOM_er" data-flag="@E" onclick="openSidebar('YOM_er',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\er.png" id="YOM_er" data-flag="@E" onclick="openSidebar('YOM_er',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\er.png" id="YOM_er" data-flag="@E" onclick="openSidebar('YOM_er',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\er.png" id="YOM_er" data-flag="@E" onclick="openSidebar('YOM_er',false)"></div>
+				<div id="colorless" class="anchor"></div>
+				<div class="container"><img loading="lazy" alt="sets\YOM-files\img\376.png" id="YOM_376" data-flag="@X" onclick="openSidebar('YOM_376',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\YOM-files\img\125.png" id="YOM_125" data-flag="@X" onclick="openSidebar('YOM_125',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\YOM-files\img\126.png" id="YOM_126" data-flag="@X" onclick="openSidebar('YOM_126',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\YOM-files\img\218.png" id="YOM_218" data-flag="@X" onclick="openSidebar('YOM_218',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\YOM-files\img\386.png" id="YOM_386" data-flag="@X" onclick="openSidebar('YOM_386',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\YOM-files\img\10.png" id="YOM_10" data-flag="@X" onclick="openSidebar('YOM_10',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\YOM-files\img\58.png" id="YOM_58" data-flag="@X" onclick="openSidebar('YOM_58',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\YOM-files\img\225.png" id="YOM_225" data-flag="@X" onclick="openSidebar('YOM_225',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\YOM-files\img\261.png" id="YOM_261" data-flag="@X" onclick="openSidebar('YOM_261',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\YOM-files\img\118.png" id="YOM_118" data-flag="@X" onclick="openSidebar('YOM_118',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\YOM-files\img\17.png" id="YOM_17" data-flag="@X" onclick="openSidebar('YOM_17',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\YOM-files\img\8.png" id="YOM_8" data-flag="@X" onclick="openSidebar('YOM_8',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\YOM-files\img\69.png" id="YOM_69" data-flag="@X" onclick="openSidebar('YOM_69',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\YOM-files\img\230.png" id="YOM_230" data-flag="@X" onclick="openSidebar('YOM_230',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\YOM-files\img\240.png" id="YOM_240" data-flag="@X" onclick="openSidebar('YOM_240',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\YOM-files\img\92.png" id="YOM_92" data-flag="@X" onclick="openSidebar('YOM_92',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\YOM-files\img\258.png" id="YOM_258" data-flag="@X" onclick="openSidebar('YOM_258',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\YOM-files\img\229.png" id="YOM_229" data-flag="@X" onclick="openSidebar('YOM_229',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\YOM-files\img\21.png" id="YOM_21" data-flag="@X" onclick="openSidebar('YOM_21',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\YOM-files\img\243.png" id="YOM_243" data-flag="@X" onclick="openSidebar('YOM_243',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\YOM-files\img\139.png" id="YOM_139" data-flag="@X" onclick="openSidebar('YOM_139',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\YOM-files\img\290.png" id="YOM_290" data-flag="@X" onclick="openSidebar('YOM_290',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\YOM-files\img\75.png" id="YOM_75" data-flag="@X" onclick="openSidebar('YOM_75',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\e.png" id="YOM_e" data-flag="@E" onclick="openSidebar('YOM_e',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\e.png" id="YOM_e" data-flag="@E" onclick="openSidebar('YOM_e',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\er.png" id="YOM_er" data-flag="@E" onclick="openSidebar('YOM_er',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\er.png" id="YOM_er" data-flag="@E" onclick="openSidebar('YOM_er',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\er.png" id="YOM_er" data-flag="@E" onclick="openSidebar('YOM_er',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\er.png" id="YOM_er" data-flag="@E" onclick="openSidebar('YOM_er',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\er.png" id="YOM_er" data-flag="@E" onclick="openSidebar('YOM_er',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\YOM-files\img\203.png" id="YOM_203" data-flag="@X" onclick="openSidebar('YOM_203',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\YOM-files\img\206.png" id="YOM_206" data-flag="@X" onclick="openSidebar('YOM_206',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\YOM-files\img\208.png" id="YOM_208" data-flag="@X" onclick="openSidebar('YOM_208',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\YOM-files\img\209.png" id="YOM_209" data-flag="@X" onclick="openSidebar('YOM_209',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\YOM-files\img\202.png" id="YOM_202" data-flag="@X" onclick="openSidebar('YOM_202',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\er.png" id="YOM_er" data-flag="@E" onclick="openSidebar('YOM_er',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\er.png" id="YOM_er" data-flag="@E" onclick="openSidebar('YOM_er',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\er.png" id="YOM_er" data-flag="@E" onclick="openSidebar('YOM_er',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\er.png" id="YOM_er" data-flag="@E" onclick="openSidebar('YOM_er',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\er.png" id="YOM_er" data-flag="@E" onclick="openSidebar('YOM_er',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\YOM-files\img\204.png" id="YOM_204" data-flag="@X" onclick="openSidebar('YOM_204',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\YOM-files\img\182.png" id="YOM_182" data-flag="@X" onclick="openSidebar('YOM_182',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\YOM-files\img\201.png" id="YOM_201" data-flag="@X" onclick="openSidebar('YOM_201',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\YOM-files\img\205.png" id="YOM_205" data-flag="@X" onclick="openSidebar('YOM_205',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\YOM-files\img\207.png" id="YOM_207" data-flag="@X" onclick="openSidebar('YOM_207',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\er.png" id="YOM_er" data-flag="@E" onclick="openSidebar('YOM_er',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\er.png" id="YOM_er" data-flag="@E" onclick="openSidebar('YOM_er',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\er.png" id="YOM_er" data-flag="@E" onclick="openSidebar('YOM_er',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\er.png" id="YOM_er" data-flag="@E" onclick="openSidebar('YOM_er',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\er.png" id="YOM_er" data-flag="@E" onclick="openSidebar('YOM_er',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\YOM-files\img\100.png" id="YOM_100" data-flag="@X" onclick="openSidebar('YOM_100',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\YOM-files\img\38.png" id="YOM_38" data-flag="@X" onclick="openSidebar('YOM_38',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\e.png" id="YOM_e" data-flag="@E" onclick="openSidebar('YOM_e',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\e.png" id="YOM_e" data-flag="@E" onclick="openSidebar('YOM_e',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\e.png" id="YOM_e" data-flag="@E" onclick="openSidebar('YOM_e',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\er.png" id="YOM_er" data-flag="@E" onclick="openSidebar('YOM_er',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\er.png" id="YOM_er" data-flag="@E" onclick="openSidebar('YOM_er',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\er.png" id="YOM_er" data-flag="@E" onclick="openSidebar('YOM_er',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\er.png" id="YOM_er" data-flag="@E" onclick="openSidebar('YOM_er',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\er.png" id="YOM_er" data-flag="@E" onclick="openSidebar('YOM_er',false)"></div>
 	</div>
-</div>
+	</div>
 	<div class="sidebar" id="sidebar">
 		<div class="sidebar-container">
-			<img id="sidebar_img" class="sidebar-img" src="/img/er.png">
+			<img id="sidebar_img" class="sidebar-img">
 			<img id="sidebar_h_img" class="sidebar-h-img">
 			<button class="flip-btn" id="sidebar-flip-btn" onclick="imgFlip('sidebar_img')"></button>
 		</div>
@@ -522,13 +665,13 @@
 		let specialchars = "";
 
 	document.addEventListener('DOMContentLoaded', async function() {
-		await fetch('/lists/all-cards.json')
+		await fetch(rootPath + '/lists/all-cards.json')
 					.then(response => response.json())
 					.then(json => {
 						card_list = json;
 				}).catch(error => console.error('Error:', error));
 
-				await fetch('/resources/replacechars.txt')
+				await fetch(rootPath + '/resources/replacechars.txt')
 					.then(response => response.text())
 					.then(text => {
 						specialchars = text; 
@@ -536,8 +679,100 @@
 
 				card_list_arrayified = card_list.cards;
 
+				let all_tags = new Set();
+				card_list_arrayified.forEach(card => {
+					if (card.notes) {
+						const tagMatches = card.notes.matchAll(/!tag(?:<\w+>)?\s+([^\s\n\b]+)/g);
+						for (const match of tagMatches) {
+							all_tags.add(match[1].toLowerCase());
+						}
+					}
+				});
+
+				const searchInput = document.getElementById("search");
+				const tagDropdown = document.getElementById("tag-dropdown");
+
+				// Create a mirror element for position calculation
+				const mirror = document.createElement("div");
+				Object.assign(mirror.style, {
+					position: "absolute",
+					visibility: "hidden",
+					whiteSpace: "pre",
+					font: getComputedStyle(searchInput).font,
+					padding: "0", // No padding for pure text measurement
+					border: "none",
+					boxSizing: "content-box"
+				});
+				document.body.appendChild(mirror);
+
+				if (searchInput && tagDropdown) {
+					tagDropdown.style.width = "auto";
+					tagDropdown.style.minWidth = "75px";
+					tagDropdown.style.maxWidth = "300px";
+					tagDropdown.style.maxHeight = "200px";
+					tagDropdown.style.overflowY = "auto";
+
+					const updateDropdown = function() {
+						const value = searchInput.value;
+						const cursorPosition = searchInput.selectionStart;
+						
+						// Find the tag: prefix immediately preceding the cursor
+						const lastTagIndex = value.substring(0, cursorPosition).lastIndexOf("tag:");
+						
+						if (lastTagIndex !== -1) {
+							const queryStart = lastTagIndex + 4;
+							const query = value.substring(queryStart, cursorPosition);
+							
+							if (!query.includes(" ")) {
+								const filteredTags = Array.from(all_tags).filter(tag => tag.toLowerCase().startsWith(query.toLowerCase())).sort();
+								if (filteredTags.length > 0) {
+									tagDropdown.innerHTML = "";
+									filteredTags.forEach(tag => {
+										const div = document.createElement("div");
+										div.innerText = tag;
+										div.style.padding = "5px 10px";
+										div.style.cursor = "pointer";
+										div.style.whiteSpace = "nowrap";
+										div.onmouseover = () => div.style.background = "#f0f0f0";
+										div.onmouseout = () => div.style.background = "white";
+										div.onclick = () => {
+											const newValue = value.substring(0, queryStart) + tag + " " + value.substring(cursorPosition);
+											searchInput.value = newValue;
+											tagDropdown.style.display = "none";
+											searchInput.focus();
+											const newCursorPos = queryStart + tag.length + 1;
+											searchInput.setSelectionRange(newCursorPos, newCursorPos);
+										};
+										tagDropdown.appendChild(div);
+									});
+
+									// Calculate position
+									mirror.textContent = value.substring(0, lastTagIndex + 4);
+									const textWidth = mirror.getBoundingClientRect().width;
+									const inputPaddingLeft = parseFloat(getComputedStyle(searchInput).paddingLeft) || 0;
+									
+									tagDropdown.style.left = Math.min(textWidth + inputPaddingLeft, searchInput.offsetWidth - tagDropdown.offsetWidth) + "px";
+									tagDropdown.style.display = "block";
+									return;
+								}
+							}
+						}
+						tagDropdown.style.display = "none";
+					};
+
+					searchInput.addEventListener("input", updateDropdown);
+					searchInput.addEventListener("click", updateDropdown);
+					searchInput.addEventListener("keyup", updateDropdown);
+
+					document.addEventListener("click", function(e) {
+						if (e.target !== searchInput && e.target !== tagDropdown) {
+							tagDropdown.style.display = "none";
+						}
+					});
+				}
+
 		preloadImgs = document.getElementsByClassName('preload-hidden');
-		
+
 		let images_loaded = [];
 
 		do {
@@ -569,13 +804,16 @@
 			const flag = img.getAttribute('data-flag');
 
 			if (flag === '@N') {
-				img.src = '/img/card_back.png';
+				img.src = rootPath + '/img/card_back.png';
 				img.removeAttribute("onclick");
 				img.style.cursor = 'default';
 			}
 			else
 			{
-				img.src = img.alt;
+				img.src = rootPath + '/' + img.alt;
+				if (img.dataset.alt_src) {
+					img.dataset.alt_src = rootPath + '/' + img.dataset.alt_src;
+				}
 
 				if (flag === '@E') {
 					img.removeAttribute("onclick");
@@ -601,49 +839,75 @@
 	let horizontal = false;
 
 	function imgFlip(num) {
-		tmp = document.getElementById(num).src;
-		console.log(num);
-		document.getElementById(num).src = document.getElementById(num).dataset.alt_src;
-		document.getElementById(num).dataset.alt_src = tmp;
+		const img = document.getElementById(num);
+		const seconds = 0.2;
+		const rotated_img = document.getElementById('sidebar_h_img');
 
-		if (num == 'sidebar_img')
+        img.style.transition = seconds.toString() + "s";
+        img.style.transform = "rotateY(90deg)";
+
+        if (num == 'sidebar_img')
 		{
-			const rotated_img = document.getElementById('sidebar_h_img');
 			const sidebar_img = document.getElementById('sidebar_img');
 
-			if (horizontal && rotated_img.style.display == 'none')
-			{
-				rotated_img.style.display = "block";
-				sidebar_img.style.filter = "blur(2px) brightness(0.7)";
-			}
-			else
-			{
-				rotated_img.style.display = "none";
-				sidebar_img.style.filter = "";
-			}
+			if (horizontal)
+            {
+            	rotated_img.style.transition = seconds.toString() + "s";
+           		rotated_img.style.transform = "rotateY(90deg) rotate(90deg)";
+
+           		if (rotated_img.style.opacity != "0") {
+		            setTimeout(() => {
+		                rotated_img.style.opacity = "0";
+		                img.style.filter = "none";
+		            }, (seconds / 2) * 1000);
+		        }
+		        else {
+		        	setTimeout(() => {
+		                rotated_img.style.opacity = "1";
+		                img.style.filter = "blur(2px) brightness(0.7)";
+		            }, (seconds / 2) * 1000);
+		        }
+            }
 		}
+
+         setTimeout(function() {
+            tmp = document.getElementById(num).src;
+			document.getElementById(num).src = document.getElementById(num).dataset.alt_src;
+			document.getElementById(num).dataset.alt_src = tmp;
+
+            img.style.transition = seconds.toString() + "s";
+            img.style.transform = "rotateY(0deg)";
+
+            if (horizontal)
+            {
+            	rotated_img.style.transition = seconds.toString() + "s";
+           		rotated_img.style.transform = "rotateY(0deg) rotate(90deg)";
+            }
+        }, seconds * 1000);
 	}
 
 	function openSidebar(id, h = false) {
 		horizontal = h;
 		scroll_pct = window.scrollY / document.documentElement.scrollHeight;
-		
+
 		document.getElementById('sidebar').style.display = 'grid';
 
 		const rotated_img = document.getElementById('sidebar_h_img');
 		const sidebar_img = document.getElementById('sidebar_img');
 
+		sidebar_img.style.transition = "none";
+		rotated_img.style.transition = "none";
 		sidebar_img.src = document.getElementById(id).src;
 		rotated_img.src = document.getElementById(id).src.replace("_back", "_front");
 
 		if (horizontal && !sidebar_img.src.includes("_back"))
 		{
-			rotated_img.style.display = "block";
+			rotated_img.style.opacity = "1";
 			sidebar_img.style.filter = "blur(2px) brightness(0.7)";
 		}
 		else
 		{
-			rotated_img.style.display = "none";
+			rotated_img.style.opacity = "0";
 			sidebar_img.style.filter = "";
 		}
 
@@ -658,7 +922,7 @@
 			document.getElementById('sidebar-flip-btn').style.display = 'none';
 		}
 		document.getElementById('main-content').style.width = '60%';
-		
+
 		scroll_pos = scroll_pct * document.documentElement.scrollHeight;
 		window.scrollTo(window.scrollX, scroll_pos);
 		setSidebarTop();
@@ -669,10 +933,30 @@
 
 		document.getElementById('sidebar').style.display = 'none';
 		document.getElementById('main-content').style.width = '100%';
-		
+
 
 		scroll_pos = scroll_pct * document.documentElement.scrollHeight;
 		window.scrollTo(window.scrollX, scroll_pos);
+	}
+
+	function rolldown() {
+		dropdown.style.gridTemplateColumns = "repeat(3, 1fr)";
+		var sets = document.querySelectorAll('.inactive');
+		for(const set of sets)
+		{
+			set.style.height = "auto";
+			set.style.margin = "5px";
+		}
+	}
+
+	function rollup() {
+		dropdown.style.gridTemplateColumns = "1fr";
+		var sets = document.querySelectorAll('.inactive');
+		for(const set of sets)
+		{
+			set.style.height = "0px";
+			set.style.margin = "0px 5px";
+		}
 	}
 
 	document.getElementById("search").addEventListener("keypress", function(event) {
@@ -683,16 +967,16 @@
 	});
 
 	function search() {
-		const url = new URL('search', window.location.origin);
+		const url = new URL(rootPath + '/search', window.location.href.split('?')[0].split('/').slice(0, -1).join('/') + '/');
 		url.searchParams.append('search', document.getElementById("search").value);
-		window.location.href = url;
+		window.location.href = url.pathname + url.search;
 	}
 
 		function randomCard() {
 				let i = Math.floor(Math.random() * (card_list_arrayified.length + 1));
 				let random_card = card_list_arrayified[i];
 
-				const url = new URL('card', window.location.origin);
+				const url = new URL(rootPath + '/card', window.location.href.split('?')[0].split('/').slice(0, -1).join('/') + '/');
 				const params = {
 					set: random_card.set,
 					num: random_card.number,
@@ -702,7 +986,7 @@
 					url.searchParams.append(key, params[key]);
 				}
 
-				window.location.href = url;
+				window.location.href = url.pathname + url.search;
 			}
 	</script>
 </body>

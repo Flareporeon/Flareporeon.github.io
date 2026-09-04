@@ -1,10 +1,17 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-	<link rel="icon" type="image/png" href="/sets/BMR-files/icon.png"/>
-	<link rel="stylesheet" href="/resources/header.css">
+	<link rel="icon" type="image/png" href="../sets/BMR-files/icon.png"/>
+	<link rel="stylesheet" href="../resources/header.css">
 	<title>BMR visual preview</title>
+	<script title="root">
+		const rootPath = "..";
+	</script>
 	<style>
+		@font-face {
+			font-family: Beleren;
+			src: url('../resources/beleren.ttf');
+		}
 		body {
 			font-family: Arial, sans-serif;
 			margin: 0;
@@ -35,19 +42,21 @@
 			position: relative;
 		}
 		.sidebar-h-img {
-			display: none;
-			transform: rotate(90deg);
+			opacity: 0;
+			transform: rotateY(0deg) rotate(90deg);
 			position: absolute;
 			left: 10%;
 			top: 10%;
 			width: 85%;
+			border-radius: 3.733% / 2.677%;
 		}
 		.sidebar-img {
 			vertical-align: middle;
 			width: 100%;
+			border-radius: 3.733% / 2.677%;
 		}
 		.close-btn {
-			background: url('/img/close.png') no-repeat;
+			background: url('../img/close.png') no-repeat;
 			background-size: contain;
 			background-position: center;
 			width: 10%;
@@ -58,7 +67,7 @@
 			right: 4%;
 		}
 		.close-btn:hover {
-			background: url('/img/close-hover.png') no-repeat;
+			background: url('../img/close-hover.png') no-repeat;
 			background-size: contain;
 			background-position: center;
 		}
@@ -78,11 +87,12 @@
 			display: block;
 			visibility: hidden;
 			cursor: pointer;
+			border-radius: 3.733% / 2.677%;
 		}
 		.banner {
 			width: 100%;
 			height: auto;
-			padding-top: 20px;
+			padding-top: 80px;
 			padding-bottom: 50px;
 		}
 		.logo {
@@ -98,9 +108,10 @@
 		.container img {
 			width: 100%;
 			height: auto;
+			border-radius: 3.733% / 2.677%;
 		}
 		.flip-btn {
-			background: url('/img/flip.png') no-repeat;
+			background: url('../img/flip.png') no-repeat;
 			background-size: contain;
 			background-position: center;
 			width: 15%;
@@ -114,40 +125,54 @@
 			opacity: 0.5;
 		}
 		.flip-btn:hover {
-			background: url('/img/flip-hover.png') no-repeat;
+			background: url('../img/flip-hover.png') no-repeat;
 			background-size: contain;
 			background-position: center;
 		}
-		.icon-bar {
+		.dropdown {
+			background: rgba(23, 23, 23, 0.8);
+			border-radius: 8px;
+			position: absolute;
+			left: 5%;
+			width: fit-content;
+			max-width: 90%;
+			margin: 20px 0;
+			padding: 5px 0;
 			display: grid;
-			grid-template-columns: repeat(10, 3fr 2fr) 3fr;
-			gap: 1px;
-			padding-left: 5%;
-			padding-right: 5%;
-			padding-top: 2%;
-			padding-bottom: 1%;
-			justify-items: center;
+			grid-template-columns: 1fr;
+			z-index: 3;
+		}
+		.dropdown .set-bar {
+			font-family: Beleren;
+			font-size: 20px;
+			text-decoration: none;
+			color: #e3e3e3;
+			display: flex;
+			gap: 10px;
 			align-items: center;
+			padding: 0 12px;
+			margin: 5px;
 		}
-		.icon-bar .icon img {
-			width: 90%;
-			max-width: 80px;
-			height: auto;
-			display: block;
-			padding: 5%;
-			margin: auto;
-			text-align: center;
+		.dropdown .set-bar:hover {
+			background: rgba(163, 163, 163, 0.5);
+			color: #f3f3f3;
 		}
-		.icon-bar .dot img {
-			width: 50%;
-			max-width: 65px;
-			height: auto;
-			display: block;
-			margin: auto;
-			text-align: center;
+		.dropdown .set-bar img {
+			width: 32px;
+		}
+		.dropdown .inactive {
+			height: 0px;
+			overflow: hidden;
+			margin: 0px 5px;
 		}
 		.preload-hidden {
 			display: none;
+		}
+		.addenda-container {
+			text-align: center;
+			width: fit-content;
+			max-width: 1200px;
+			padding: 0 5%;
 		}
 		/* This is here to enable the stickiness in a Float environment. I don't know why it works but it does */
 		.footer {
@@ -156,125 +181,158 @@
 	</style>
 </head>
 <body>
-	<img class="preload-hidden" src="/img/dot.png" />
-	<img class="preload-hidden" src="/sets/BMR-files/logo.png" />
-	<img class="preload-hidden" src="/sets/BMR-files/icon.png" />
-		<img class="preload-hidden" src="/sets/CHR-files/icon.png" />
-		<img class="preload-hidden" src="/sets/YOM-files/icon.png" />
+	<img class="preload-hidden" src="../img/dot.png" />
+	<img class="preload-hidden" src="../sets/BMR-files/logo.png" />
+	<img class="preload-hidden" src="../sets/BMR-files/icon.png" />
+		<img class="preload-hidden" src="../sets/CHR-files/icon.png" />
+		<img class="preload-hidden" src="../sets/YOM-files/icon.png" />
 		<div class="header">
 		<div class="search-grid">
-			<a href="/"><img class="sg-logo" src="/img/banner.png"></a>
-			<img class="sg-icon" src="/img/search.png">
-			<input type="text" inputmode="search" placeholder="Search ..." name="search" id="search" spellcheck="false" autocomplete="off" autocorrect="off" spellcheck="false">
-			<a href="/all-sets"><img src="/img/sets.png" class="sg-icon">Sets</a>
-			<a href="/deckbuilder"><img src="/img/deck.png" class="sg-icon">Deckbuilder</a>
-			<a onclick="randomCard()"><img src="/img/random.png" class="sg-icon">Random</a>
+			<a onclick="window.location.href = rootPath + '/'"><img class="sg-logo" id="header-banner"></a>
+			<img class="sg-icon" id="header-search" onclick="goToSearch()">
+			<div style="position: relative; width: 100%;">
+				<input type="text" inputmode="search" placeholder="Search ..." name="search" id="search" spellcheck="false" autocomplete="off" autocorrect="off" spellcheck="false">
+				<div id="tag-dropdown" style="display: none; position: absolute; top: 100%; left: 0; width: 100%; background: white; border: 1px solid #d5d9d9; z-index: 1000; max-height: 200px; overflow-y: auto; color: black; box-shadow: 0 4px 8px rgba(0,0,0,0.1);"></div>
+			</div>
+			<a onclick="window.location.href = rootPath + '/all-sets'"><img id="header-sets" class="sg-icon">Sets</a>
+			<a id="header-articles-link" onclick="window.location.href = rootPath + '/all-articles'" style="display: none;"><img id="header-articles" class="sg-icon">Articles</a>
+			<a id="header-decks-link" onclick="window.location.href = rootPath + '/decks'" style="display: none;"><img id="header-decks" class="sg-icon">Decks</a>
+			<a onclick="window.location.href = rootPath + '/deckbuilder'"><img id="header-deckbuilder" class="sg-icon">Deckbuilder</a>
+			<a onclick="randomCard()"><img id="header-random" class="sg-icon">Random</a>
 		</div>
 	</div>
+	<script>
+		document.addEventListener("DOMContentLoaded", function () {
+			document.getElementById("header-banner").src = rootPath + "/img/banner.png";
+			document.getElementById("header-search").src = rootPath + "/img/search.png";
+			document.getElementById("header-sets").src = rootPath + "/img/sets.png";
+			document.getElementById("header-articles").src = rootPath + "/img/articles.png";
+			document.getElementById("header-decks").src = rootPath + "/img/deck.png";
+			document.getElementById("header-deckbuilder").src = rootPath + "/img/deckbuilder.png";
+			document.getElementById("header-random").src = rootPath + "/img/random.png";
 
-	<div class="icon-bar">
-			<div class="icon"><a href="BMR"><img src="/sets/BMR-files/icon.png"></img></a></div>
-		 <div class="dot"><img src="/img/dot.png"></img></div>
-		<div class="icon"><a href="CHR"><img src="/sets/CHR-files/icon.png"></img></a></div>
-		 <div class="dot"><img src="/img/dot.png"></img></div>
-		<div class="icon"><a href="YOM"><img src="/sets/YOM-files/icon.png"></img></a></div>
+			// Hide Articles if none exist
+			fetch(rootPath + '/all-articles.html', { method: 'HEAD' })
+				.then(response => {
+					if (response.ok) document.getElementById('header-articles-link').style.display = 'flex';
+				}).catch(() => {});
 
+			// Hide Decks if none exist
+			fetch(rootPath + '/decks.html', { method: 'HEAD' })
+				.then(response => {
+					if (response.ok) document.getElementById('header-decks-link').style.display = 'flex';
+				}).catch(() => {});
+		});
+
+		function goToSearch() {
+			window.location.href = rootPath + "/search";
+		}
+	</script>
+
+	<div class="dropdown" id="dropdown" onmouseenter="rolldown()" onmouseleave="rollup()">
+	
+		<a class="set-bar" href="../previews/BMR"><img src="../sets/BMR-files/icon.png">Behemoth’s Rise Microset</a>
+	
+		<a class="set-bar inactive" href="../previews/CHR"><img src="../sets/CHR-files/icon.png">RPG Characters</a>
+	
+		<a class="set-bar inactive" href="../previews/YOM"><img src="../sets/YOM-files/icon.png">Year of Mechanics Accepted</a>
+	
 		</div>
 		<div class="banner">
-		<img class="logo" src="/sets/BMR-files/logo.png">
+		<img class="logo" src="../sets/BMR-files/logo.png">
 		</div>
 		<div class="main-content" id="main-content">
 			<div class="grid-container">
-				<div class="container"><img alt="/sets\BMR-files\img\3_Resolute Guard.png" id="3_Resolute Guard" data-flag="@X" onclick="openSidebar('3_Resolute Guard',false)"></div>
-			<div class="container"><img alt="/sets\BMR-files\img\6_Giant Owl.png" id="6_Giant Owl" data-flag="@X" onclick="openSidebar('6_Giant Owl',false)"></div>
-			<div class="container"><img alt="/sets\BMR-files\img\13_Forgeheart Sentinel.png" id="13_Forgeheart Sentinel" data-flag="@X" onclick="openSidebar('13_Forgeheart Sentinel',false)"></div>
-			<div class="container"><img alt="/sets\BMR-files\img\18_Smoldering Zealot.png" id="18_Smoldering Zealot" data-flag="@X" onclick="openSidebar('18_Smoldering Zealot',false)"></div>
-			<div class="container"><img alt="/sets\BMR-files\img\24_Stormlash Warden.png" id="24_Stormlash Warden" data-flag="@X" onclick="openSidebar('24_Stormlash Warden',false)"></div>
-			<div class="container"><img alt="/sets\BMR-files\img\1_Ashheart Herald.png" id="1_Ashheart Herald" data-flag="@X" onclick="openSidebar('1_Ashheart Herald',false)"></div>
-			<div class="container"><img alt="/sets\BMR-files\img\7_Reforged Strix.png" id="7_Reforged Strix" data-flag="@X" onclick="openSidebar('7_Reforged Strix',false)"></div>
-			<div class="container"><img alt="/sets\BMR-files\img\11_Ashmaw Direhound.png" id="11_Ashmaw Direhound" data-flag="@X" onclick="openSidebar('11_Ashmaw Direhound',false)"></div>
-			<div class="container"><img alt="/sets\BMR-files\img\16_Ashheart Spawn.png" id="16_Ashheart Spawn" data-flag="@X" onclick="openSidebar('16_Ashheart Spawn',false)"></div>
-			<div class="container"><img alt="/sets\BMR-files\img\21_Discover the Heartland.png" id="21_Discover the Heartland" data-flag="@X" onclick="openSidebar('21_Discover the Heartland',false)"></div>
-			<div class="container"><img alt="/sets\BMR-files\img\2_Flock Hawk.png" id="2_Flock Hawk" data-flag="@X" onclick="openSidebar('2_Flock Hawk',false)"></div>
-			<div class="container"><img alt="/sets\BMR-files\img\8_Stormline Severence.png" id="8_Stormline Severence" data-flag="@X" onclick="openSidebar('8_Stormline Severence',false)"></div>
-			<div class="container"><img alt="/sets\BMR-files\img\12_Forgeheart Researcher.png" id="12_Forgeheart Researcher" data-flag="@X" onclick="openSidebar('12_Forgeheart Researcher',false)"></div>
-			<div class="container"><img alt="/sets\BMR-files\img\17_Gather the Weapons.png" id="17_Gather the Weapons" data-flag="@X" onclick="openSidebar('17_Gather the Weapons',false)"></div>
-			<div class="container"><img alt="/sets\BMR-files\img\22_Growth Elemental.png" id="22_Growth Elemental" data-flag="@X" onclick="openSidebar('22_Growth Elemental',false)"></div>
-			<div class="container"><img alt="/sets\BMR-files\img\4_Suncrest Rider.png" id="4_Suncrest Rider" data-flag="@X" onclick="openSidebar('4_Suncrest Rider',false)"></div>
-			<div class="container"><img alt="/sets\BMR-files\img\9_Vault.png" id="9_Vault" data-flag="@X" onclick="openSidebar('9_Vault',false)"></div>
-			<div class="container"><img alt="/sets\BMR-files\img\14_Saproling Incubator.png" id="14_Saproling Incubator" data-flag="@X" onclick="openSidebar('14_Saproling Incubator',false)"></div>
-			<div class="container"><img alt="/sets\BMR-files\img\19_Windshear.png" id="19_Windshear" data-flag="@X" onclick="openSidebar('19_Windshear',false)"></div>
-			<div class="container"><img alt="/sets\BMR-files\img\23_Stormheart Captain.png" id="23_Stormheart Captain" data-flag="@X" onclick="openSidebar('23_Stormheart Captain',false)"></div>
-			<div class="container"><img alt="/sets\BMR-files\img\5_Wrath of the Thornheart.png" id="5_Wrath of the Thornheart" data-flag="@X" onclick="openSidebar('5_Wrath of the Thornheart',false)"></div>
-			<div class="container"><img alt="/sets\BMR-files\img\10_Zephyrheart Blessing.png" id="10_Zephyrheart Blessing" data-flag="@X" onclick="openSidebar('10_Zephyrheart Blessing',false)"></div>
-			<div class="container"><img alt="/sets\BMR-files\img\15_Sever the Heartline.png" id="15_Sever the Heartline" data-flag="@X" onclick="openSidebar('15_Sever the Heartline',false)"></div>
-			<div class="container"><img alt="/sets\BMR-files\img\20_Zephyrheart Fledgling.png" id="20_Zephyrheart Fledgling" data-flag="@X" onclick="openSidebar('20_Zephyrheart Fledgling',false)"></div>
-			<div class="container"><img alt="/sets\BMR-files\img\25_Thornheart Sapling.png" id="25_Thornheart Sapling" data-flag="@X" onclick="openSidebar('25_Thornheart Sapling',false)"></div>
-			<div class="container"><img alt="/img\er.png" id="er" data-flag="@E" onclick="openSidebar('er',false)"></div>
-			<div class="container"><img alt="/img\er.png" id="er" data-flag="@E" onclick="openSidebar('er',false)"></div>
-			<div class="container"><img alt="/img\er.png" id="er" data-flag="@E" onclick="openSidebar('er',false)"></div>
-			<div class="container"><img alt="/img\er.png" id="er" data-flag="@E" onclick="openSidebar('er',false)"></div>
-<div id="gold" class="anchor"></div>
-			<div class="container"><img alt="/sets\BMR-files\img\27_Aeron's Vale.png" id="27_Aerons Vale" data-flag="@X" onclick="openSidebar('27_Aerons Vale',false)"></div>
-			<div class="container"><img alt="/sets\BMR-files\img\36_Vessk's Maw.png" id="36_Vessks Maw" data-flag="@X" onclick="openSidebar('36_Vessks Maw',false)"></div>
-			<div class="container"><img alt="/sets\BMR-files\img\29_Evara's Flame.png" id="29_Evaras Flame" data-flag="@X" onclick="openSidebar('29_Evaras Flame',false)"></div>
-			<div class="container"><img alt="/sets\BMR-files\img\31_Jorrin's Blade.png" id="31_Jorrins Blade" data-flag="@X" onclick="openSidebar('31_Jorrins Blade',false)"></div>
-			<div class="container"><img alt="/sets\BMR-files\img\33_Syris' Guard.png" id="33_Syris Guard" data-flag="@X" onclick="openSidebar('33_Syris Guard',false)"></div>
-			<div class="container"><img alt="/img\er.png" id="er" data-flag="@E" onclick="openSidebar('er',false)"></div>
-			<div class="container"><img alt="/img\er.png" id="er" data-flag="@E" onclick="openSidebar('er',false)"></div>
-			<div class="container"><img alt="/img\er.png" id="er" data-flag="@E" onclick="openSidebar('er',false)"></div>
-			<div class="container"><img alt="/img\er.png" id="er" data-flag="@E" onclick="openSidebar('er',false)"></div>
-			<div class="container"><img alt="/img\er.png" id="er" data-flag="@E" onclick="openSidebar('er',false)"></div>
-			<div class="container"><img alt="/sets\BMR-files\img\26_Aeron, Zephyrheart's Vale.png" id="26_Aeron, Zephyrhearts Vale" data-flag="@X" onclick="openSidebar('26_Aeron, Zephyrhearts Vale',false)"></div>
-			<div class="container"><img alt="/sets\BMR-files\img\28_Evara, Ashheart's Flame.png" id="28_Evara, Ashhearts Flame" data-flag="@X" onclick="openSidebar('28_Evara, Ashhearts Flame',false)"></div>
-			<div class="container"><img alt="/sets\BMR-files\img\30_Jorrin, Stormheart's Blade.png" id="30_Jorrin, Stormhearts Blade" data-flag="@X" onclick="openSidebar('30_Jorrin, Stormhearts Blade',false)"></div>
-			<div class="container"><img alt="/sets\BMR-files\img\34_Syris, Thornheart's Guard.png" id="34_Syris, Thornhearts Guard" data-flag="@X" onclick="openSidebar('34_Syris, Thornhearts Guard',false)"></div>
-			<div class="container"><img alt="/sets\BMR-files\img\35_Vessk, Forgeheart's Maw.png" id="35_Vessk, Forgehearts Maw" data-flag="@X" onclick="openSidebar('35_Vessk, Forgehearts Maw',false)"></div>
-			<div class="container"><img data-alt_src="/sets\BMR-files\img\32_Raeden, Behemoth's Heart_back.png" alt="/sets\BMR-files\img\32_Raeden, Behemoth's Heart_front.png" id="32_Raeden, Behemoths Heart" data-flag="@XD" onclick="openSidebar('32_Raeden, Behemoths Heart',false)"><button class="flip-btn" onclick="imgFlip('32_Raeden, Behemoths Heart')"></button></div>
-			<div class="container"><img alt="/img\e.png" id="e" data-flag="@E" onclick="openSidebar('e',false)"></div>
-			<div class="container"><img alt="/img\e.png" id="e" data-flag="@E" onclick="openSidebar('e',false)"></div>
-			<div class="container"><img alt="/img\e.png" id="e" data-flag="@E" onclick="openSidebar('e',false)"></div>
-			<div class="container"><img alt="/img\e.png" id="e" data-flag="@E" onclick="openSidebar('e',false)"></div>
-			<div class="container"><img alt="/img\er.png" id="er" data-flag="@E" onclick="openSidebar('er',false)"></div>
-			<div class="container"><img alt="/img\er.png" id="er" data-flag="@E" onclick="openSidebar('er',false)"></div>
-			<div class="container"><img alt="/img\er.png" id="er" data-flag="@E" onclick="openSidebar('er',false)"></div>
-			<div class="container"><img alt="/img\er.png" id="er" data-flag="@E" onclick="openSidebar('er',false)"></div>
-<div id="colorless" class="anchor"></div>
-			<div class="container"><img alt="/sets\BMR-files\img\38_Behemoth-Claw Blade.png" id="38_Behemoth-Claw Blade" data-flag="@X" onclick="openSidebar('38_Behemoth-Claw Blade',false)"></div>
-			<div class="container"><img alt="/sets\BMR-files\img\40_Shard of the Behemoth.png" id="40_Shard of the Behemoth" data-flag="@X" onclick="openSidebar('40_Shard of the Behemoth',false)"></div>
-			<div class="container"><img alt="/sets\BMR-files\img\37_Ashheart Shard.png" id="37_Ashheart Shard" data-flag="@X" onclick="openSidebar('37_Ashheart Shard',false)"></div>
-			<div class="container"><img alt="/sets\BMR-files\img\39_Forgeheart Shard.png" id="39_Forgeheart Shard" data-flag="@X" onclick="openSidebar('39_Forgeheart Shard',false)"></div>
-			<div class="container"><img alt="/sets\BMR-files\img\41_Stormheart Scout.png" id="41_Stormheart Scout" data-flag="@X" onclick="openSidebar('41_Stormheart Scout',false)"></div>
-			<div class="container"><img alt="/sets\BMR-files\img\42_Stormheart Shard.png" id="42_Stormheart Shard" data-flag="@X" onclick="openSidebar('42_Stormheart Shard',false)"></div>
-			<div class="container"><img alt="/sets\BMR-files\img\43_Thornheart Shard.png" id="43_Thornheart Shard" data-flag="@X" onclick="openSidebar('43_Thornheart Shard',false)"></div>
-			<div class="container"><img alt="/sets\BMR-files\img\44_Zephyr Wings.png" id="44_Zephyr Wings" data-flag="@X" onclick="openSidebar('44_Zephyr Wings',false)"></div>
-			<div class="container"><img alt="/sets\BMR-files\img\45_Zephyrheart Shard.png" id="45_Zephyrheart Shard" data-flag="@X" onclick="openSidebar('45_Zephyrheart Shard',false)"></div>
-			<div class="container"><img alt="/img\e.png" id="e" data-flag="@E" onclick="openSidebar('e',false)"></div>
-			<div class="container"><img alt="/img\er.png" id="er" data-flag="@E" onclick="openSidebar('er',false)"></div>
-			<div class="container"><img alt="/img\er.png" id="er" data-flag="@E" onclick="openSidebar('er',false)"></div>
-			<div class="container"><img alt="/img\er.png" id="er" data-flag="@E" onclick="openSidebar('er',false)"></div>
-			<div class="container"><img alt="/img\er.png" id="er" data-flag="@E" onclick="openSidebar('er',false)"></div>
-<div id="token" class="anchor"></div>
-			<div class="container"><img alt="/sets\BMR-files\img\6t_Scrap.png" id="6t_Scrap" data-flag="@X" onclick="openSidebar('6t_Scrap',false)"></div>
-			<div class="container"><img alt="/sets\BMR-files\img\7t_Sword.png" id="7t_Sword" data-flag="@X" onclick="openSidebar('7t_Sword',false)"></div>
-			<div class="container"><img alt="/sets\BMR-files\img\8t_Thopter.png" id="8t_Thopter" data-flag="@X" onclick="openSidebar('8t_Thopter',false)"></div>
-			<div class="container"><img alt="/sets\BMR-files\img\1t_Bird.png" id="1t_Bird" data-flag="@X" onclick="openSidebar('1t_Bird',false)"></div>
-			<div class="container"><img alt="/sets\BMR-files\img\2t_Human Soldier.png" id="2t_Human Soldier" data-flag="@X" onclick="openSidebar('2t_Human Soldier',false)"></div>
-			<div class="container"><img alt="/sets\BMR-files\img\3t_Phoenix.png" id="3t_Phoenix" data-flag="@X" onclick="openSidebar('3t_Phoenix',false)"></div>
-			<div class="container"><img alt="/sets\BMR-files\img\4t_Phoenix.png" id="4t_Phoenix" data-flag="@X" onclick="openSidebar('4t_Phoenix',false)"></div>
-			<div class="container"><img alt="/sets\BMR-files\img\5t_Saproling.png" id="5t_Saproling" data-flag="@X" onclick="openSidebar('5t_Saproling',false)"></div>
-			<div class="container"><img alt="/img\e.png" id="e" data-flag="@E" onclick="openSidebar('e',false)"></div>
-			<div class="container"><img alt="/img\e.png" id="e" data-flag="@E" onclick="openSidebar('e',false)"></div>
-			<div class="container"><img alt="/img\er.png" id="er" data-flag="@E" onclick="openSidebar('er',false)"></div>
-			<div class="container"><img alt="/img\er.png" id="er" data-flag="@E" onclick="openSidebar('er',false)"></div>
-			<div class="container"><img alt="/img\er.png" id="er" data-flag="@E" onclick="openSidebar('er',false)"></div>
-			<div class="container"><img alt="/img\er.png" id="er" data-flag="@E" onclick="openSidebar('er',false)"></div>
-			<div class="container"><img alt="/img\er.png" id="er" data-flag="@E" onclick="openSidebar('er',false)"></div>
+					<div class="container"><img loading="lazy" alt="sets\BMR-files\img\3_Resolute Guard.png" id="BMR_3_Resolute Guard" data-flag="@X" onclick="openSidebar('BMR_3_Resolute Guard',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\BMR-files\img\6_Giant Owl.png" id="BMR_6_Giant Owl" data-flag="@X" onclick="openSidebar('BMR_6_Giant Owl',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\BMR-files\img\13_Forgeheart Sentinel.png" id="BMR_13_Forgeheart Sentinel" data-flag="@X" onclick="openSidebar('BMR_13_Forgeheart Sentinel',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\BMR-files\img\18_Smoldering Zealot.png" id="BMR_18_Smoldering Zealot" data-flag="@X" onclick="openSidebar('BMR_18_Smoldering Zealot',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\BMR-files\img\24_Stormlash Warden.png" id="BMR_24_Stormlash Warden" data-flag="@X" onclick="openSidebar('BMR_24_Stormlash Warden',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\BMR-files\img\1_Ashheart Herald.png" id="BMR_1_Ashheart Herald" data-flag="@X" onclick="openSidebar('BMR_1_Ashheart Herald',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\BMR-files\img\7_Reforged Strix.png" id="BMR_7_Reforged Strix" data-flag="@X" onclick="openSidebar('BMR_7_Reforged Strix',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\BMR-files\img\11_Ashmaw Direhound.png" id="BMR_11_Ashmaw Direhound" data-flag="@X" onclick="openSidebar('BMR_11_Ashmaw Direhound',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\BMR-files\img\16_Ashheart Spawn.png" id="BMR_16_Ashheart Spawn" data-flag="@X" onclick="openSidebar('BMR_16_Ashheart Spawn',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\BMR-files\img\21_Discover the Heartland.png" id="BMR_21_Discover the Heartland" data-flag="@X" onclick="openSidebar('BMR_21_Discover the Heartland',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\BMR-files\img\2_Flock Hawk.png" id="BMR_2_Flock Hawk" data-flag="@X" onclick="openSidebar('BMR_2_Flock Hawk',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\BMR-files\img\8_Stormline Severence.png" id="BMR_8_Stormline Severence" data-flag="@X" onclick="openSidebar('BMR_8_Stormline Severence',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\BMR-files\img\12_Forgeheart Researcher.png" id="BMR_12_Forgeheart Researcher" data-flag="@X" onclick="openSidebar('BMR_12_Forgeheart Researcher',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\BMR-files\img\17_Gather the Weapons.png" id="BMR_17_Gather the Weapons" data-flag="@X" onclick="openSidebar('BMR_17_Gather the Weapons',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\BMR-files\img\22_Growth Elemental.png" id="BMR_22_Growth Elemental" data-flag="@X" onclick="openSidebar('BMR_22_Growth Elemental',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\BMR-files\img\4_Suncrest Rider.png" id="BMR_4_Suncrest Rider" data-flag="@X" onclick="openSidebar('BMR_4_Suncrest Rider',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\BMR-files\img\9_Vault.png" id="BMR_9_Vault" data-flag="@X" onclick="openSidebar('BMR_9_Vault',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\BMR-files\img\14_Saproling Incubator.png" id="BMR_14_Saproling Incubator" data-flag="@X" onclick="openSidebar('BMR_14_Saproling Incubator',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\BMR-files\img\19_Windshear.png" id="BMR_19_Windshear" data-flag="@X" onclick="openSidebar('BMR_19_Windshear',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\BMR-files\img\23_Stormheart Captain.png" id="BMR_23_Stormheart Captain" data-flag="@X" onclick="openSidebar('BMR_23_Stormheart Captain',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\BMR-files\img\5_Wrath of the Thornheart.png" id="BMR_5_Wrath of the Thornheart" data-flag="@X" onclick="openSidebar('BMR_5_Wrath of the Thornheart',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\BMR-files\img\10_Zephyrheart Blessing.png" id="BMR_10_Zephyrheart Blessing" data-flag="@X" onclick="openSidebar('BMR_10_Zephyrheart Blessing',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\BMR-files\img\15_Sever the Heartline.png" id="BMR_15_Sever the Heartline" data-flag="@X" onclick="openSidebar('BMR_15_Sever the Heartline',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\BMR-files\img\20_Zephyrheart Fledgling.png" id="BMR_20_Zephyrheart Fledgling" data-flag="@X" onclick="openSidebar('BMR_20_Zephyrheart Fledgling',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\BMR-files\img\25_Thornheart Sapling.png" id="BMR_25_Thornheart Sapling" data-flag="@X" onclick="openSidebar('BMR_25_Thornheart Sapling',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\er.png" id="BMR_er" data-flag="@E" onclick="openSidebar('BMR_er',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\er.png" id="BMR_er" data-flag="@E" onclick="openSidebar('BMR_er',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\er.png" id="BMR_er" data-flag="@E" onclick="openSidebar('BMR_er',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\er.png" id="BMR_er" data-flag="@E" onclick="openSidebar('BMR_er',false)"></div>
+				<div id="gold" class="anchor"></div>
+				<div class="container"><img loading="lazy" alt="sets\BMR-files\img\27_Aeron's Vale.png" id="BMR_27_Aerons Vale" data-flag="@X" onclick="openSidebar('BMR_27_Aerons Vale',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\BMR-files\img\36_Vessk's Maw.png" id="BMR_36_Vessks Maw" data-flag="@X" onclick="openSidebar('BMR_36_Vessks Maw',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\BMR-files\img\29_Evara's Flame.png" id="BMR_29_Evaras Flame" data-flag="@X" onclick="openSidebar('BMR_29_Evaras Flame',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\BMR-files\img\31_Jorrin's Blade.png" id="BMR_31_Jorrins Blade" data-flag="@X" onclick="openSidebar('BMR_31_Jorrins Blade',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\BMR-files\img\33_Syris' Guard.png" id="BMR_33_Syris Guard" data-flag="@X" onclick="openSidebar('BMR_33_Syris Guard',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\er.png" id="BMR_er" data-flag="@E" onclick="openSidebar('BMR_er',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\er.png" id="BMR_er" data-flag="@E" onclick="openSidebar('BMR_er',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\er.png" id="BMR_er" data-flag="@E" onclick="openSidebar('BMR_er',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\er.png" id="BMR_er" data-flag="@E" onclick="openSidebar('BMR_er',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\er.png" id="BMR_er" data-flag="@E" onclick="openSidebar('BMR_er',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\BMR-files\img\26_Aeron, Zephyrheart's Vale.png" id="BMR_26_Aeron, Zephyrhearts Vale" data-flag="@X" onclick="openSidebar('BMR_26_Aeron, Zephyrhearts Vale',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\BMR-files\img\28_Evara, Ashheart's Flame.png" id="BMR_28_Evara, Ashhearts Flame" data-flag="@X" onclick="openSidebar('BMR_28_Evara, Ashhearts Flame',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\BMR-files\img\30_Jorrin, Stormheart's Blade.png" id="BMR_30_Jorrin, Stormhearts Blade" data-flag="@X" onclick="openSidebar('BMR_30_Jorrin, Stormhearts Blade',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\BMR-files\img\34_Syris, Thornheart's Guard.png" id="BMR_34_Syris, Thornhearts Guard" data-flag="@X" onclick="openSidebar('BMR_34_Syris, Thornhearts Guard',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\BMR-files\img\35_Vessk, Forgeheart's Maw.png" id="BMR_35_Vessk, Forgehearts Maw" data-flag="@X" onclick="openSidebar('BMR_35_Vessk, Forgehearts Maw',false)"></div>
+				<div class="container"><img loading="lazy" data-alt_src="sets\BMR-files\img\32_Raeden, Behemoth's Heart_back.png" alt="sets\BMR-files\img\32_Raeden, Behemoth's Heart_front.png" id="BMR_32_Raeden, Behemoths Heart" data-flag="@XD" onclick="openSidebar('BMR_32_Raeden, Behemoths Heart',false)"><button class="flip-btn" onclick="imgFlip('BMR_32_Raeden, Behemoths Heart')"></button></div>
+				<div class="container"><img loading="lazy" alt="img\e.png" id="BMR_e" data-flag="@E" onclick="openSidebar('BMR_e',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\e.png" id="BMR_e" data-flag="@E" onclick="openSidebar('BMR_e',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\e.png" id="BMR_e" data-flag="@E" onclick="openSidebar('BMR_e',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\e.png" id="BMR_e" data-flag="@E" onclick="openSidebar('BMR_e',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\er.png" id="BMR_er" data-flag="@E" onclick="openSidebar('BMR_er',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\er.png" id="BMR_er" data-flag="@E" onclick="openSidebar('BMR_er',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\er.png" id="BMR_er" data-flag="@E" onclick="openSidebar('BMR_er',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\er.png" id="BMR_er" data-flag="@E" onclick="openSidebar('BMR_er',false)"></div>
+				<div id="colorless" class="anchor"></div>
+				<div class="container"><img loading="lazy" alt="sets\BMR-files\img\38_Behemoth-Claw Blade.png" id="BMR_38_Behemoth-Claw Blade" data-flag="@X" onclick="openSidebar('BMR_38_Behemoth-Claw Blade',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\BMR-files\img\40_Shard of the Behemoth.png" id="BMR_40_Shard of the Behemoth" data-flag="@X" onclick="openSidebar('BMR_40_Shard of the Behemoth',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\BMR-files\img\37_Ashheart Shard.png" id="BMR_37_Ashheart Shard" data-flag="@X" onclick="openSidebar('BMR_37_Ashheart Shard',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\BMR-files\img\39_Forgeheart Shard.png" id="BMR_39_Forgeheart Shard" data-flag="@X" onclick="openSidebar('BMR_39_Forgeheart Shard',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\BMR-files\img\41_Stormheart Scout.png" id="BMR_41_Stormheart Scout" data-flag="@X" onclick="openSidebar('BMR_41_Stormheart Scout',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\BMR-files\img\42_Stormheart Shard.png" id="BMR_42_Stormheart Shard" data-flag="@X" onclick="openSidebar('BMR_42_Stormheart Shard',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\BMR-files\img\43_Thornheart Shard.png" id="BMR_43_Thornheart Shard" data-flag="@X" onclick="openSidebar('BMR_43_Thornheart Shard',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\BMR-files\img\44_Zephyr Wings.png" id="BMR_44_Zephyr Wings" data-flag="@X" onclick="openSidebar('BMR_44_Zephyr Wings',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\BMR-files\img\45_Zephyrheart Shard.png" id="BMR_45_Zephyrheart Shard" data-flag="@X" onclick="openSidebar('BMR_45_Zephyrheart Shard',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\e.png" id="BMR_e" data-flag="@E" onclick="openSidebar('BMR_e',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\er.png" id="BMR_er" data-flag="@E" onclick="openSidebar('BMR_er',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\er.png" id="BMR_er" data-flag="@E" onclick="openSidebar('BMR_er',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\er.png" id="BMR_er" data-flag="@E" onclick="openSidebar('BMR_er',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\er.png" id="BMR_er" data-flag="@E" onclick="openSidebar('BMR_er',false)"></div>
+				<div id="token" class="anchor"></div>
+				<div class="container"><img loading="lazy" alt="sets\BMR-files\img\6t_Scrap.png" id="BMR_6t_Scrap" data-flag="@X" onclick="openSidebar('BMR_6t_Scrap',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\BMR-files\img\7t_Sword.png" id="BMR_7t_Sword" data-flag="@X" onclick="openSidebar('BMR_7t_Sword',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\BMR-files\img\8t_Thopter.png" id="BMR_8t_Thopter" data-flag="@X" onclick="openSidebar('BMR_8t_Thopter',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\BMR-files\img\1t_Bird.png" id="BMR_1t_Bird" data-flag="@X" onclick="openSidebar('BMR_1t_Bird',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\BMR-files\img\2t_Human Soldier.png" id="BMR_2t_Human Soldier" data-flag="@X" onclick="openSidebar('BMR_2t_Human Soldier',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\BMR-files\img\3t_Phoenix.png" id="BMR_3t_Phoenix" data-flag="@X" onclick="openSidebar('BMR_3t_Phoenix',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\BMR-files\img\4t_Phoenix.png" id="BMR_4t_Phoenix" data-flag="@X" onclick="openSidebar('BMR_4t_Phoenix',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\BMR-files\img\5t_Saproling.png" id="BMR_5t_Saproling" data-flag="@X" onclick="openSidebar('BMR_5t_Saproling',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\e.png" id="BMR_e" data-flag="@E" onclick="openSidebar('BMR_e',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\e.png" id="BMR_e" data-flag="@E" onclick="openSidebar('BMR_e',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\er.png" id="BMR_er" data-flag="@E" onclick="openSidebar('BMR_er',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\er.png" id="BMR_er" data-flag="@E" onclick="openSidebar('BMR_er',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\er.png" id="BMR_er" data-flag="@E" onclick="openSidebar('BMR_er',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\er.png" id="BMR_er" data-flag="@E" onclick="openSidebar('BMR_er',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\er.png" id="BMR_er" data-flag="@E" onclick="openSidebar('BMR_er',false)"></div>
 	</div>
-</div>
+	</div>
 	<div class="sidebar" id="sidebar">
 		<div class="sidebar-container">
-			<img id="sidebar_img" class="sidebar-img" src="/img/er.png">
+			<img id="sidebar_img" class="sidebar-img">
 			<img id="sidebar_h_img" class="sidebar-h-img">
 			<button class="flip-btn" id="sidebar-flip-btn" onclick="imgFlip('sidebar_img')"></button>
 		</div>
@@ -287,13 +345,13 @@
 		let specialchars = "";
 
 	document.addEventListener('DOMContentLoaded', async function() {
-		await fetch('/lists/all-cards.json')
+		await fetch(rootPath + '/lists/all-cards.json')
 					.then(response => response.json())
 					.then(json => {
 						card_list = json;
 				}).catch(error => console.error('Error:', error));
 
-				await fetch('/resources/replacechars.txt')
+				await fetch(rootPath + '/resources/replacechars.txt')
 					.then(response => response.text())
 					.then(text => {
 						specialchars = text; 
@@ -301,8 +359,100 @@
 
 				card_list_arrayified = card_list.cards;
 
+				let all_tags = new Set();
+				card_list_arrayified.forEach(card => {
+					if (card.notes) {
+						const tagMatches = card.notes.matchAll(/!tag(?:<\w+>)?\s+([^\s\n\b]+)/g);
+						for (const match of tagMatches) {
+							all_tags.add(match[1].toLowerCase());
+						}
+					}
+				});
+
+				const searchInput = document.getElementById("search");
+				const tagDropdown = document.getElementById("tag-dropdown");
+
+				// Create a mirror element for position calculation
+				const mirror = document.createElement("div");
+				Object.assign(mirror.style, {
+					position: "absolute",
+					visibility: "hidden",
+					whiteSpace: "pre",
+					font: getComputedStyle(searchInput).font,
+					padding: "0", // No padding for pure text measurement
+					border: "none",
+					boxSizing: "content-box"
+				});
+				document.body.appendChild(mirror);
+
+				if (searchInput && tagDropdown) {
+					tagDropdown.style.width = "auto";
+					tagDropdown.style.minWidth = "75px";
+					tagDropdown.style.maxWidth = "300px";
+					tagDropdown.style.maxHeight = "200px";
+					tagDropdown.style.overflowY = "auto";
+
+					const updateDropdown = function() {
+						const value = searchInput.value;
+						const cursorPosition = searchInput.selectionStart;
+						
+						// Find the tag: prefix immediately preceding the cursor
+						const lastTagIndex = value.substring(0, cursorPosition).lastIndexOf("tag:");
+						
+						if (lastTagIndex !== -1) {
+							const queryStart = lastTagIndex + 4;
+							const query = value.substring(queryStart, cursorPosition);
+							
+							if (!query.includes(" ")) {
+								const filteredTags = Array.from(all_tags).filter(tag => tag.toLowerCase().startsWith(query.toLowerCase())).sort();
+								if (filteredTags.length > 0) {
+									tagDropdown.innerHTML = "";
+									filteredTags.forEach(tag => {
+										const div = document.createElement("div");
+										div.innerText = tag;
+										div.style.padding = "5px 10px";
+										div.style.cursor = "pointer";
+										div.style.whiteSpace = "nowrap";
+										div.onmouseover = () => div.style.background = "#f0f0f0";
+										div.onmouseout = () => div.style.background = "white";
+										div.onclick = () => {
+											const newValue = value.substring(0, queryStart) + tag + " " + value.substring(cursorPosition);
+											searchInput.value = newValue;
+											tagDropdown.style.display = "none";
+											searchInput.focus();
+											const newCursorPos = queryStart + tag.length + 1;
+											searchInput.setSelectionRange(newCursorPos, newCursorPos);
+										};
+										tagDropdown.appendChild(div);
+									});
+
+									// Calculate position
+									mirror.textContent = value.substring(0, lastTagIndex + 4);
+									const textWidth = mirror.getBoundingClientRect().width;
+									const inputPaddingLeft = parseFloat(getComputedStyle(searchInput).paddingLeft) || 0;
+									
+									tagDropdown.style.left = Math.min(textWidth + inputPaddingLeft, searchInput.offsetWidth - tagDropdown.offsetWidth) + "px";
+									tagDropdown.style.display = "block";
+									return;
+								}
+							}
+						}
+						tagDropdown.style.display = "none";
+					};
+
+					searchInput.addEventListener("input", updateDropdown);
+					searchInput.addEventListener("click", updateDropdown);
+					searchInput.addEventListener("keyup", updateDropdown);
+
+					document.addEventListener("click", function(e) {
+						if (e.target !== searchInput && e.target !== tagDropdown) {
+							tagDropdown.style.display = "none";
+						}
+					});
+				}
+
 		preloadImgs = document.getElementsByClassName('preload-hidden');
-		
+
 		let images_loaded = [];
 
 		do {
@@ -334,13 +484,16 @@
 			const flag = img.getAttribute('data-flag');
 
 			if (flag === '@N') {
-				img.src = '/img/card_back.png';
+				img.src = rootPath + '/img/card_back.png';
 				img.removeAttribute("onclick");
 				img.style.cursor = 'default';
 			}
 			else
 			{
-				img.src = img.alt;
+				img.src = rootPath + '/' + img.alt;
+				if (img.dataset.alt_src) {
+					img.dataset.alt_src = rootPath + '/' + img.dataset.alt_src;
+				}
 
 				if (flag === '@E') {
 					img.removeAttribute("onclick");
@@ -366,49 +519,75 @@
 	let horizontal = false;
 
 	function imgFlip(num) {
-		tmp = document.getElementById(num).src;
-		console.log(num);
-		document.getElementById(num).src = document.getElementById(num).dataset.alt_src;
-		document.getElementById(num).dataset.alt_src = tmp;
+		const img = document.getElementById(num);
+		const seconds = 0.2;
+		const rotated_img = document.getElementById('sidebar_h_img');
 
-		if (num == 'sidebar_img')
+        img.style.transition = seconds.toString() + "s";
+        img.style.transform = "rotateY(90deg)";
+
+        if (num == 'sidebar_img')
 		{
-			const rotated_img = document.getElementById('sidebar_h_img');
 			const sidebar_img = document.getElementById('sidebar_img');
 
-			if (horizontal && rotated_img.style.display == 'none')
-			{
-				rotated_img.style.display = "block";
-				sidebar_img.style.filter = "blur(2px) brightness(0.7)";
-			}
-			else
-			{
-				rotated_img.style.display = "none";
-				sidebar_img.style.filter = "";
-			}
+			if (horizontal)
+            {
+            	rotated_img.style.transition = seconds.toString() + "s";
+           		rotated_img.style.transform = "rotateY(90deg) rotate(90deg)";
+
+           		if (rotated_img.style.opacity != "0") {
+		            setTimeout(() => {
+		                rotated_img.style.opacity = "0";
+		                img.style.filter = "none";
+		            }, (seconds / 2) * 1000);
+		        }
+		        else {
+		        	setTimeout(() => {
+		                rotated_img.style.opacity = "1";
+		                img.style.filter = "blur(2px) brightness(0.7)";
+		            }, (seconds / 2) * 1000);
+		        }
+            }
 		}
+
+         setTimeout(function() {
+            tmp = document.getElementById(num).src;
+			document.getElementById(num).src = document.getElementById(num).dataset.alt_src;
+			document.getElementById(num).dataset.alt_src = tmp;
+
+            img.style.transition = seconds.toString() + "s";
+            img.style.transform = "rotateY(0deg)";
+
+            if (horizontal)
+            {
+            	rotated_img.style.transition = seconds.toString() + "s";
+           		rotated_img.style.transform = "rotateY(0deg) rotate(90deg)";
+            }
+        }, seconds * 1000);
 	}
 
 	function openSidebar(id, h = false) {
 		horizontal = h;
 		scroll_pct = window.scrollY / document.documentElement.scrollHeight;
-		
+
 		document.getElementById('sidebar').style.display = 'grid';
 
 		const rotated_img = document.getElementById('sidebar_h_img');
 		const sidebar_img = document.getElementById('sidebar_img');
 
+		sidebar_img.style.transition = "none";
+		rotated_img.style.transition = "none";
 		sidebar_img.src = document.getElementById(id).src;
 		rotated_img.src = document.getElementById(id).src.replace("_back", "_front");
 
 		if (horizontal && !sidebar_img.src.includes("_back"))
 		{
-			rotated_img.style.display = "block";
+			rotated_img.style.opacity = "1";
 			sidebar_img.style.filter = "blur(2px) brightness(0.7)";
 		}
 		else
 		{
-			rotated_img.style.display = "none";
+			rotated_img.style.opacity = "0";
 			sidebar_img.style.filter = "";
 		}
 
@@ -423,7 +602,7 @@
 			document.getElementById('sidebar-flip-btn').style.display = 'none';
 		}
 		document.getElementById('main-content').style.width = '60%';
-		
+
 		scroll_pos = scroll_pct * document.documentElement.scrollHeight;
 		window.scrollTo(window.scrollX, scroll_pos);
 		setSidebarTop();
@@ -434,10 +613,30 @@
 
 		document.getElementById('sidebar').style.display = 'none';
 		document.getElementById('main-content').style.width = '100%';
-		
+
 
 		scroll_pos = scroll_pct * document.documentElement.scrollHeight;
 		window.scrollTo(window.scrollX, scroll_pos);
+	}
+
+	function rolldown() {
+		dropdown.style.gridTemplateColumns = "repeat(3, 1fr)";
+		var sets = document.querySelectorAll('.inactive');
+		for(const set of sets)
+		{
+			set.style.height = "auto";
+			set.style.margin = "5px";
+		}
+	}
+
+	function rollup() {
+		dropdown.style.gridTemplateColumns = "1fr";
+		var sets = document.querySelectorAll('.inactive');
+		for(const set of sets)
+		{
+			set.style.height = "0px";
+			set.style.margin = "0px 5px";
+		}
 	}
 
 	document.getElementById("search").addEventListener("keypress", function(event) {
@@ -448,16 +647,16 @@
 	});
 
 	function search() {
-		const url = new URL('search', window.location.origin);
+		const url = new URL(rootPath + '/search', window.location.href.split('?')[0].split('/').slice(0, -1).join('/') + '/');
 		url.searchParams.append('search', document.getElementById("search").value);
-		window.location.href = url;
+		window.location.href = url.pathname + url.search;
 	}
 
 		function randomCard() {
 				let i = Math.floor(Math.random() * (card_list_arrayified.length + 1));
 				let random_card = card_list_arrayified[i];
 
-				const url = new URL('card', window.location.origin);
+				const url = new URL(rootPath + '/card', window.location.href.split('?')[0].split('/').slice(0, -1).join('/') + '/');
 				const params = {
 					set: random_card.set,
 					num: random_card.number,
@@ -467,7 +666,7 @@
 					url.searchParams.append(key, params[key]);
 				}
 
-				window.location.href = url;
+				window.location.href = url.pathname + url.search;
 			}
 	</script>
 </body>
