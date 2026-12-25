@@ -11,6 +11,16 @@
             "formats": ""
         },
         {
+            "set_code": "M26",
+            "set_name": "Morgan Gift W26",
+            "formats": ""
+        },
+        {
+            "set_code": "P26",
+            "set_name": "Piguy Gift W26",
+            "formats": ""
+        },
+        {
             "set_code": "YOM",
             "set_name": "Year of Mechanics Accepted",
             "formats": ""

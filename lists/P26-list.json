@@ -1,0 +1,566 @@
+﻿[
+    {
+        "card_name": "e"
+    },
+    {
+        "card_name": "Dream Devourer Sphinx",
+        "number": 7,
+        "shape": "normal",
+        "set": "P26",
+        "rotated": false,
+        "position": "6"
+    },
+    {
+        "card_name": "Collapse the Waking World",
+        "number": 12,
+        "shape": "normal",
+        "set": "P26",
+        "rotated": false,
+        "position": "4"
+    },
+    {
+        "card_name": "e"
+    },
+    {
+        "card_name": "e"
+    },
+    {
+        "card_name": "e"
+    },
+    {
+        "card_name": "Aether Anomaly",
+        "number": 4,
+        "shape": "normal",
+        "set": "P26",
+        "rotated": false,
+        "position": "3"
+    },
+    {
+        "card_name": "Unrelenting Torment",
+        "number": 16,
+        "shape": "normal",
+        "set": "P26",
+        "rotated": false,
+        "position": "5"
+    },
+    {
+        "card_name": "e"
+    },
+    {
+        "card_name": "e"
+    },
+    {
+        "card_name": "e"
+    },
+    {
+        "card_name": "Divine Geometries",
+        "number": 6,
+        "shape": "normal",
+        "set": "P26",
+        "rotated": false,
+        "position": "34"
+    },
+    {
+        "card_name": "Faces of Regret",
+        "number": 14,
+        "shape": "normal",
+        "set": "P26",
+        "rotated": false,
+        "position": "14"
+    },
+    {
+        "card_name": "e"
+    },
+    {
+        "card_name": "e"
+    },
+    {
+        "card_name": "e"
+    },
+    {
+        "card_name": "Somnophage",
+        "number": 1,
+        "shape": "normal",
+        "set": "P26",
+        "rotated": false,
+        "position": "9"
+    },
+    {
+        "card_name": "Moonswallower's Hunger",
+        "number": 15,
+        "shape": "normal",
+        "set": "P26",
+        "rotated": false,
+        "position": "20"
+    },
+    {
+        "card_name": "e"
+    },
+    {
+        "card_name": "e"
+    },
+    {
+        "card_name": "e"
+    },
+    {
+        "card_name": "Back to the Drawing Board",
+        "number": 5,
+        "shape": "normal",
+        "set": "P26",
+        "rotated": false,
+        "position": "19"
+    },
+    {
+        "card_name": "Anxiety Manifested",
+        "number": 10,
+        "shape": "normal",
+        "set": "P26",
+        "rotated": false,
+        "position": "11"
+    },
+    {
+        "card_name": "e"
+    },
+    {
+        "card_name": "e"
+    },
+    {
+        "card_name": "e"
+    },
+    {
+        "card_name": "Relic Song",
+        "number": 8,
+        "shape": "normal",
+        "set": "P26",
+        "rotated": false,
+        "position": "17"
+    },
+    {
+        "card_name": "Ashiok's Revelry",
+        "number": 11,
+        "shape": "normal",
+        "set": "P26",
+        "rotated": false,
+        "position": "33"
+    },
+    {
+        "card_name": "e"
+    },
+    {
+        "card_name": "e"
+    },
+    {
+        "card_name": "e"
+    },
+    {
+        "card_name": "Variable Omission",
+        "number": 9,
+        "shape": "normal",
+        "set": "P26",
+        "rotated": false,
+        "position": "16"
+    },
+    {
+        "card_name": "Eater of Aspiration",
+        "number": 13,
+        "shape": "normal",
+        "set": "P26",
+        "rotated": false,
+        "position": "7"
+    },
+    {
+        "card_name": "e"
+    },
+    {
+        "card_name": "e"
+    },
+    {
+        "card_name": "er"
+    },
+    {
+        "card_name": "er"
+    },
+    {
+        "card_name": "er"
+    },
+    {
+        "card_name": "er"
+    },
+    "a->gold",
+    {
+        "card_name": "e"
+    },
+    {
+        "card_name": "Ashiok, Architect of Torment",
+        "number": 17,
+        "shape": "planeswalker",
+        "set": "P26",
+        "rotated": false,
+        "position": "1"
+    },
+    {
+        "card_name": "e"
+    },
+    {
+        "card_name": "e"
+    },
+    {
+        "card_name": "e"
+    },
+    {
+        "card_name": "e"
+    },
+    {
+        "card_name": "0\u00b2",
+        "number": 2,
+        "shape": "normal",
+        "set": "P26",
+        "rotated": false,
+        "position": "12"
+    },
+    {
+        "card_name": "e"
+    },
+    {
+        "card_name": "e"
+    },
+    {
+        "card_name": "e"
+    },
+    {
+        "card_name": "e"
+    },
+    {
+        "card_name": "Undercity Stalker",
+        "number": 33,
+        "shape": "normal",
+        "set": "P26",
+        "rotated": false,
+        "position": "8"
+    },
+    {
+        "card_name": "e"
+    },
+    {
+        "card_name": "e"
+    },
+    {
+        "card_name": "e"
+    },
+    {
+        "card_name": "e"
+    },
+    {
+        "card_name": "Harbinger's Wings",
+        "number": 18,
+        "shape": "normal",
+        "set": "P26",
+        "rotated": false,
+        "position": "31"
+    },
+    {
+        "card_name": "e"
+    },
+    {
+        "card_name": "e"
+    },
+    {
+        "card_name": "e"
+    },
+    {
+        "card_name": "e"
+    },
+    {
+        "card_name": "Magic Corrupted",
+        "number": 19,
+        "shape": "normal",
+        "set": "P26",
+        "rotated": false,
+        "position": "13"
+    },
+    {
+        "card_name": "e"
+    },
+    {
+        "card_name": "e"
+    },
+    {
+        "card_name": "e"
+    },
+    {
+        "card_name": "e"
+    },
+    {
+        "card_name": "Arcarnus",
+        "number": 20,
+        "shape": "normal",
+        "set": "P26",
+        "rotated": false,
+        "position": "10"
+    },
+    {
+        "card_name": "e"
+    },
+    {
+        "card_name": "e"
+    },
+    {
+        "card_name": "e"
+    },
+    {
+        "card_name": "er"
+    },
+    {
+        "card_name": "er"
+    },
+    {
+        "card_name": "er"
+    },
+    {
+        "card_name": "er"
+    },
+    "a->colorless",
+    {
+        "card_name": "Decklist",
+        "number": 3,
+        "shape": "normal",
+        "set": "P26",
+        "rotated": false,
+        "position": "35"
+    },
+    {
+        "card_name": "e"
+    },
+    {
+        "card_name": "e"
+    },
+    {
+        "card_name": "e"
+    },
+    {
+        "card_name": "e"
+    },
+    {
+        "card_name": "er"
+    },
+    {
+        "card_name": "er"
+    },
+    {
+        "card_name": "er"
+    },
+    {
+        "card_name": "er"
+    },
+    {
+        "card_name": "er"
+    },
+    {
+        "card_name": "e"
+    },
+    {
+        "card_name": "Sunken Respite",
+        "number": 22,
+        "shape": "normal",
+        "set": "P26",
+        "rotated": false,
+        "position": "18"
+    },
+    {
+        "card_name": "e"
+    },
+    {
+        "card_name": "e"
+    },
+    {
+        "card_name": "e"
+    },
+    {
+        "card_name": "er"
+    },
+    {
+        "card_name": "er"
+    },
+    {
+        "card_name": "er"
+    },
+    {
+        "card_name": "er"
+    },
+    {
+        "card_name": "er"
+    },
+    {
+        "card_name": "Forgotten Shrine",
+        "number": 21,
+        "shape": "normal",
+        "set": "P26",
+        "rotated": false,
+        "position": "32"
+    },
+    {
+        "card_name": "e"
+    },
+    {
+        "card_name": "e"
+    },
+    {
+        "card_name": "e"
+    },
+    {
+        "card_name": "e"
+    },
+    {
+        "card_name": "er"
+    },
+    {
+        "card_name": "er"
+    },
+    {
+        "card_name": "er"
+    },
+    {
+        "card_name": "er"
+    },
+    {
+        "card_name": "er"
+    },
+    {
+        "card_name": "Swamp",
+        "number": 28,
+        "shape": "normal",
+        "set": "P26",
+        "rotated": false,
+        "position": "21"
+    },
+    {
+        "card_name": "Swamp",
+        "number": 29,
+        "shape": "normal",
+        "set": "P26",
+        "rotated": false,
+        "position": "22"
+    },
+    {
+        "card_name": "Swamp",
+        "number": 30,
+        "shape": "normal",
+        "set": "P26",
+        "rotated": false,
+        "position": "23"
+    },
+    {
+        "card_name": "Swamp",
+        "number": 31,
+        "shape": "normal",
+        "set": "P26",
+        "rotated": false,
+        "position": "24"
+    },
+    {
+        "card_name": "Swamp",
+        "number": 32,
+        "shape": "normal",
+        "set": "P26",
+        "rotated": false,
+        "position": "25"
+    },
+    {
+        "card_name": "Island",
+        "number": 23,
+        "shape": "normal",
+        "set": "P26",
+        "rotated": false,
+        "position": "26"
+    },
+    {
+        "card_name": "Island",
+        "number": 24,
+        "shape": "normal",
+        "set": "P26",
+        "rotated": false,
+        "position": "27"
+    },
+    {
+        "card_name": "Island",
+        "number": 25,
+        "shape": "normal",
+        "set": "P26",
+        "rotated": false,
+        "position": "28"
+    },
+    {
+        "card_name": "Island",
+        "number": 26,
+        "shape": "normal",
+        "set": "P26",
+        "rotated": false,
+        "position": "29"
+    },
+    {
+        "card_name": "Island",
+        "number": 27,
+        "shape": "normal",
+        "set": "P26",
+        "rotated": false,
+        "position": "30"
+    },
+    {
+        "card_name": "er"
+    },
+    {
+        "card_name": "er"
+    },
+    {
+        "card_name": "er"
+    },
+    {
+        "card_name": "er"
+    },
+    "a->token",
+    {
+        "card_name": "Twisted",
+        "number": 1,
+        "shape": "token",
+        "set": "P26",
+        "rotated": false,
+        "position": "0"
+    },
+    {
+        "card_name": "Ashiok, Architect of Torment",
+        "number": 3,
+        "shape": "token",
+        "set": "P26",
+        "rotated": false,
+        "position": "2"
+    },
+    {
+        "card_name": "Faces of Regret",
+        "number": 2,
+        "shape": "token",
+        "set": "P26",
+        "rotated": false,
+        "position": "15"
+    },
+    {
+        "card_name": "e"
+    },
+    {
+        "card_name": "e"
+    },
+    {
+        "card_name": "er"
+    },
+    {
+        "card_name": "er"
+    },
+    {
+        "card_name": "er"
+    },
+    {
+        "card_name": "er"
+    },
+    {
+        "card_name": "er"
+    }
+]

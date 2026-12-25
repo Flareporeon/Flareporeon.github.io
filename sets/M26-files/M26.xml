@@ -1,0 +1,521 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<cockatrice_carddatabase version='4'>
+	<sets>
+		<set>
+			<name>M26</name>
+			<longname>Morgan Gift W26</longname>
+			<settype>Custom</settype>
+			<releasedate>2026-12-25</releasedate>
+		</set>
+	</sets>
+	<cards>
+		<card>
+			<name>Plains</name>
+			<text></text>
+			<set rarity="common" picurl="https://flareporeon.github.io/sets/M26-files/img/0.png" num="24">M26</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Basic Land — Plains</type>
+				<maintype>Land</maintype>
+				<manacost></manacost>
+				<cmc>0</cmc>
+				<coloridentity>W</coloridentity>
+			</prop>
+			<tablerow>0</tablerow>
+		</card>
+		<card>
+			<name>Guideline Lounge</name>
+			<text>Guideline Lounge enters tapped.
+{T}: Add {G} or {W}.
+Alliance — Whenever a creature you control enters, put a charge counter on Guideline Lounge.
+{4}, {T}, Sacrifice Guideline Lounge: You gain X life, where X is the number of charge counters on this land.</text>
+			<set rarity="uncommon" picurl="https://flareporeon.github.io/sets/M26-files/img/1.png" num="23">M26</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Land</type>
+				<maintype>Land</maintype>
+				<manacost></manacost>
+				<cmc>0</cmc>
+				<coloridentity>WG</coloridentity>
+			</prop>
+			<tablerow>0</tablerow>
+		</card>
+		<card>
+			<name>Forest</name>
+			<text></text>
+			<set rarity="common" picurl="https://flareporeon.github.io/sets/M26-files/img/2.png" num="25">M26</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Basic Land — Forest</type>
+				<maintype>Land</maintype>
+				<manacost></manacost>
+				<cmc>0</cmc>
+				<coloridentity>G</coloridentity>
+			</prop>
+			<tablerow>0</tablerow>
+		</card>
+		<card>
+			<name>Ajani, Unshaken Will</name>
+			<text>Whenever a nontoken creature you control enters, create a 2/1 white Cat Warrior creature token.
+[+1]: Whenever you cast a creature spell this turn, draw a card.
+[-3]: Reveal the top card of your library. If it&apos;s a permanent card, put it onto the battlefield tapped. Otherwise, you may put it on the bottom of your library.
+[-7]: You get an emblem with &quot;Whenever a creature you control enters, put X +1/+1 counters on it, where X is the number of creatures you control.&quot;</text>
+			<set rarity="mythic" picurl="https://flareporeon.github.io/sets/M26-files/img/3.png" num="15">M26</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Planeswalker — Ajani</type>
+				<maintype>Planeswalker</maintype>
+				<manacost>2GW</manacost>
+				<cmc>4</cmc>
+				<colors>WG</colors>
+				<coloridentity>WG</coloridentity>
+				<loyalty>4</loyalty>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>Qasali Brigade</name>
+			<text>When Qasali Brigade enters, you may put any number of creature cards with total mana value 8 or less from your hand onto the battlefield. Creatures you control that entered this turn get +3/+3 and gain trample and haste until end of turn.</text>
+			<set rarity="rare" picurl="https://flareporeon.github.io/sets/M26-files/img/4.png" num="13">M26</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Human Beast Army</type>
+				<maintype>Creature</maintype>
+				<manacost>6GG</manacost>
+				<cmc>8</cmc>
+				<colors>G</colors>
+				<coloridentity>G</coloridentity>
+				<pt>5/5</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Amblia, Whale Procession</name>
+			<text>Creatures you control have vigilance and enter with an additional shield counter on them.
+Flow {1}{W}{W}
+When you flow Amblia, creatures you control gain indestructible and vigilance until end of turn.</text>
+			<set rarity="rare" picurl="https://flareporeon.github.io/sets/M26-files/img/5.png" num="4">M26</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Enchantment</type>
+				<maintype>Enchantment</maintype>
+				<manacost>3WW</manacost>
+				<cmc>5</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>Playful Kitsune</name>
+			<text>Conduct {3}, Sacrifice this creature: Copy target activated or triggered ability you control. You may choose new targets for the copy.</text>
+			<set rarity="common" picurl="https://flareporeon.github.io/sets/M26-files/img/6.png" num="1">M26</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Fox Spirit</type>
+				<maintype>Creature</maintype>
+				<manacost>W</manacost>
+				<cmc>1</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+				<pt>1/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Underbrush Guide</name>
+			<text>Conduct {4}: Copy target activated or triggered ability you control from a creature source. You may choose new targets for the copy. (While paying a conduct cost, you can tap your artifacts and creatures to help. Each one pays for {1}.)</text>
+			<set rarity="common" picurl="https://flareporeon.github.io/sets/M26-files/img/7.png" num="14">M26</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Rabbit Druid</type>
+				<maintype>Creature</maintype>
+				<manacost>1G</manacost>
+				<cmc>2</cmc>
+				<colors>G</colors>
+				<coloridentity>G</coloridentity>
+				<pt>2/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Skittering Infiltrator</name>
+			<text>Vigilance
+Whenever you create one or more tokens for the first time each turn, investigate. (Create a Clue token. It&apos;s an artifact with &quot;{2}, Sacrifice this token: Draw a card.&quot;)</text>
+			<set rarity="uncommon" picurl="https://flareporeon.github.io/sets/M26-files/img/8.png" num="10">M26</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Mouse Rogue Detective</type>
+				<maintype>Creature</maintype>
+				<manacost>2W</manacost>
+				<cmc>3</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+				<pt>3/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Call the Bloomguard</name>
+			<text>Create two 1/1 white Beast Soldier creature tokens with &quot;Whenever this token becomes tapped, you gain 1 life.&quot; 
+Flashback— Conduct {8} (You may cast this card from your graveyard for its flashback cost. Then exile it. While paying a conduct cost, you can tap your artifacts and creatures to help. Each one pays for {1}.)</text>
+			<set rarity="common" picurl="https://flareporeon.github.io/sets/M26-files/img/9.png" num="5">M26</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Sorcery</type>
+				<maintype>Sorcery</maintype>
+				<manacost>2W</manacost>
+				<cmc>3</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Bloomguard Lieutenant</name>
+			<text>When this creature enters, create a 1/1 white Beast Soldier creature token with &quot;Whenever this token becomes tapped, you gain 1 life.&quot; 
+Conduct {4}: Put a +1/+1 counter on each tapped creature you control.</text>
+			<set rarity="uncommon" picurl="https://flareporeon.github.io/sets/M26-files/img/10.png" num="18">M26</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Rabbit Soldier</type>
+				<maintype>Creature</maintype>
+				<manacost>GW</manacost>
+				<cmc>2</cmc>
+				<colors>WG</colors>
+				<coloridentity>WG</coloridentity>
+				<pt>1/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Beast Soldier M26</name>
+			<text>Whenever this token becomes tapped, you gain 1 life.</text>
+			<set rarity="common" picurl="https://flareporeon.github.io/sets/M26-files/img/11.png" num="3">M26</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Token Creature — Beast Soldier</type>
+				<maintype>Creature</maintype>
+				<manacost></manacost>
+				<cmc>0</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+				<pt>1/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+			<token>1</token>
+		</card>
+		<card>
+			<name>Protective Doe</name>
+			<text>Whenever you create a token, create a 1/1 white Mouse creature token. This ability triggers only once each turn.</text>
+			<set rarity="uncommon" picurl="https://flareporeon.github.io/sets/M26-files/img/12.png" num="20">M26</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Mouse</type>
+				<maintype>Creature</maintype>
+				<manacost>GW</manacost>
+				<cmc>2</cmc>
+				<colors>WG</colors>
+				<coloridentity>WG</coloridentity>
+				<pt>2/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Mouse M26</name>
+			<text></text>
+			<set rarity="common" picurl="https://flareporeon.github.io/sets/M26-files/img/13.png" num="2">M26</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Token Creature — Mouse</type>
+				<maintype>Creature</maintype>
+				<manacost></manacost>
+				<cmc>0</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+				<pt>1/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+			<token>1</token>
+		</card>
+		<card>
+			<name>Bard&apos;s Little Helpers</name>
+			<text>Create three 1/1 colorless Spirit creature tokens with &quot;Whenever this token is tapped to pay a conduct cost, it pays for {2} instead of {1}.&quot;</text>
+			<set rarity="common" picurl="https://flareporeon.github.io/sets/M26-files/img/14.png" num="17">M26</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Sorcery</type>
+				<maintype>Sorcery</maintype>
+				<manacost>1GW</manacost>
+				<cmc>3</cmc>
+				<colors>WG</colors>
+				<coloridentity>WG</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Spirit M26</name>
+			<text>Whenever this token is tapped to pay a conduct cost, it pays for {2} instead of {1}.</text>
+			<set rarity="common" picurl="https://flareporeon.github.io/sets/M26-files/img/15.png" num="1">M26</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Token Creature — Spirit</type>
+				<maintype>Creature</maintype>
+				<manacost></manacost>
+				<cmc>0</cmc>
+				<pt>1/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+			<token>1</token>
+		</card>
+		<card>
+			<name>Chandelure</name>
+			<text>Flying
+Whenever this creature attacks, other creatures you control get +1/+1 until end of turn.
+Channel — {1}{W}, Discard this card: It deals 5 damage to target tapped creature.</text>
+			<set rarity="uncommon" picurl="https://flareporeon.github.io/sets/M26-files/img/16.png" num="6">M26</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Artifact Creature — Elemental Spirit</type>
+				<maintype>Creature</maintype>
+				<manacost>1WW</manacost>
+				<cmc>3</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+				<pt>2/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Spark</name>
+			<text>Kicker—Conduct {2}. (You may conduct {2} in addition to any other costs as you cast this spell. While paying a conduct cost, you can tap your artifacts and creatures to help. Each one pays for {1}.)
+Choose one. If this spell was kicked, choose both instead —
+• Tap target creature and put two stun counter on it.
+• This spell deals 3 damage to target creature if it&apos;s tapped.</text>
+			<set rarity="common" picurl="https://flareporeon.github.io/sets/M26-files/img/17.png" num="11">M26</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Instant</type>
+				<maintype>Instant</maintype>
+				<manacost>1W</manacost>
+				<cmc>2</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Ajani&apos;s Charge</name>
+			<text>Choose one—
+• Ajani&apos;s Charge deals damage equal to the number of creatures you control to target permanent.
+• Create a 2/1 white Cat Warrior creature token.</text>
+			<set rarity="common" picurl="https://flareporeon.github.io/sets/M26-files/img/18.png" num="3">M26</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Instant</type>
+				<maintype>Instant</maintype>
+				<manacost>1W</manacost>
+				<cmc>2</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Ritual of Sealing</name>
+			<text>Exile target nonland permanent until this enchantment leaves the battlefield. Spells you cast that share a type with the exiled card have convoke. (Your creatures can help cast this spell. Each creature you tap while casting this spell pays for {1} or one mana of that creature&apos;s color.)</text>
+			<set rarity="uncommon" picurl="https://flareporeon.github.io/sets/M26-files/img/19.png" num="9">M26</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Enchantment</type>
+				<maintype>Enchantment</maintype>
+				<manacost>3W</manacost>
+				<cmc>4</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>Exalt</name>
+			<text>Convoke (Your creatures can help cast this spell. Each creature you tap while casting this spell pays for {1} or one mana of that creature&apos;s color.)
+Target creature gets +X/+X and gains trample and indestructible until the end of the turn.</text>
+			<set rarity="common" picurl="https://flareporeon.github.io/sets/M26-files/img/20.png" num="19">M26</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Instant</type>
+				<maintype>Instant</maintype>
+				<manacost>XGW</manacost>
+				<cmc>2</cmc>
+				<colors>WG</colors>
+				<coloridentity>WG</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Cleric&apos;s Blessing</name>
+			<text>Whenever a creature you control enters, scry 1.
+{2}{W}: Create a white 2/1 Cat Warrior token.</text>
+			<set rarity="uncommon" picurl="https://flareporeon.github.io/sets/M26-files/img/21.png" num="7">M26</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Enchantment</type>
+				<maintype>Enchantment</maintype>
+				<manacost>W</manacost>
+				<cmc>1</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>Harried Messenger</name>
+			<text>Create a 1/1 white Beast Soldier creature token with &quot;Whenever this token becomes tapped, you gain 1 life.&quot;
+Draw a card.</text>
+			<set rarity="common" picurl="https://flareporeon.github.io/sets/M26-files/img/22.png" num="8">M26</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Sorcery</type>
+				<maintype>Sorcery</maintype>
+				<manacost>1W</manacost>
+				<cmc>2</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Communal Respite</name>
+			<text>{T}: Add {C}.
+{T}: Sacrifice this land: Search your library for a basic Forest or Plains card, put it onto the battlefield tapped, then shuffle.
+Channel — Conduct {2}{GW}, Discard this card: Draw a card.</text>
+			<set rarity="common" picurl="https://flareporeon.github.io/sets/M26-files/img/23.png" num="22">M26</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Land</type>
+				<maintype>Land</maintype>
+				<manacost></manacost>
+				<cmc>0</cmc>
+				<coloridentity>WG</coloridentity>
+			</prop>
+			<tablerow>0</tablerow>
+		</card>
+		<card>
+			<name>Ajani&apos;s Packleader</name>
+			<text>Other creatures you control get +1/+1.
+Power-up — {5}{G}{W}: Put three +1/+1 counters on Ajani&apos;s Packleader. It gains &quot;Other creatures you control get +2/+2&quot;. (Activate each power-up ability only once. Reduce the cost by this creature&apos;s mana cost if it entered this turn.)</text>
+			<set rarity="rare" picurl="https://flareporeon.github.io/sets/M26-files/img/24.png" num="16">M26</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Cat Warrior</type>
+				<maintype>Creature</maintype>
+				<manacost>2GW</manacost>
+				<cmc>4</cmc>
+				<colors>WG</colors>
+				<coloridentity>WG</coloridentity>
+				<pt>4/4</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Tomokida, Dawnbearer</name>
+			<text>Sneak {1}{W} (You may cast this spell for {1}{W} if you also return an unblocked attacker you control to hand during the declare blockers step. It enters tapped and attacking.)
+Whenever a creature you control enters, draw a card if this is the second time this ability has resolved this turn.</text>
+			<set rarity="uncommon" picurl="https://flareporeon.github.io/sets/M26-files/img/25.png" num="12">M26</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Human Samurai</type>
+				<maintype>Creature</maintype>
+				<manacost>3W</manacost>
+				<cmc>4</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+				<pt>3/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Decklist</name>
+			<text>1 Ajani, Unshaken Will
+1 Ajani&apos;s Packleader
+1 Qasali Brigade
+1 Amblia, Whale Procession
+2 Winter&apos;s Grace
+3 Underbrush Guide
+2 Bloomguard Lieutenant
+2 Protective Doe
+2 Call the Bloomguard
+2 Bard&apos;s Little Helpers
+2 Skittering Infiltrator
+2 Chandelure
+2 Playful Kitsune
+1 Tomokida, Dawnbearer
+2 Spark
+2 Ajani&apos;s Charge
+2 Ritual of Sealing
+2 Exalt
+2 Harried Messenger
+2 Cleric&apos;s Blessing
+2 Communal Respite
+2 Guideline Lounge
+8 Forest
+12 Plains</text>
+			<set rarity="common" picurl="https://flareporeon.github.io/sets/M26-files/img/26.png" num="2">M26</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type></type>
+				<maintype></maintype>
+				<manacost></manacost>
+				<cmc>0</cmc>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>Winter&apos;s Grace</name>
+			<text>Flying, indestructible
+Bestow {2}{G}{G}{GW}{W}{W} (If you cast this card for its bestow cost, it&apos;s an Aura spell with enchant creature. It becomes a creature again if it&apos;s not attached.)
+As long as enchanted creature is green, it gets +1/+1 and has indestructible.
+As long as enchanted creature is white, it gets +1/+1 and has flying.</text>
+			<set rarity="uncommon" picurl="https://flareporeon.github.io/sets/M26-files/img/27.png" num="21">M26</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Enchantment Creature — Spirit</type>
+				<maintype>Creature</maintype>
+				<manacost>2GG/WW</manacost>
+				<cmc>5</cmc>
+				<colors>WG</colors>
+				<coloridentity>WG</coloridentity>
+				<pt>3/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+	</cards>
+</cockatrice_carddatabase>
