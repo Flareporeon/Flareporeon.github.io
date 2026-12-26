@@ -1,4 +1,31 @@
-﻿VERSION 1 CHANGELOG
+﻿VERSION 2 CHANGELOG
+====================
+
+Destruction of Go-Shintai added.
+
+Ajani's Charge removed.
+
+Ritual of Sealing
+
+Exalt
+
+Cleric's Blessing
+
+Harried Messenger
+cost: {1}{W} => {1}{GW}
+
+Communal Respite
+
+Ajani's Packleader
+
+Tomokida, Dawnbearer
+
+Decklist
+
+Winter's Grace
+
+
+VERSION 1 CHANGELOG
 ====================
 
 First version published.
