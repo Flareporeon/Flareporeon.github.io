@@ -1,4 +1,59 @@
-﻿VERSION 2 CHANGELOG
+﻿VERSION 3 CHANGELOG
+====================
+
+
+
+Decklist
+rules_text: 1 Ajani, Unshaken Will
+1 Ajani's Packleader
+1 Qasali Brigade
+1 Amblia, Whale Procession
+2 Winter's Grace
+3 Underbrush Guide
+2 Bloomguard [/i][i]Lieutenant[/i][i]
+2 Protective Doe
+2 Call the Bloomguard
+2 Bard's Little Helpers
+2 Skittering Infiltrator
+2 Chandelure
+2 Playful Kitsune
+1 Tomokida, Dawnbearer
+2 Spark
+2 Ajani's Charge
+2 Ritual of Sealing
+2 Exalt
+2 Harried Messenger
+2 Cleric's Blessing
+2 Communal Respite
+2 Guideline Lounge
+8 Forest
+12 Plains => 1 Ajani, Unshaken Will
+1 Ajani's Packleader
+1 Qasali Brigade
+1 Amblia, Whale Procession
+2 Winter's Grace
+3 Underbrush Guide
+2 Bloomguard [/i][i]Lieutenant[/i][i]
+2 Protective Doe
+2 Call the Bloomguard
+2 Bard's Little Helpers
+2 Skittering Infiltrator
+2 Chandelure
+2 Playful Kitsune
+1 Tomokida, Dawnbearer
+2 Spark
+2 Ajani's Charge
+2 Ritual of Sealing
+2 Exalt
+2 Harried Messenger
+2 Cleric's Blessing
+3 Communal Respite
+3 Guideline Lounge
+6 Forest
+12 Plains
+
+
+VERSION 2 CHANGELOG
 ====================
 
 Destruction of Go-Shintai added.

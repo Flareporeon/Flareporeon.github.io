@@ -1,4 +1,59 @@
-﻿VERSION 1 CHANGELOG
+﻿VERSION 2 CHANGELOG
+====================
+
+
+
+Decklist
+rules_text: 1 Ashiok, Architect of Torment
+1 Collapse the Waking World
+1 Unrelenting Torment
+1 Dream Devourer Sphinx
+2 Eater of Aspiration
+2 Somnophage
+3 Undercity Stalker
+2 Aether Anomaly
+2 Arcarnus
+2 Anxiety Manifested
+2 0^2
+2 Magic [/i][i]Corrupted[/i][i]
+1 Faces of Regret
+2 Variable Omission
+2 Relic Song
+2 Back to the Drawing Board
+2 Moonswallower's Hunger
+2 Harbinger's Wings
+2 Ashiok's Revelry
+2 Divine Geometries
+2 Sunken Respite
+2 Forgotten Shrine
+10 Island
+10 Swamp => 1 Ashiok, Architect of Torment
+1 Collapse the Waking World
+1 Unrelenting Torment
+1 Dream Devourer Sphinx
+2 Eater of Aspiration
+2 Somnophage
+3 Undercity Stalker
+2 Aether Anomaly
+2 Arcarnus
+2 Anxiety Manifested
+2 0^2
+2 Magic [/i][i]Corrupted[/i][i]
+1 Faces of Regret
+2 Variable Omission
+2 Relic Song
+2 Back to the Drawing Board
+2 Moonswallower's Hunger
+2 Harbinger's Wings
+2 Ashiok's Revelry
+2 Divine Geometries
+3 Sunken Respite
+3 Forgotten Shrine
+9 Island
+9 Swamp
+
+
+VERSION 1 CHANGELOG
 ====================
 
 First version published.
