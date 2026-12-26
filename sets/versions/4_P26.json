@@ -743,25 +743,25 @@
             "notes": "20"
         },
         {
-            "card_name": "Piguy Decklist",
+            "card_name": "",
             "color": "",
             "rarity": "common",
             "type": "",
             "number": 3,
             "color_identity": "C",
             "cost": "",
-            "rules_text": "1 Ashiok, Architect of Torment\n1 Collapse the Waking World\n1 Unrelenting Torment\n1 Dream Devourer Sphinx\n2 Eater of Aspiration\n2 Somnophage\n3 Undercity Stalker\n2 Aether Anomaly\n2 Arcarnus\n2 Anxiety Manifested\n2 0^2\n2 Magic [/i][i]Corrupted[/i][i]\n1 Faces of Regret\n2 Variable Omission\n2 Relic Song\n2 Back to the Drawing Board\n2 Moonswallower's Hunger\n2 Harbinger's Wings\n2 Ashiok's Revelry\n2 Divine Geometries\n3 Sunken Respite\n3 Forgotten Shrine\n9 Island\n9 Swamp",
+            "rules_text": "",
             "flavor_text": "[i][/i]",
             "pt": "",
             "special_text": "",
             "shape": "normal",
             "set": "P26",
             "loyalty": "",
-            "artist": "",
+            "artist": "Gustave Moreau",
             "alias": "",
             "position": "35",
             "rotated": false,
-            "notes": "2"
+            "notes": ""
         }
     ]
 }

@@ -47,7 +47,7 @@
         "shape": "normal",
         "set": "M26",
         "rotated": false,
-        "position": "27"
+        "position": "26"
     },
     {
         "card_name": "Cleric's Blessing",
@@ -305,7 +305,7 @@
         "shape": "normal",
         "set": "M26",
         "rotated": false,
-        "position": "26"
+        "position": "25"
     },
     {
         "card_name": "e"
@@ -381,12 +381,12 @@
     },
     "a->colorless",
     {
-        "card_name": "Morgan Decklist",
+        "card_name": "",
         "number": 2,
         "shape": "normal",
         "set": "M26",
         "rotated": false,
-        "position": "25"
+        "position": "27"
     },
     {
         "card_name": "e"

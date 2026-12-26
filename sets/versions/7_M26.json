@@ -533,27 +533,6 @@
             "notes": "14"
         },
         {
-            "card_name": "Morgan Decklist",
-            "color": "",
-            "rarity": "common",
-            "type": "",
-            "number": 2,
-            "color_identity": "C",
-            "cost": "",
-            "rules_text": "1 Ajani, Unshaken Will\n1 Ajani's Packleader\n1 Qasali Brigade\n1 Amblia, Whale Procession\n2 Winter's Grace\n3 Underbrush Guide\n2 Bloomguard [/i][i]Lieutenant[/i][i]\n2 Protective Doe\n2 Call the Bloomguard\n2 Bard's Little Helpers\n2 Skittering Infiltrator\n2 Chandelure\n2 Playful Kitsune\n1 Tomokida, Dawnbearer\n2 Spark\n2 Krump it Togevva\n2 Ritual of Sealing\n2 Exalt\n2 Harried Messenger\n2 Cleric's Blessing\n3 Communal Respite\n3 Guideline Lounge\n6 Forest\n12 Plains",
-            "flavor_text": "[i][/i]",
-            "pt": "",
-            "special_text": "",
-            "shape": "normal",
-            "set": "M26",
-            "loyalty": "",
-            "artist": "",
-            "alias": "",
-            "position": "25",
-            "rotated": false,
-            "notes": ""
-        },
-        {
             "card_name": "Winter's Grace",
             "color": "WG",
             "rarity": "uncommon",
@@ -570,7 +549,7 @@
             "loyalty": "",
             "artist": "Rebecca Guay",
             "alias": "",
-            "position": "26",
+            "position": "25",
             "rotated": false,
             "notes": "5"
         },
@@ -591,9 +570,30 @@
             "loyalty": "",
             "artist": "Gauthier Redon",
             "alias": "",
-            "position": "27",
+            "position": "26",
             "rotated": false,
             "notes": "16"
+        },
+        {
+            "card_name": "",
+            "color": "",
+            "rarity": "common",
+            "type": "",
+            "number": 2,
+            "color_identity": "C",
+            "cost": "",
+            "rules_text": "",
+            "flavor_text": "[i][/i]",
+            "pt": "",
+            "special_text": "",
+            "shape": "normal",
+            "set": "M26",
+            "loyalty": "",
+            "artist": "Brown Durand",
+            "alias": "",
+            "position": "27",
+            "rotated": false,
+            "notes": ""
         }
     ]
 }

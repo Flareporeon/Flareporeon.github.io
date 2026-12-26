@@ -1,4 +1,18 @@
-﻿VERSION 6 CHANGELOG
+﻿VERSION 7 CHANGELOG
+====================
+
+
+Morgan Decklist removed.
+
+Winter's Grace
+
+Krump it Togevva
+
+
+type: Basic Land — Plains => 
+
+
+VERSION 6 CHANGELOG
 ====================
 
 

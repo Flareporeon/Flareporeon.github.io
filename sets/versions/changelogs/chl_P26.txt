@@ -1,4 +1,16 @@
-﻿VERSION 3 CHANGELOG
+﻿VERSION 4 CHANGELOG
+====================
+
+
+Piguy Decklist removed.
+
+
+type: Token Enchantment — Aura Role => 
+rules_text: Enchant creature
+Enchanted creature gets +1/+1, has menace, and is a Nightmare in addition to its other types. => 
+
+
+VERSION 3 CHANGELOG
 ====================
 
 Piguy Decklist added.
