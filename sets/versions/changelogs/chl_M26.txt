@@ -1,4 +1,13 @@
-﻿VERSION 7 CHANGELOG
+﻿VERSION 8 CHANGELOG
+====================
+
+
+
+
+type: Basic Land — Plains => 
+
+
+VERSION 7 CHANGELOG
 ====================
 
 

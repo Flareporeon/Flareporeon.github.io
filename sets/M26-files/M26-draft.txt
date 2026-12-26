@@ -1,0 +1,369 @@
+﻿[CustomCards]
+	[
+		{
+			"name": "Plains",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Basic Land — Plains",
+			"collector_number": "24",
+			"image_uris": {
+				"en": "https://flareporeon.github.io/sets/M26-files/img/0.png"
+			}
+		},
+		{
+			"name": "Guideline Lounge",
+			"rarity": "uncommon",
+			"mana_cost": "",
+			"type": "Land",
+			"collector_number": "23",
+			"image_uris": {
+				"en": "https://flareporeon.github.io/sets/M26-files/img/1.png"
+			}
+		},
+		{
+			"name": "Forest",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Basic Land — Forest",
+			"collector_number": "25",
+			"image_uris": {
+				"en": "https://flareporeon.github.io/sets/M26-files/img/2.png"
+			}
+		},
+		{
+			"name": "Ajani, Unshaken Will",
+			"rarity": "mythic",
+			"mana_cost": "{2}{G}{W}",
+			"type": "Legendary Planeswalker — Ajani",
+			"collector_number": "14",
+			"image_uris": {
+				"en": "https://flareporeon.github.io/sets/M26-files/img/3.png"
+			}
+		},
+		{
+			"name": "Qasali Brigade",
+			"rarity": "rare",
+			"mana_cost": "{6}{G}{G}",
+			"type": "Creature — Human Beast Army",
+			"collector_number": "12",
+			"image_uris": {
+				"en": "https://flareporeon.github.io/sets/M26-files/img/4.png"
+			}
+		},
+		{
+			"name": "Amblia, Whale Procession",
+			"rarity": "rare",
+			"mana_cost": "{3}{W}{W}",
+			"type": "Legendary Enchantment",
+			"collector_number": "3",
+			"image_uris": {
+				"en": "https://flareporeon.github.io/sets/M26-files/img/5.png"
+			}
+		},
+		{
+			"name": "Playful Kitsune",
+			"rarity": "common",
+			"mana_cost": "{W}",
+			"type": "Creature — Fox Spirit",
+			"collector_number": "1",
+			"image_uris": {
+				"en": "https://flareporeon.github.io/sets/M26-files/img/6.png"
+			}
+		},
+		{
+			"name": "Underbrush Guide",
+			"rarity": "common",
+			"mana_cost": "{1}{G}",
+			"type": "Creature — Rabbit Druid",
+			"collector_number": "13",
+			"image_uris": {
+				"en": "https://flareporeon.github.io/sets/M26-files/img/7.png"
+			}
+		},
+		{
+			"name": "Skittering Infiltrator",
+			"rarity": "uncommon",
+			"mana_cost": "{2}{W}",
+			"type": "Creature — Mouse Rogue Detective",
+			"collector_number": "8",
+			"image_uris": {
+				"en": "https://flareporeon.github.io/sets/M26-files/img/8.png"
+			}
+		},
+		{
+			"name": "Call the Bloomguard",
+			"rarity": "common",
+			"mana_cost": "{2}{W}",
+			"type": "Sorcery",
+			"collector_number": "4",
+			"image_uris": {
+				"en": "https://flareporeon.github.io/sets/M26-files/img/9.png"
+			}
+		},
+		{
+			"name": "Bloomguard Lieutenant",
+			"rarity": "uncommon",
+			"mana_cost": "{G}{W}",
+			"type": "Creature — Rabbit Soldier",
+			"collector_number": "17",
+			"image_uris": {
+				"en": "https://flareporeon.github.io/sets/M26-files/img/10.png"
+			}
+		},
+		{
+			"name": "Beast Soldier",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Token Creature — Beast Soldier",
+			"collector_number": "3",
+			"image_uris": {
+				"en": "https://flareporeon.github.io/sets/M26-files/img/11.png"
+			}
+		},
+		{
+			"name": "Protective Doe",
+			"rarity": "uncommon",
+			"mana_cost": "{G}{W}",
+			"type": "Creature — Mouse",
+			"collector_number": "19",
+			"image_uris": {
+				"en": "https://flareporeon.github.io/sets/M26-files/img/12.png"
+			}
+		},
+		{
+			"name": "Mouse",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Token Creature — Mouse",
+			"collector_number": "2",
+			"image_uris": {
+				"en": "https://flareporeon.github.io/sets/M26-files/img/13.png"
+			}
+		},
+		{
+			"name": "Bard's Little Helpers",
+			"rarity": "common",
+			"mana_cost": "{1}{G}{W}",
+			"type": "Sorcery",
+			"collector_number": "16",
+			"image_uris": {
+				"en": "https://flareporeon.github.io/sets/M26-files/img/14.png"
+			}
+		},
+		{
+			"name": "Spirit",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Token Creature — Spirit",
+			"collector_number": "1",
+			"image_uris": {
+				"en": "https://flareporeon.github.io/sets/M26-files/img/15.png"
+			}
+		},
+		{
+			"name": "Chandelure",
+			"rarity": "uncommon",
+			"mana_cost": "{1}{W}{W}",
+			"type": "Artifact Creature — Elemental Spirit",
+			"collector_number": "5",
+			"image_uris": {
+				"en": "https://flareporeon.github.io/sets/M26-files/img/16.png"
+			}
+		},
+		{
+			"name": "Spark",
+			"rarity": "common",
+			"mana_cost": "{1}{W}",
+			"type": "Instant",
+			"collector_number": "9",
+			"image_uris": {
+				"en": "https://flareporeon.github.io/sets/M26-files/img/17.png"
+			}
+		},
+		{
+			"name": "Ritual of Sealing",
+			"rarity": "uncommon",
+			"mana_cost": "{3}{W}",
+			"type": "Enchantment",
+			"collector_number": "7",
+			"image_uris": {
+				"en": "https://flareporeon.github.io/sets/M26-files/img/18.png"
+			}
+		},
+		{
+			"name": "Exalt",
+			"rarity": "common",
+			"mana_cost": "{X}{G}{W}",
+			"type": "Instant",
+			"collector_number": "18",
+			"image_uris": {
+				"en": "https://flareporeon.github.io/sets/M26-files/img/19.png"
+			}
+		},
+		{
+			"name": "Cleric's Blessing",
+			"rarity": "uncommon",
+			"mana_cost": "{W}",
+			"type": "Enchantment",
+			"collector_number": "6",
+			"image_uris": {
+				"en": "https://flareporeon.github.io/sets/M26-files/img/20.png"
+			}
+		},
+		{
+			"name": "Harried Messenger",
+			"rarity": "common",
+			"mana_cost": "{1}{G/W}",
+			"type": "Sorcery",
+			"collector_number": "20",
+			"image_uris": {
+				"en": "https://flareporeon.github.io/sets/M26-files/img/21.png"
+			}
+		},
+		{
+			"name": "Communal Respite",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Land",
+			"collector_number": "22",
+			"image_uris": {
+				"en": "https://flareporeon.github.io/sets/M26-files/img/22.png"
+			}
+		},
+		{
+			"name": "Ajani's Packleader",
+			"rarity": "rare",
+			"mana_cost": "{2}{G}{W}",
+			"type": "Creature — Cat Warrior",
+			"collector_number": "15",
+			"image_uris": {
+				"en": "https://flareporeon.github.io/sets/M26-files/img/23.png"
+			}
+		},
+		{
+			"name": "Tomokida, Dawnbearer",
+			"rarity": "uncommon",
+			"mana_cost": "{3}{W}",
+			"type": "Legendary Creature — Human Samurai",
+			"collector_number": "10",
+			"image_uris": {
+				"en": "https://flareporeon.github.io/sets/M26-files/img/24.png"
+			}
+		},
+		{
+			"name": "Winter's Grace",
+			"rarity": "uncommon",
+			"mana_cost": "{2}{G}{G/W}{W}",
+			"type": "Enchantment Creature — Spirit",
+			"collector_number": "21",
+			"image_uris": {
+				"en": "https://flareporeon.github.io/sets/M26-files/img/25.png"
+			}
+		},
+		{
+			"name": "Krump it Togevva",
+			"rarity": "common",
+			"mana_cost": "{2}{G}",
+			"type": "Sorcery",
+			"collector_number": "11",
+			"image_uris": {
+				"en": "https://flareporeon.github.io/sets/M26-files/img/26.png"
+			}
+		},
+		{
+			"name": "",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "",
+			"collector_number": "2",
+			"image_uris": {
+				"en": "https://flareporeon.github.io/sets/M26-files/img/27.png"
+			}
+		}
+	]
+
+[rare(1)]
+	1 Ajani, Unshaken Will
+	2 Qasali Brigade
+	2 Amblia, Whale Procession
+	2 Ajani's Packleader
+[uncommon(3)]
+	4 Guideline Lounge
+	4 Skittering Infiltrator
+	4 Bloomguard Lieutenant
+	4 Protective Doe
+	4 Chandelure
+	4 Ritual of Sealing
+	4 Cleric's Blessing
+	4 Tomokida, Dawnbearer
+	4 Winter's Grace
+[common(6)]
+	8 Playful Kitsune
+	8 Underbrush Guide
+	8 Call the Bloomguard
+	8 Bard's Little Helpers
+	8 Spark
+	8 Exalt
+	8 Harried Messenger
+	8 Communal Respite
+	8 Krump it Togevva
+	8 
+[common | masterpiece(1)]
+	8 Playful Kitsune
+	8 Underbrush Guide
+	8 Call the Bloomguard
+	8 Bard's Little Helpers
+	8 Spark
+	8 Exalt
+	8 Harried Messenger
+	8 Communal Respite
+	8 Krump it Togevva
+	8 
+[foil(1)]
+	6 Guideline Lounge
+	1 Ajani, Unshaken Will
+	2 Qasali Brigade
+	2 Amblia, Whale Procession
+	12 Playful Kitsune
+	12 Underbrush Guide
+	6 Skittering Infiltrator
+	12 Call the Bloomguard
+	6 Bloomguard Lieutenant
+	6 Protective Doe
+	12 Bard's Little Helpers
+	6 Chandelure
+	12 Spark
+	6 Ritual of Sealing
+	12 Exalt
+	6 Cleric's Blessing
+	12 Harried Messenger
+	12 Communal Respite
+	2 Ajani's Packleader
+	6 Tomokida, Dawnbearer
+	6 Winter's Grace
+	12 Krump it Togevva
+	12 
+[wildcard(1)]
+	15 Guideline Lounge
+	4 Ajani, Unshaken Will
+	7 Qasali Brigade
+	7 Amblia, Whale Procession
+	6 Playful Kitsune
+	6 Underbrush Guide
+	15 Skittering Infiltrator
+	6 Call the Bloomguard
+	15 Bloomguard Lieutenant
+	15 Protective Doe
+	6 Bard's Little Helpers
+	15 Chandelure
+	6 Spark
+	15 Ritual of Sealing
+	6 Exalt
+	15 Cleric's Blessing
+	6 Harried Messenger
+	6 Communal Respite
+	7 Ajani's Packleader
+	15 Tomokida, Dawnbearer
+	15 Winter's Grace
+	6 Krump it Togevva
+	6 

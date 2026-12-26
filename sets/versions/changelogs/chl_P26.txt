@@ -1,4 +1,61 @@
-﻿VERSION 4 CHANGELOG
+﻿VERSION 5 CHANGELOG
+====================
+
+
+
+Aether Anomaly
+
+Collapse the Waking World
+
+Unrelenting Torment
+
+Dream Devourer Sphinx
+
+Eater of Aspiration
+
+Undercity Stalker
+
+Somnophage
+
+Arcarnus
+
+Anxiety Manifested
+
+0²
+
+Magic Corrupted
+
+Faces of Regret
+
+Faces of Regret
+
+Variable Omission
+
+Relic Song
+
+Sunken Respite
+
+Back to the Drawing Board
+
+Moonswallower's Hunger
+
+Harbinger's Wings
+
+Forgotten Shrine
+
+Ashiok's Revelry
+
+Divine Geometries
+
+Ashiok, Architect of Torment
+
+
+type: Token Enchantment — Aura Role => 
+rules_text: Enchant creature
+Enchanted creature gets +1/+1, has menace, and is a Nightmare in addition to its other types. => 
+
+
+VERSION 4 CHANGELOG
 ====================
 
 
