@@ -120,7 +120,7 @@
             "number": 3,
             "color_identity": "W",
             "cost": "{3}{W}{W}",
-            "rules_text": "Creatures you control have vigilance and enter with an additional shield counter on them.\nFlow {1}{W}{W}\nWhen you flow Amblia, creatures you control gain indestructible and vigilance until end of turn.",
+            "rules_text": "Creatures you control have vigilance and enter with an additional shield counter on them.\nFlow {1}{W}{W} [i](Discard this card. Draw a card. When you do, put a +1/+1 counter on target creature you control. Flow only as a sorcery.)[/i]\nWhen you flow Amblia, creatures you control gain indestructible and vigilance until end of turn.",
             "flavor_text": "[i]Who wouldn't stop to watch their gods pass?[/i]",
             "pt": "",
             "special_text": "",

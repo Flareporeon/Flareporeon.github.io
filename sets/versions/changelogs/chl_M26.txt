@@ -1,4 +1,17 @@
-﻿VERSION 4 CHANGELOG
+﻿VERSION 5 CHANGELOG
+====================
+
+
+
+Amblia, Whale Procession
+rules_text: Creatures you control have vigilance and enter with an additional shield counter on them.
+Flow {1}{W}{W}
+When you flow Amblia, creatures you control gain indestructible and vigilance until end of turn. => Creatures you control have vigilance and enter with an additional shield counter on them.
+Flow {1}{W}{W} [i](Discard this card. Draw a card. When you do, put a +1/+1 counter on target creature you control. Flow only as a sorcery.)[/i]
+When you flow Amblia, creatures you control gain indestructible and vigilance until end of turn.
+
+
+VERSION 4 CHANGELOG
 ====================
 
 Morgan Decklist added.
