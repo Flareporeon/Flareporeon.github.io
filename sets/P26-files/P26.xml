@@ -1,0 +1,644 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<cockatrice_carddatabase version='4'>
+	<sets>
+		<set>
+			<name>P26</name>
+			<longname>Piguy Gift W26</longname>
+			<settype>Custom</settype>
+			<releasedate>2026-12-25</releasedate>
+		</set>
+	</sets>
+	<cards>
+		<card>
+			<name>Twisted P26</name>
+			<text>Enchant creature
+Enchanted creature gets +1/+1, has menace, and is a Nightmare in addition to its other types.</text>
+			<set rarity="common" picurl="https://flareporeon.github.io/sets/P26-files/img/0.png" num="1">P26</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Token Enchantment — Aura Role</type>
+				<maintype>Enchantment</maintype>
+				<manacost></manacost>
+				<cmc>0</cmc>
+			</prop>
+			<tablerow>1</tablerow>
+			<token>1</token>
+		</card>
+		<card>
+			<name>Ashiok, Architect of Torment</name>
+			<text>Whenever an abomination you control attacks a player, exile the top card of that player&apos;s library.
+[+1]: Create a Twisted Role token attached to up to one target creature. (Enchanted creature gets +1/+1, has menace, and is a Nightmare in addition to its other types.)
+[-2]: Each opponent exiles a card from their hand and a creature they control.
+[-6]: Each opponent gets an emblem with &quot;At the beginning of your upkeep, exile the top ten cards of your library.&quot;</text>
+			<set rarity="mythic" picurl="https://flareporeon.github.io/sets/P26-files/img/1.png" num="17">P26</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Planeswalker — Ashiok</type>
+				<maintype>Planeswalker</maintype>
+				<manacost>2UB</manacost>
+				<cmc>4</cmc>
+				<colors>UB</colors>
+				<coloridentity>UB</coloridentity>
+				<loyalty>3</loyalty>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>Ashiok, Architect of Torment P26</name>
+			<text>At the beginning of your upkeep, exile the top ten cards of your library.</text>
+			<set rarity="common" picurl="https://flareporeon.github.io/sets/P26-files/img/2.png" num="3">P26</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Emblem</type>
+				<maintype>Emblem</maintype>
+				<manacost></manacost>
+				<cmc>0</cmc>
+			</prop>
+			<tablerow>1</tablerow>
+			<token>1</token>
+		</card>
+		<card>
+			<name>Aether Anomaly</name>
+			<text>Flash
+When this creature enters, exile up to one other target creature. Return it to the battlefield under its owner&apos;s control at the beginning of the next end step. If it&apos;s an abomination, put a +1/+1 counter on it. (Horrors, Mutants, Nightmares, and Weirds are abominations.)</text>
+			<set rarity="uncommon" picurl="https://flareporeon.github.io/sets/P26-files/img/3.png" num="4">P26</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Weird</type>
+				<maintype>Creature</maintype>
+				<manacost>4U</manacost>
+				<cmc>5</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+				<pt>3/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Collapse the Waking World</name>
+			<text>Destroy all creatures. When you do, return all enchantments that were put into your graveyard from anywhere this turn to your hand.</text>
+			<set rarity="rare" picurl="https://flareporeon.github.io/sets/P26-files/img/4.png" num="12">P26</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Sorcery</type>
+				<maintype>Sorcery</maintype>
+				<manacost>4BB</manacost>
+				<cmc>6</cmc>
+				<colors>B</colors>
+				<coloridentity>B</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Unrelenting Torment</name>
+			<text>Bestow—{3}{B}{B}, Discard a card. (If you cast this card for its bestow cost, it&apos;s an Aura spell with enchant creature. It becomes a creature again if it&apos;s not attached.)
+Menace
+Enchanted creature gets +4/+2 and has menace.
+You may cast this card from your graveyard using its bestow ability.</text>
+			<set rarity="rare" picurl="https://flareporeon.github.io/sets/P26-files/img/5.png" num="16">P26</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Enchantment Creature — Nightmare</type>
+				<maintype>Creature</maintype>
+				<manacost>2BB</manacost>
+				<cmc>4</cmc>
+				<colors>B</colors>
+				<coloridentity>B</coloridentity>
+				<pt>4/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Dream Devourer Sphinx</name>
+			<text>Flying
+Whenever an Enchantment you control enters, draw three cards, then put two cards from your hand on top of your library in any order.
+Whenever you draw a card, or whenever one or more cards are milled or exiled from a library, Dream Devourer Sphinx gets +1/+0 until end of turn.</text>
+			<set rarity="rare" picurl="https://flareporeon.github.io/sets/P26-files/img/6.png" num="7">P26</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Enchantment Creature — Nightmare Sphinx</type>
+				<maintype>Creature</maintype>
+				<manacost>2UU</manacost>
+				<cmc>4</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+				<pt>1/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Eater of Aspiration</name>
+			<text>Flying, deathtouch
+{2}{B}, Exile this card from your graveyard: Create a Twisted Role token attached to target creature. Activate only as a sorcery. (If you control another Role on it, put that one into the graveyard. Enchanted creature gets +1/+1, has menace, and is a Nightmare in addition to its other types.)</text>
+			<set rarity="common" picurl="https://flareporeon.github.io/sets/P26-files/img/7.png" num="13">P26</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Enchantment Creature — Nightmare Harpy</type>
+				<maintype>Creature</maintype>
+				<manacost>1B</manacost>
+				<cmc>2</cmc>
+				<colors>B</colors>
+				<coloridentity>B</coloridentity>
+				<pt>1/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Undercity Stalker</name>
+			<text>Ninjutsu {UB} ({UB}, Return an unblocked attacker you control to hand: Put this card onto the battlefield from your hand tapped and attacking.)
+Whenever one or more abominations you control deal combat damage to a player, the next spell you cast before your next turn costs {UB} (or {1}) less to cast. (Horrors, Mutants, Nightmares, and Weirds are abominations.)</text>
+			<set rarity="uncommon" picurl="https://flareporeon.github.io/sets/P26-files/img/8.png" num="33">P26</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Enchantment Creature — Ninja Horror</type>
+				<maintype>Creature</maintype>
+				<manacost>U/BU/B</manacost>
+				<cmc>2</cmc>
+				<colors>UB</colors>
+				<coloridentity>UB</coloridentity>
+				<pt>2/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Somnophage</name>
+			<text>Bargain (You may sacrifice an artifact, enchantment, or token as you cast this spell.)
+When this creature enters, if it was bargained, return target creature to its owner&apos;s hand.</text>
+			<set rarity="common" picurl="https://flareporeon.github.io/sets/P26-files/img/9.png" num="1">P26</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Enchantment Creature — Nightmare</type>
+				<maintype>Creature</maintype>
+				<manacost>U</manacost>
+				<cmc>1</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+				<pt>0/4</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Arcarnus</name>
+			<text>When this creature enters, mill three cards.
+{3}{U}{B}, Exile this card from your graveyard: Return another target nonland card from your graveyard to your hand.</text>
+			<set rarity="common" picurl="https://flareporeon.github.io/sets/P26-files/img/10.png" num="20">P26</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Enchantment Creature — Horror</type>
+				<maintype>Creature</maintype>
+				<manacost>2U/B</manacost>
+				<cmc>3</cmc>
+				<colors>UB</colors>
+				<coloridentity>UB</coloridentity>
+				<pt>3/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Anxiety Manifested</name>
+			<text>Lifelink
+Bestow {1}{B}{B} (If you cast this card for its bestow cost, it&apos;s an Aura spell with enchant creature. It becomes a creature again if it&apos;s not attached.)
+Enchanted creature has lifelink.</text>
+			<set rarity="common" picurl="https://flareporeon.github.io/sets/P26-files/img/11.png" num="10">P26</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Enchantment Creature — Nightmare</type>
+				<maintype>Creature</maintype>
+				<manacost>2B</manacost>
+				<cmc>3</cmc>
+				<colors>B</colors>
+				<coloridentity>B</coloridentity>
+				<pt>2/4</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>0²</name>
+			<text>Flying
+Whenever 0² or another abomination enters the battlefield under your control, put two +1/+1 counters on that creature. (Horrors, Mutants, Nightmares, and Weirds are abominations)</text>
+			<set rarity="uncommon" picurl="https://flareporeon.github.io/sets/P26-files/img/12.png" num="2">P26</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Horror</type>
+				<maintype>Creature</maintype>
+				<manacost>3UB</manacost>
+				<cmc>5</cmc>
+				<colors>UB</colors>
+				<coloridentity>UB</coloridentity>
+				<pt>2/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Magic Corrupted</name>
+			<text>Trample.
+This creature gets +1/+0 for each other enchantment you control.
+This creature attacks each combat if able as long as its power is 6 or greater.</text>
+			<set rarity="common" picurl="https://flareporeon.github.io/sets/P26-files/img/13.png" num="19">P26</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Enchantment Creature — Horror</type>
+				<maintype>Creature</maintype>
+				<manacost>3UB</manacost>
+				<cmc>5</cmc>
+				<colors>UB</colors>
+				<coloridentity>UB</coloridentity>
+				<pt>3/7</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Faces of Regret</name>
+			<text>Squad {2}{B} (As an additional cost to cast this spell, you may pay {2}{B} any number of times. When this creature enters, create that many tokens that are copies of it.)
+All creatures have &quot;At the beginning of your upkeep, sacrifice this creature unless you mill a card.&quot;
+{U}{B}, Exile Faces of Regret: Put target card from a graveyard on top of its owner&apos;s library.</text>
+			<set rarity="uncommon" picurl="https://flareporeon.github.io/sets/P26-files/img/14.png" num="14">P26</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Enchantment Creature — Nightmare</type>
+				<maintype>Creature</maintype>
+				<manacost>2BB</manacost>
+				<cmc>4</cmc>
+				<colors>B</colors>
+				<coloridentity>UB</coloridentity>
+				<pt>4/4</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Faces of Regret P26</name>
+			<text>Squad {2}{B}
+All creatures have &quot;At the beginning of your upkeep, sacrifice this creature unless you mill a card.&quot;
+{U}{B}, Exile Faces of Regret: Put target card from a graveyard on top of its owner&apos;s library.</text>
+			<set rarity="uncommon" picurl="https://flareporeon.github.io/sets/P26-files/img/15.png" num="2">P26</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Token Enchantment Creature — Nightmare</type>
+				<maintype>Creature</maintype>
+				<manacost>2BB</manacost>
+				<cmc>4</cmc>
+				<colors>B</colors>
+				<coloridentity>UB</coloridentity>
+				<pt>4/4</pt>
+			</prop>
+			<tablerow>2</tablerow>
+			<token>1</token>
+		</card>
+		<card>
+			<name>Variable Omission</name>
+			<text>Counter target spell. When a spell is countered this way, mill X cards, where X is that spell&apos;s mana value.
+Channel— {1}{UB}, Discard this card: Mill three cards. Draw a card.</text>
+			<set rarity="common" picurl="https://flareporeon.github.io/sets/P26-files/img/16.png" num="9">P26</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Instant</type>
+				<maintype>Instant</maintype>
+				<manacost>1UU</manacost>
+				<cmc>3</cmc>
+				<colors>U</colors>
+				<coloridentity>UB</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Relic Song</name>
+			<text>Enchant creature
+Enchanted creature doesn&apos;t untap during its controllers untap step.
+At the beginning of enchanted creature&apos;s controller&apos;s upkeep, that player taps an untapped creature they control.</text>
+			<set rarity="common" picurl="https://flareporeon.github.io/sets/P26-files/img/17.png" num="8">P26</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Enchantment — Aura</type>
+				<maintype>Enchantment</maintype>
+				<manacost>2U</manacost>
+				<cmc>3</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>Sunken Respite</name>
+			<text>{T}: Add {C}.
+{T}: Sacrifice this land: Search your library for a basic Island or Swamp card, put it onto the battlefield tapped, then shuffle.
+Channel — {UB}, Exile an enchantment card from your graveyard, Discard this card: Draw a card.</text>
+			<set rarity="common" picurl="https://flareporeon.github.io/sets/P26-files/img/18.png" num="22">P26</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Land</type>
+				<maintype>Land</maintype>
+				<manacost></manacost>
+				<cmc>0</cmc>
+				<coloridentity>UB</coloridentity>
+			</prop>
+			<tablerow>0</tablerow>
+		</card>
+		<card>
+			<name>Back to the Drawing Board</name>
+			<text>Kicker {U} (You may pay an additional {U} as you cast this spell.)
+Counter target spell. If this spell wasn&apos;t kicked, that spell&apos;s controller draws a card.</text>
+			<set rarity="common" picurl="https://flareporeon.github.io/sets/P26-files/img/19.png" num="5">P26</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Instant</type>
+				<maintype>Instant</maintype>
+				<manacost>1U</manacost>
+				<cmc>2</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Moonswallower&apos;s Hunger</name>
+			<text>Enchant creature
+When this Aura enters, each player mills a number of cards equal to enchanted creature&apos;s power.
+When enchanted creature attacks, target creature defending player controls gets -X/-X until end of turn, where X is the number of enchantment cards in your graveyard.</text>
+			<set rarity="uncommon" picurl="https://flareporeon.github.io/sets/P26-files/img/20.png" num="15">P26</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Enchantment — Aura</type>
+				<maintype>Enchantment</maintype>
+				<manacost>3BB</manacost>
+				<cmc>5</cmc>
+				<colors>B</colors>
+				<coloridentity>B</coloridentity>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>Swamp</name>
+			<text></text>
+			<set rarity="common" picurl="https://flareporeon.github.io/sets/P26-files/img/21.png" num="28">P26</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Basic Land — Swamp</type>
+				<maintype>Land</maintype>
+				<manacost></manacost>
+				<cmc>0</cmc>
+				<coloridentity>B</coloridentity>
+			</prop>
+			<tablerow>0</tablerow>
+		</card>
+		<card>
+			<name>Swamp</name>
+			<text></text>
+			<set rarity="common" picurl="https://flareporeon.github.io/sets/P26-files/img/22.png" num="29">P26</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Basic Land — Swamp</type>
+				<maintype>Land</maintype>
+				<manacost></manacost>
+				<cmc>0</cmc>
+				<coloridentity>B</coloridentity>
+			</prop>
+			<tablerow>0</tablerow>
+		</card>
+		<card>
+			<name>Swamp</name>
+			<text></text>
+			<set rarity="common" picurl="https://flareporeon.github.io/sets/P26-files/img/23.png" num="30">P26</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Basic Land — Swamp</type>
+				<maintype>Land</maintype>
+				<manacost></manacost>
+				<cmc>0</cmc>
+				<coloridentity>B</coloridentity>
+			</prop>
+			<tablerow>0</tablerow>
+		</card>
+		<card>
+			<name>Swamp</name>
+			<text></text>
+			<set rarity="common" picurl="https://flareporeon.github.io/sets/P26-files/img/24.png" num="31">P26</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Basic Land — Swamp</type>
+				<maintype>Land</maintype>
+				<manacost></manacost>
+				<cmc>0</cmc>
+				<coloridentity>B</coloridentity>
+			</prop>
+			<tablerow>0</tablerow>
+		</card>
+		<card>
+			<name>Swamp</name>
+			<text></text>
+			<set rarity="common" picurl="https://flareporeon.github.io/sets/P26-files/img/25.png" num="32">P26</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Basic Land — Swamp</type>
+				<maintype>Land</maintype>
+				<manacost></manacost>
+				<cmc>0</cmc>
+				<coloridentity>B</coloridentity>
+			</prop>
+			<tablerow>0</tablerow>
+		</card>
+		<card>
+			<name>Island</name>
+			<text></text>
+			<set rarity="common" picurl="https://flareporeon.github.io/sets/P26-files/img/26.png" num="23">P26</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Basic Land — Island</type>
+				<maintype>Land</maintype>
+				<manacost></manacost>
+				<cmc>0</cmc>
+				<coloridentity>U</coloridentity>
+			</prop>
+			<tablerow>0</tablerow>
+		</card>
+		<card>
+			<name>Island</name>
+			<text></text>
+			<set rarity="common" picurl="https://flareporeon.github.io/sets/P26-files/img/27.png" num="24">P26</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Basic Land — Island</type>
+				<maintype>Land</maintype>
+				<manacost></manacost>
+				<cmc>0</cmc>
+				<coloridentity>U</coloridentity>
+			</prop>
+			<tablerow>0</tablerow>
+		</card>
+		<card>
+			<name>Island</name>
+			<text></text>
+			<set rarity="common" picurl="https://flareporeon.github.io/sets/P26-files/img/28.png" num="25">P26</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Basic Land — Island</type>
+				<maintype>Land</maintype>
+				<manacost></manacost>
+				<cmc>0</cmc>
+				<coloridentity>U</coloridentity>
+			</prop>
+			<tablerow>0</tablerow>
+		</card>
+		<card>
+			<name>Island</name>
+			<text></text>
+			<set rarity="common" picurl="https://flareporeon.github.io/sets/P26-files/img/29.png" num="26">P26</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Basic Land — Island</type>
+				<maintype>Land</maintype>
+				<manacost></manacost>
+				<cmc>0</cmc>
+				<coloridentity>U</coloridentity>
+			</prop>
+			<tablerow>0</tablerow>
+		</card>
+		<card>
+			<name>Island</name>
+			<text></text>
+			<set rarity="common" picurl="https://flareporeon.github.io/sets/P26-files/img/30.png" num="27">P26</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Basic Land — Island</type>
+				<maintype>Land</maintype>
+				<manacost></manacost>
+				<cmc>0</cmc>
+				<coloridentity>U</coloridentity>
+			</prop>
+			<tablerow>0</tablerow>
+		</card>
+		<card>
+			<name>Harbinger&apos;s Wings</name>
+			<text>Enchant creature
+Enchanted creature has flying.
+When this Aura enters or leaves the battlefield, draw a card.</text>
+			<set rarity="common" picurl="https://flareporeon.github.io/sets/P26-files/img/31.png" num="18">P26</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Enchantment — Aura</type>
+				<maintype>Enchantment</maintype>
+				<manacost>UB</manacost>
+				<cmc>2</cmc>
+				<colors>UB</colors>
+				<coloridentity>UB</coloridentity>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>Forgotten Shrine</name>
+			<text>{T}: Add {C}.
+{3}, {T}, Sacrifice this land: Exile target permanent card from a graveyard. Create a token that&apos;s a copy of that card. Sacrifice that token at the beginning of the next end step. Activate only as a sorcery.</text>
+			<set rarity="uncommon" picurl="https://flareporeon.github.io/sets/P26-files/img/32.png" num="21">P26</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Land</type>
+				<maintype>Land</maintype>
+				<manacost></manacost>
+				<cmc>0</cmc>
+			</prop>
+			<tablerow>0</tablerow>
+		</card>
+		<card>
+			<name>Ashiok&apos;s Revelry</name>
+			<text>Kicker—Sacrifice an enchantment. (You may sacrifice an enchantment in addition to any other costs as you cast this spell.)
+Mill five cards. Then you may return a permanent card from your graveyard to your hand. If this spell was kicked, you may return two permanent cards from your graveyard to your hand instead.</text>
+			<set rarity="common" picurl="https://flareporeon.github.io/sets/P26-files/img/33.png" num="11">P26</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Sorcery</type>
+				<maintype>Sorcery</maintype>
+				<manacost>2B</manacost>
+				<cmc>3</cmc>
+				<colors>B</colors>
+				<coloridentity>B</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Divine Geometries</name>
+			<text>Constellation — Whenever this enchantment or another enchantment you control enters, put a journey counter on this enchantment. Then if it has five or more journey counters on it, sacrifice it and draw two cards. Otherwise, scry X, where X is the number of journey counters on it.</text>
+			<set rarity="uncommon" picurl="https://flareporeon.github.io/sets/P26-files/img/34.png" num="6">P26</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Enchantment</type>
+				<maintype>Enchantment</maintype>
+				<manacost>UU</manacost>
+				<cmc>2</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>Piguy Decklist</name>
+			<text>1 Ashiok, Architect of Torment
+1 Collapse the Waking World
+1 Unrelenting Torment
+1 Dream Devourer Sphinx
+2 Eater of Aspiration
+2 Somnophage
+3 Undercity Stalker
+2 Aether Anomaly
+2 Arcarnus
+2 Anxiety Manifested
+2 0^2
+2 Magic Corrupted
+1 Faces of Regret
+2 Variable Omission
+2 Relic Song
+2 Back to the Drawing Board
+2 Moonswallower&apos;s Hunger
+2 Harbinger&apos;s Wings
+2 Ashiok&apos;s Revelry
+2 Divine Geometries
+3 Sunken Respite
+3 Forgotten Shrine
+9 Island
+9 Swamp</text>
+			<set rarity="common" picurl="https://flareporeon.github.io/sets/P26-files/img/35.png" num="3">P26</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type></type>
+				<maintype></maintype>
+				<manacost></manacost>
+				<cmc>0</cmc>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+	</cards>
+</cockatrice_carddatabase>
