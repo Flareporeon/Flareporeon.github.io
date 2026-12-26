@@ -1,4 +1,537 @@
-﻿VERSION 1 CHANGELOG
+﻿VERSION 2 CHANGELOG
+====================
+
+
+
+
+type: Creature — Spirit => Creature
+cost: {2}{B} => {2}{U}{B}
+rules_text: Shadow [i](This creature can block or be blocked by only creatures with shadow.)[/i]
+When this creature deals combat damage to a player, create a Blood token. [i](It's an artifact with “{1}, {T}, Discard a card, Sacrifice this token: Draw a card.”)[/i] => Flying
+At the beginning of each opponent's upkeep, that player faces a villainous choice — They mill cards equal to the number of lands they control or you draw two cards.
+pt: 2/1 => 2/5
+
+
+type: Creature — Spirit => Creature
+cost: {2}{B} => {1}{R}{R}
+rules_text: Shadow [i](This creature can block or be blocked by only creatures with shadow.)[/i]
+When this creature deals combat damage to a player, create a Blood token. [i](It's an artifact with “{1}, {T}, Discard a card, Sacrifice this token: Draw a card.”)[/i] => Whenever one or more creatures you control deal combat damage to a player, exile the top card of your library. You may play that card this turn.
+[i]Paradox[/i] — Whenever you cast a spell from anywhere other than your hand, it gains storm. [i](When you cast this spell, copy it for each spell cast before it this turn. Copies become tokens.)[/i]
+pt: 2/1 => 2/2
+
+
+type: Creature — Spirit => 
+cost: {2}{B} => 
+rules_text: Shadow [i](This creature can block or be blocked by only creatures with shadow.)[/i]
+When this creature deals combat damage to a player, create a Blood token. [i](It's an artifact with “{1}, {T}, Discard a card, Sacrifice this token: Draw a card.”)[/i] => 
+pt: 2/1 => 
+
+
+type: Creature — Spirit => 
+cost: {2}{B} => 
+rules_text: Shadow [i](This creature can block or be blocked by only creatures with shadow.)[/i]
+When this creature deals combat damage to a player, create a Blood token. [i](It's an artifact with “{1}, {T}, Discard a card, Sacrifice this token: Draw a card.”)[/i] => 
+pt: 2/1 => 
+
+
+type: Creature — Spirit => 
+cost: {2}{B} => 
+rules_text: Shadow [i](This creature can block or be blocked by only creatures with shadow.)[/i]
+When this creature deals combat damage to a player, create a Blood token. [i](It's an artifact with “{1}, {T}, Discard a card, Sacrifice this token: Draw a card.”)[/i] => 
+pt: 2/1 => 
+
+
+type: Creature — Spirit => 
+cost: {2}{B} => 
+rules_text: Shadow [i](This creature can block or be blocked by only creatures with shadow.)[/i]
+When this creature deals combat damage to a player, create a Blood token. [i](It's an artifact with “{1}, {T}, Discard a card, Sacrifice this token: Draw a card.”)[/i] => 
+pt: 2/1 => 
+
+
+type: Creature — Spirit => 
+cost: {2}{B} => 
+rules_text: Shadow [i](This creature can block or be blocked by only creatures with shadow.)[/i]
+When this creature deals combat damage to a player, create a Blood token. [i](It's an artifact with “{1}, {T}, Discard a card, Sacrifice this token: Draw a card.”)[/i] => 
+pt: 2/1 => 
+
+
+type: Creature — Spirit => 
+cost: {2}{B} => 
+rules_text: Shadow [i](This creature can block or be blocked by only creatures with shadow.)[/i]
+When this creature deals combat damage to a player, create a Blood token. [i](It's an artifact with “{1}, {T}, Discard a card, Sacrifice this token: Draw a card.”)[/i] => 
+pt: 2/1 => 
+
+
+type: Creature — Spirit => 
+cost: {2}{B} => 
+rules_text: Shadow [i](This creature can block or be blocked by only creatures with shadow.)[/i]
+When this creature deals combat damage to a player, create a Blood token. [i](It's an artifact with “{1}, {T}, Discard a card, Sacrifice this token: Draw a card.”)[/i] => 
+pt: 2/1 => 
+
+
+type: Creature — Spirit => 
+cost: {2}{B} => 
+rules_text: Shadow [i](This creature can block or be blocked by only creatures with shadow.)[/i]
+When this creature deals combat damage to a player, create a Blood token. [i](It's an artifact with “{1}, {T}, Discard a card, Sacrifice this token: Draw a card.”)[/i] => 
+pt: 2/1 => 
+
+
+type: Creature — Spirit => 
+cost: {2}{B} => 
+rules_text: Shadow [i](This creature can block or be blocked by only creatures with shadow.)[/i]
+When this creature deals combat damage to a player, create a Blood token. [i](It's an artifact with “{1}, {T}, Discard a card, Sacrifice this token: Draw a card.”)[/i] => 
+pt: 2/1 => 
+
+
+type: Creature — Spirit => 
+cost: {2}{B} => 
+rules_text: Shadow [i](This creature can block or be blocked by only creatures with shadow.)[/i]
+When this creature deals combat damage to a player, create a Blood token. [i](It's an artifact with “{1}, {T}, Discard a card, Sacrifice this token: Draw a card.”)[/i] => 
+pt: 2/1 => 
+
+
+type: Creature — Spirit => 
+cost: {2}{B} => 
+rules_text: Shadow [i](This creature can block or be blocked by only creatures with shadow.)[/i]
+When this creature deals combat damage to a player, create a Blood token. [i](It's an artifact with “{1}, {T}, Discard a card, Sacrifice this token: Draw a card.”)[/i] => 
+pt: 2/1 => 
+
+
+type: Creature — Spirit => 
+cost: {2}{B} => 
+rules_text: Shadow [i](This creature can block or be blocked by only creatures with shadow.)[/i]
+When this creature deals combat damage to a player, create a Blood token. [i](It's an artifact with “{1}, {T}, Discard a card, Sacrifice this token: Draw a card.”)[/i] => 
+pt: 2/1 => 
+
+
+type: Creature — Spirit => 
+cost: {2}{B} => 
+rules_text: Shadow [i](This creature can block or be blocked by only creatures with shadow.)[/i]
+When this creature deals combat damage to a player, create a Blood token. [i](It's an artifact with “{1}, {T}, Discard a card, Sacrifice this token: Draw a card.”)[/i] => 
+pt: 2/1 => 
+
+
+type: Creature — Spirit => 
+cost: {2}{B} => 
+rules_text: Shadow [i](This creature can block or be blocked by only creatures with shadow.)[/i]
+When this creature deals combat damage to a player, create a Blood token. [i](It's an artifact with “{1}, {T}, Discard a card, Sacrifice this token: Draw a card.”)[/i] => 
+pt: 2/1 => 
+
+
+type: Creature — Spirit => 
+cost: {2}{B} => 
+rules_text: Shadow [i](This creature can block or be blocked by only creatures with shadow.)[/i]
+When this creature deals combat damage to a player, create a Blood token. [i](It's an artifact with “{1}, {T}, Discard a card, Sacrifice this token: Draw a card.”)[/i] => 
+pt: 2/1 => 
+
+
+type: Creature — Spirit => 
+cost: {2}{B} => 
+rules_text: Shadow [i](This creature can block or be blocked by only creatures with shadow.)[/i]
+When this creature deals combat damage to a player, create a Blood token. [i](It's an artifact with “{1}, {T}, Discard a card, Sacrifice this token: Draw a card.”)[/i] => 
+pt: 2/1 => 
+
+
+type: Creature — Spirit => 
+cost: {2}{B} => 
+rules_text: Shadow [i](This creature can block or be blocked by only creatures with shadow.)[/i]
+When this creature deals combat damage to a player, create a Blood token. [i](It's an artifact with “{1}, {T}, Discard a card, Sacrifice this token: Draw a card.”)[/i] => 
+pt: 2/1 => 
+
+
+type: Creature — Spirit => 
+cost: {2}{B} => 
+rules_text: Shadow [i](This creature can block or be blocked by only creatures with shadow.)[/i]
+When this creature deals combat damage to a player, create a Blood token. [i](It's an artifact with “{1}, {T}, Discard a card, Sacrifice this token: Draw a card.”)[/i] => 
+pt: 2/1 => 
+
+
+type: Creature — Spirit => 
+cost: {2}{B} => 
+rules_text: Shadow [i](This creature can block or be blocked by only creatures with shadow.)[/i]
+When this creature deals combat damage to a player, create a Blood token. [i](It's an artifact with “{1}, {T}, Discard a card, Sacrifice this token: Draw a card.”)[/i] => 
+pt: 2/1 => 
+
+
+type: Creature — Spirit => 
+cost: {2}{B} => 
+rules_text: Shadow [i](This creature can block or be blocked by only creatures with shadow.)[/i]
+When this creature deals combat damage to a player, create a Blood token. [i](It's an artifact with “{1}, {T}, Discard a card, Sacrifice this token: Draw a card.”)[/i] => 
+pt: 2/1 => 
+
+
+type: Creature — Spirit => 
+cost: {2}{B} => 
+rules_text: Shadow [i](This creature can block or be blocked by only creatures with shadow.)[/i]
+When this creature deals combat damage to a player, create a Blood token. [i](It's an artifact with “{1}, {T}, Discard a card, Sacrifice this token: Draw a card.”)[/i] => 
+pt: 2/1 => 
+
+
+type: Creature — Spirit => 
+cost: {2}{B} => 
+rules_text: Shadow [i](This creature can block or be blocked by only creatures with shadow.)[/i]
+When this creature deals combat damage to a player, create a Blood token. [i](It's an artifact with “{1}, {T}, Discard a card, Sacrifice this token: Draw a card.”)[/i] => 
+pt: 2/1 => 
+
+
+type: Creature — Spirit => 
+cost: {2}{B} => 
+rules_text: Shadow [i](This creature can block or be blocked by only creatures with shadow.)[/i]
+When this creature deals combat damage to a player, create a Blood token. [i](It's an artifact with “{1}, {T}, Discard a card, Sacrifice this token: Draw a card.”)[/i] => 
+pt: 2/1 => 
+
+
+type: Creature — Spirit => 
+cost: {2}{B} => 
+rules_text: Shadow [i](This creature can block or be blocked by only creatures with shadow.)[/i]
+When this creature deals combat damage to a player, create a Blood token. [i](It's an artifact with “{1}, {T}, Discard a card, Sacrifice this token: Draw a card.”)[/i] => 
+pt: 2/1 => 
+
+
+type: Creature — Spirit => 
+cost: {2}{B} => 
+rules_text: Shadow [i](This creature can block or be blocked by only creatures with shadow.)[/i]
+When this creature deals combat damage to a player, create a Blood token. [i](It's an artifact with “{1}, {T}, Discard a card, Sacrifice this token: Draw a card.”)[/i] => 
+pt: 2/1 => 
+
+
+type: Creature — Spirit => 
+cost: {2}{B} => 
+rules_text: Shadow [i](This creature can block or be blocked by only creatures with shadow.)[/i]
+When this creature deals combat damage to a player, create a Blood token. [i](It's an artifact with “{1}, {T}, Discard a card, Sacrifice this token: Draw a card.”)[/i] => 
+pt: 2/1 => 
+
+
+type: Creature — Spirit => 
+cost: {2}{B} => 
+rules_text: Shadow [i](This creature can block or be blocked by only creatures with shadow.)[/i]
+When this creature deals combat damage to a player, create a Blood token. [i](It's an artifact with “{1}, {T}, Discard a card, Sacrifice this token: Draw a card.”)[/i] => 
+pt: 2/1 => 
+
+
+type: Creature — Spirit => 
+cost: {2}{B} => 
+rules_text: Shadow [i](This creature can block or be blocked by only creatures with shadow.)[/i]
+When this creature deals combat damage to a player, create a Blood token. [i](It's an artifact with “{1}, {T}, Discard a card, Sacrifice this token: Draw a card.”)[/i] => 
+pt: 2/1 => 
+
+
+type: Creature — Spirit => 
+cost: {2}{B} => 
+rules_text: Shadow [i](This creature can block or be blocked by only creatures with shadow.)[/i]
+When this creature deals combat damage to a player, create a Blood token. [i](It's an artifact with “{1}, {T}, Discard a card, Sacrifice this token: Draw a card.”)[/i] => 
+pt: 2/1 => 
+
+
+type: Creature — Spirit => 
+cost: {2}{B} => 
+rules_text: Shadow [i](This creature can block or be blocked by only creatures with shadow.)[/i]
+When this creature deals combat damage to a player, create a Blood token. [i](It's an artifact with “{1}, {T}, Discard a card, Sacrifice this token: Draw a card.”)[/i] => 
+pt: 2/1 => 
+
+
+type: Creature — Spirit => 
+cost: {2}{B} => 
+rules_text: Shadow [i](This creature can block or be blocked by only creatures with shadow.)[/i]
+When this creature deals combat damage to a player, create a Blood token. [i](It's an artifact with “{1}, {T}, Discard a card, Sacrifice this token: Draw a card.”)[/i] => 
+pt: 2/1 => 
+
+
+type: Creature — Spirit => 
+cost: {2}{B} => 
+rules_text: Shadow [i](This creature can block or be blocked by only creatures with shadow.)[/i]
+When this creature deals combat damage to a player, create a Blood token. [i](It's an artifact with “{1}, {T}, Discard a card, Sacrifice this token: Draw a card.”)[/i] => 
+pt: 2/1 => 
+
+
+type: Creature — Spirit => 
+cost: {2}{B} => 
+rules_text: Shadow [i](This creature can block or be blocked by only creatures with shadow.)[/i]
+When this creature deals combat damage to a player, create a Blood token. [i](It's an artifact with “{1}, {T}, Discard a card, Sacrifice this token: Draw a card.”)[/i] => 
+pt: 2/1 => 
+
+
+type: Creature — Spirit => 
+cost: {2}{B} => 
+rules_text: Shadow [i](This creature can block or be blocked by only creatures with shadow.)[/i]
+When this creature deals combat damage to a player, create a Blood token. [i](It's an artifact with “{1}, {T}, Discard a card, Sacrifice this token: Draw a card.”)[/i] => 
+pt: 2/1 => 
+
+
+type: Creature — Spirit => 
+cost: {2}{B} => 
+rules_text: Shadow [i](This creature can block or be blocked by only creatures with shadow.)[/i]
+When this creature deals combat damage to a player, create a Blood token. [i](It's an artifact with “{1}, {T}, Discard a card, Sacrifice this token: Draw a card.”)[/i] => 
+pt: 2/1 => 
+
+
+type: Creature — Spirit => 
+cost: {2}{B} => 
+rules_text: Shadow [i](This creature can block or be blocked by only creatures with shadow.)[/i]
+When this creature deals combat damage to a player, create a Blood token. [i](It's an artifact with “{1}, {T}, Discard a card, Sacrifice this token: Draw a card.”)[/i] => 
+pt: 2/1 => 
+
+
+type: Creature — Spirit => 
+cost: {2}{B} => 
+rules_text: Shadow [i](This creature can block or be blocked by only creatures with shadow.)[/i]
+When this creature deals combat damage to a player, create a Blood token. [i](It's an artifact with “{1}, {T}, Discard a card, Sacrifice this token: Draw a card.”)[/i] => 
+pt: 2/1 => 
+
+
+type: Creature — Spirit => 
+cost: {2}{B} => 
+rules_text: Shadow [i](This creature can block or be blocked by only creatures with shadow.)[/i]
+When this creature deals combat damage to a player, create a Blood token. [i](It's an artifact with “{1}, {T}, Discard a card, Sacrifice this token: Draw a card.”)[/i] => 
+pt: 2/1 => 
+
+
+type: Creature — Spirit => 
+cost: {2}{B} => 
+rules_text: Shadow [i](This creature can block or be blocked by only creatures with shadow.)[/i]
+When this creature deals combat damage to a player, create a Blood token. [i](It's an artifact with “{1}, {T}, Discard a card, Sacrifice this token: Draw a card.”)[/i] => 
+pt: 2/1 => 
+
+
+type: Creature — Spirit => 
+cost: {2}{B} => 
+rules_text: Shadow [i](This creature can block or be blocked by only creatures with shadow.)[/i]
+When this creature deals combat damage to a player, create a Blood token. [i](It's an artifact with “{1}, {T}, Discard a card, Sacrifice this token: Draw a card.”)[/i] => 
+pt: 2/1 => 
+
+
+type: Creature — Spirit => 
+cost: {2}{B} => 
+rules_text: Shadow [i](This creature can block or be blocked by only creatures with shadow.)[/i]
+When this creature deals combat damage to a player, create a Blood token. [i](It's an artifact with “{1}, {T}, Discard a card, Sacrifice this token: Draw a card.”)[/i] => 
+pt: 2/1 => 
+
+
+type: Creature — Spirit => 
+cost: {2}{B} => 
+rules_text: Shadow [i](This creature can block or be blocked by only creatures with shadow.)[/i]
+When this creature deals combat damage to a player, create a Blood token. [i](It's an artifact with “{1}, {T}, Discard a card, Sacrifice this token: Draw a card.”)[/i] => 
+pt: 2/1 => 
+
+
+type: Creature — Spirit => 
+cost: {2}{B} => 
+rules_text: Shadow [i](This creature can block or be blocked by only creatures with shadow.)[/i]
+When this creature deals combat damage to a player, create a Blood token. [i](It's an artifact with “{1}, {T}, Discard a card, Sacrifice this token: Draw a card.”)[/i] => 
+pt: 2/1 => 
+
+
+type: Creature — Spirit => 
+cost: {2}{B} => 
+rules_text: Shadow [i](This creature can block or be blocked by only creatures with shadow.)[/i]
+When this creature deals combat damage to a player, create a Blood token. [i](It's an artifact with “{1}, {T}, Discard a card, Sacrifice this token: Draw a card.”)[/i] => 
+pt: 2/1 => 
+
+
+type: Creature — Spirit => 
+cost: {2}{B} => 
+rules_text: Shadow [i](This creature can block or be blocked by only creatures with shadow.)[/i]
+When this creature deals combat damage to a player, create a Blood token. [i](It's an artifact with “{1}, {T}, Discard a card, Sacrifice this token: Draw a card.”)[/i] => 
+pt: 2/1 => 
+
+
+type: Creature — Spirit => 
+cost: {2}{B} => 
+rules_text: Shadow [i](This creature can block or be blocked by only creatures with shadow.)[/i]
+When this creature deals combat damage to a player, create a Blood token. [i](It's an artifact with “{1}, {T}, Discard a card, Sacrifice this token: Draw a card.”)[/i] => 
+pt: 2/1 => 
+
+
+type: Creature — Spirit => 
+cost: {2}{B} => 
+rules_text: Shadow [i](This creature can block or be blocked by only creatures with shadow.)[/i]
+When this creature deals combat damage to a player, create a Blood token. [i](It's an artifact with “{1}, {T}, Discard a card, Sacrifice this token: Draw a card.”)[/i] => 
+pt: 2/1 => 
+
+
+type: Creature — Spirit => 
+cost: {2}{B} => 
+rules_text: Shadow [i](This creature can block or be blocked by only creatures with shadow.)[/i]
+When this creature deals combat damage to a player, create a Blood token. [i](It's an artifact with “{1}, {T}, Discard a card, Sacrifice this token: Draw a card.”)[/i] => 
+pt: 2/1 => 
+
+
+type: Creature — Spirit => 
+cost: {2}{B} => 
+rules_text: Shadow [i](This creature can block or be blocked by only creatures with shadow.)[/i]
+When this creature deals combat damage to a player, create a Blood token. [i](It's an artifact with “{1}, {T}, Discard a card, Sacrifice this token: Draw a card.”)[/i] => 
+pt: 2/1 => 
+
+
+type: Creature — Spirit => 
+cost: {2}{B} => 
+rules_text: Shadow [i](This creature can block or be blocked by only creatures with shadow.)[/i]
+When this creature deals combat damage to a player, create a Blood token. [i](It's an artifact with “{1}, {T}, Discard a card, Sacrifice this token: Draw a card.”)[/i] => 
+pt: 2/1 => 
+
+
+type: Creature — Spirit => 
+cost: {2}{B} => 
+rules_text: Shadow [i](This creature can block or be blocked by only creatures with shadow.)[/i]
+When this creature deals combat damage to a player, create a Blood token. [i](It's an artifact with “{1}, {T}, Discard a card, Sacrifice this token: Draw a card.”)[/i] => 
+pt: 2/1 => 
+
+
+type: Creature — Spirit => 
+cost: {2}{B} => 
+rules_text: Shadow [i](This creature can block or be blocked by only creatures with shadow.)[/i]
+When this creature deals combat damage to a player, create a Blood token. [i](It's an artifact with “{1}, {T}, Discard a card, Sacrifice this token: Draw a card.”)[/i] => 
+pt: 2/1 => 
+
+
+type: Creature — Spirit => 
+cost: {2}{B} => 
+rules_text: Shadow [i](This creature can block or be blocked by only creatures with shadow.)[/i]
+When this creature deals combat damage to a player, create a Blood token. [i](It's an artifact with “{1}, {T}, Discard a card, Sacrifice this token: Draw a card.”)[/i] => 
+pt: 2/1 => 
+
+
+type: Creature — Spirit => 
+cost: {2}{B} => 
+rules_text: Shadow [i](This creature can block or be blocked by only creatures with shadow.)[/i]
+When this creature deals combat damage to a player, create a Blood token. [i](It's an artifact with “{1}, {T}, Discard a card, Sacrifice this token: Draw a card.”)[/i] => 
+pt: 2/1 => 
+
+
+type: Creature — Spirit => 
+cost: {2}{B} => 
+rules_text: Shadow [i](This creature can block or be blocked by only creatures with shadow.)[/i]
+When this creature deals combat damage to a player, create a Blood token. [i](It's an artifact with “{1}, {T}, Discard a card, Sacrifice this token: Draw a card.”)[/i] => 
+pt: 2/1 => 
+
+
+type: Creature — Spirit => 
+cost: {2}{B} => 
+rules_text: Shadow [i](This creature can block or be blocked by only creatures with shadow.)[/i]
+When this creature deals combat damage to a player, create a Blood token. [i](It's an artifact with “{1}, {T}, Discard a card, Sacrifice this token: Draw a card.”)[/i] => 
+pt: 2/1 => 
+
+
+type: Creature — Spirit => 
+cost: {2}{B} => 
+rules_text: Shadow [i](This creature can block or be blocked by only creatures with shadow.)[/i]
+When this creature deals combat damage to a player, create a Blood token. [i](It's an artifact with “{1}, {T}, Discard a card, Sacrifice this token: Draw a card.”)[/i] => 
+pt: 2/1 => 
+
+
+type: Creature — Spirit => 
+cost: {2}{B} => 
+rules_text: Shadow [i](This creature can block or be blocked by only creatures with shadow.)[/i]
+When this creature deals combat damage to a player, create a Blood token. [i](It's an artifact with “{1}, {T}, Discard a card, Sacrifice this token: Draw a card.”)[/i] => 
+pt: 2/1 => 
+
+
+type: Creature — Spirit => 
+cost: {2}{B} => 
+rules_text: Shadow [i](This creature can block or be blocked by only creatures with shadow.)[/i]
+When this creature deals combat damage to a player, create a Blood token. [i](It's an artifact with “{1}, {T}, Discard a card, Sacrifice this token: Draw a card.”)[/i] => 
+pt: 2/1 => 
+
+
+type: Creature — Spirit => 
+cost: {2}{B} => 
+rules_text: Shadow [i](This creature can block or be blocked by only creatures with shadow.)[/i]
+When this creature deals combat damage to a player, create a Blood token. [i](It's an artifact with “{1}, {T}, Discard a card, Sacrifice this token: Draw a card.”)[/i] => 
+pt: 2/1 => 
+
+
+type: Creature — Spirit => 
+cost: {2}{B} => 
+rules_text: Shadow [i](This creature can block or be blocked by only creatures with shadow.)[/i]
+When this creature deals combat damage to a player, create a Blood token. [i](It's an artifact with “{1}, {T}, Discard a card, Sacrifice this token: Draw a card.”)[/i] => 
+pt: 2/1 => 
+
+
+type: Creature — Spirit => 
+cost: {2}{B} => 
+rules_text: Shadow [i](This creature can block or be blocked by only creatures with shadow.)[/i]
+When this creature deals combat damage to a player, create a Blood token. [i](It's an artifact with “{1}, {T}, Discard a card, Sacrifice this token: Draw a card.”)[/i] => 
+pt: 2/1 => 
+
+
+type: Creature — Spirit => 
+cost: {2}{B} => 
+rules_text: Shadow [i](This creature can block or be blocked by only creatures with shadow.)[/i]
+When this creature deals combat damage to a player, create a Blood token. [i](It's an artifact with “{1}, {T}, Discard a card, Sacrifice this token: Draw a card.”)[/i] => 
+pt: 2/1 => 
+
+
+type: Creature — Spirit => 
+cost: {2}{B} => 
+rules_text: Shadow [i](This creature can block or be blocked by only creatures with shadow.)[/i]
+When this creature deals combat damage to a player, create a Blood token. [i](It's an artifact with “{1}, {T}, Discard a card, Sacrifice this token: Draw a card.”)[/i] => 
+pt: 2/1 => 
+
+
+type: Creature — Spirit => 
+cost: {2}{B} => 
+rules_text: Shadow [i](This creature can block or be blocked by only creatures with shadow.)[/i]
+When this creature deals combat damage to a player, create a Blood token. [i](It's an artifact with “{1}, {T}, Discard a card, Sacrifice this token: Draw a card.”)[/i] => 
+pt: 2/1 => 
+
+
+type: Creature — Spirit => 
+cost: {2}{B} => 
+rules_text: Shadow [i](This creature can block or be blocked by only creatures with shadow.)[/i]
+When this creature deals combat damage to a player, create a Blood token. [i](It's an artifact with “{1}, {T}, Discard a card, Sacrifice this token: Draw a card.”)[/i] => 
+pt: 2/1 => 
+
+
+type: Creature — Spirit => 
+cost: {2}{B} => 
+rules_text: Shadow [i](This creature can block or be blocked by only creatures with shadow.)[/i]
+When this creature deals combat damage to a player, create a Blood token. [i](It's an artifact with “{1}, {T}, Discard a card, Sacrifice this token: Draw a card.”)[/i] => 
+pt: 2/1 => 
+
+
+type: Creature — Spirit => 
+cost: {2}{B} => 
+rules_text: Shadow [i](This creature can block or be blocked by only creatures with shadow.)[/i]
+When this creature deals combat damage to a player, create a Blood token. [i](It's an artifact with “{1}, {T}, Discard a card, Sacrifice this token: Draw a card.”)[/i] => 
+pt: 2/1 => 
+
+
+type: Creature — Spirit => 
+cost: {2}{B} => 
+rules_text: Shadow [i](This creature can block or be blocked by only creatures with shadow.)[/i]
+When this creature deals combat damage to a player, create a Blood token. [i](It's an artifact with “{1}, {T}, Discard a card, Sacrifice this token: Draw a card.”)[/i] => 
+pt: 2/1 => 
+
+
+type: Creature — Spirit => 
+cost: {2}{B} => 
+rules_text: Shadow [i](This creature can block or be blocked by only creatures with shadow.)[/i]
+When this creature deals combat damage to a player, create a Blood token. [i](It's an artifact with “{1}, {T}, Discard a card, Sacrifice this token: Draw a card.”)[/i] => 
+pt: 2/1 => 
+
+
+type: Creature — Spirit => 
+cost: {2}{B} => 
+rules_text: Shadow [i](This creature can block or be blocked by only creatures with shadow.)[/i]
+When this creature deals combat damage to a player, create a Blood token. [i](It's an artifact with “{1}, {T}, Discard a card, Sacrifice this token: Draw a card.”)[/i] => 
+pt: 2/1 => 
+
+
+type: Creature — Spirit => 
+cost: {2}{B} => 
+rules_text: Shadow [i](This creature can block or be blocked by only creatures with shadow.)[/i]
+When this creature deals combat damage to a player, create a Blood token. [i](It's an artifact with “{1}, {T}, Discard a card, Sacrifice this token: Draw a card.”)[/i] => 
+pt: 2/1 => 
+
+
+type: Creature — Spirit => 
+cost: {2}{B} => 
+rules_text: Shadow [i](This creature can block or be blocked by only creatures with shadow.)[/i]
+When this creature deals combat damage to a player, create a Blood token. [i](It's an artifact with “{1}, {T}, Discard a card, Sacrifice this token: Draw a card.”)[/i] => 
+pt: 2/1 => 
+
+
+VERSION 1 CHANGELOG
 ====================
 
 First version published.
