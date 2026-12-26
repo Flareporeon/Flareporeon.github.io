@@ -1,0 +1,501 @@
+﻿[CustomCards]
+	[
+		{
+			"name": "Twisted",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Token Enchantment — Aura Role",
+			"collector_number": "1",
+			"image_uris": {
+				"en": "https://flareporeon.github.io/sets/P26-files/img/0.png"
+			}
+		},
+		{
+			"name": "Ashiok, Architect of Torment",
+			"rarity": "mythic",
+			"mana_cost": "{2}{U}{B}",
+			"type": "Legendary Planeswalker — Ashiok",
+			"collector_number": "17",
+			"image_uris": {
+				"en": "https://flareporeon.github.io/sets/P26-files/img/1.png"
+			}
+		},
+		{
+			"name": "Aether Anomaly",
+			"rarity": "uncommon",
+			"mana_cost": "{4}{U}",
+			"type": "Creature — Weird",
+			"collector_number": "4",
+			"image_uris": {
+				"en": "https://flareporeon.github.io/sets/P26-files/img/2.png"
+			}
+		},
+		{
+			"name": "Collapse the Waking World",
+			"rarity": "rare",
+			"mana_cost": "{4}{B}{B}",
+			"type": "Sorcery",
+			"collector_number": "12",
+			"image_uris": {
+				"en": "https://flareporeon.github.io/sets/P26-files/img/3.png"
+			}
+		},
+		{
+			"name": "Unrelenting Torment",
+			"rarity": "rare",
+			"mana_cost": "{2}{B}{B}",
+			"type": "Enchantment Creature — Nightmare",
+			"collector_number": "16",
+			"image_uris": {
+				"en": "https://flareporeon.github.io/sets/P26-files/img/4.png"
+			}
+		},
+		{
+			"name": "Dream Devourer Sphinx",
+			"rarity": "rare",
+			"mana_cost": "{2}{U}{U}",
+			"type": "Enchantment Creature — Nightmare Sphinx",
+			"collector_number": "7",
+			"image_uris": {
+				"en": "https://flareporeon.github.io/sets/P26-files/img/5.png"
+			}
+		},
+		{
+			"name": "Eater of Aspiration",
+			"rarity": "common",
+			"mana_cost": "{1}{B}",
+			"type": "Enchantment Creature — Nightmare Harpy",
+			"collector_number": "13",
+			"image_uris": {
+				"en": "https://flareporeon.github.io/sets/P26-files/img/6.png"
+			}
+		},
+		{
+			"name": "Undercity Stalker",
+			"rarity": "uncommon",
+			"mana_cost": "{U/B}{U/B}",
+			"type": "Enchantment Creature — Ninja Horror",
+			"collector_number": "38",
+			"image_uris": {
+				"en": "https://flareporeon.github.io/sets/P26-files/img/7.png"
+			}
+		},
+		{
+			"name": "Somnophage",
+			"rarity": "common",
+			"mana_cost": "{U}",
+			"type": "Enchantment Creature — Nightmare",
+			"collector_number": "1",
+			"image_uris": {
+				"en": "https://flareporeon.github.io/sets/P26-files/img/8.png"
+			}
+		},
+		{
+			"name": "Arcarnus",
+			"rarity": "common",
+			"mana_cost": "{2}{U/B}",
+			"type": "Enchantment Creature — Horror",
+			"collector_number": "20",
+			"image_uris": {
+				"en": "https://flareporeon.github.io/sets/P26-files/img/9.png"
+			}
+		},
+		{
+			"name": "Anxiety Manifested",
+			"rarity": "common",
+			"mana_cost": "{2}{B}",
+			"type": "Enchantment Creature — Nightmare",
+			"collector_number": "10",
+			"image_uris": {
+				"en": "https://flareporeon.github.io/sets/P26-files/img/10.png"
+			}
+		},
+		{
+			"name": "0²",
+			"rarity": "uncommon",
+			"mana_cost": "{3}{U}{B}",
+			"type": "Legendary Creature — Horror",
+			"collector_number": "2",
+			"image_uris": {
+				"en": "https://flareporeon.github.io/sets/P26-files/img/11.png"
+			}
+		},
+		{
+			"name": "Magic Corrupted",
+			"rarity": "common",
+			"mana_cost": "{3}{U}{B}",
+			"type": "Enchantment Creature — Horror",
+			"collector_number": "19",
+			"image_uris": {
+				"en": "https://flareporeon.github.io/sets/P26-files/img/12.png"
+			}
+		},
+		{
+			"name": "Faces of Regret",
+			"rarity": "uncommon",
+			"mana_cost": "{2}{B}{B}",
+			"type": "Enchantment Creature — Nightmare",
+			"collector_number": "14",
+			"image_uris": {
+				"en": "https://flareporeon.github.io/sets/P26-files/img/13.png"
+			}
+		},
+		{
+			"name": "Faces of Regret",
+			"rarity": "uncommon",
+			"mana_cost": "{2}{B}{B}",
+			"type": "Token Enchantment Creature — Nightmare",
+			"collector_number": "2",
+			"image_uris": {
+				"en": "https://flareporeon.github.io/sets/P26-files/img/14.png"
+			}
+		},
+		{
+			"name": "Variable Omission",
+			"rarity": "common",
+			"mana_cost": "{1}{U}{U}",
+			"type": "Instant",
+			"collector_number": "9",
+			"image_uris": {
+				"en": "https://flareporeon.github.io/sets/P26-files/img/15.png"
+			}
+		},
+		{
+			"name": "Relic Song",
+			"rarity": "common",
+			"mana_cost": "{2}{U}",
+			"type": "Enchantment — Aura",
+			"collector_number": "8",
+			"image_uris": {
+				"en": "https://flareporeon.github.io/sets/P26-files/img/16.png"
+			}
+		},
+		{
+			"name": "Sunken Respite",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Land",
+			"collector_number": "22",
+			"image_uris": {
+				"en": "https://flareporeon.github.io/sets/P26-files/img/17.png"
+			}
+		},
+		{
+			"name": "Back to the Drawing Board",
+			"rarity": "common",
+			"mana_cost": "{1}{U}",
+			"type": "Instant",
+			"collector_number": "5",
+			"image_uris": {
+				"en": "https://flareporeon.github.io/sets/P26-files/img/18.png"
+			}
+		},
+		{
+			"name": "Moonswallower's Hunger",
+			"rarity": "uncommon",
+			"mana_cost": "{3}{B}{B}",
+			"type": "Enchantment — Aura",
+			"collector_number": "15",
+			"image_uris": {
+				"en": "https://flareporeon.github.io/sets/P26-files/img/19.png"
+			}
+		},
+		{
+			"name": "Swamp",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Basic Land — Swamp",
+			"collector_number": "34",
+			"image_uris": {
+				"en": "https://flareporeon.github.io/sets/P26-files/img/20.png"
+			}
+		},
+		{
+			"name": "Swamp",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Basic Land — Swamp",
+			"collector_number": "35",
+			"image_uris": {
+				"en": "https://flareporeon.github.io/sets/P26-files/img/21.png"
+			}
+		},
+		{
+			"name": "Swamp",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Basic Land — Swamp",
+			"collector_number": "31",
+			"image_uris": {
+				"en": "https://flareporeon.github.io/sets/P26-files/img/22.png"
+			}
+		},
+		{
+			"name": "Swamp",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Basic Land — Swamp",
+			"collector_number": "32",
+			"image_uris": {
+				"en": "https://flareporeon.github.io/sets/P26-files/img/23.png"
+			}
+		},
+		{
+			"name": "Swamp",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Basic Land — Swamp",
+			"collector_number": "33",
+			"image_uris": {
+				"en": "https://flareporeon.github.io/sets/P26-files/img/24.png"
+			}
+		},
+		{
+			"name": "Island",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Basic Land — Island",
+			"collector_number": "23",
+			"image_uris": {
+				"en": "https://flareporeon.github.io/sets/P26-files/img/25.png"
+			}
+		},
+		{
+			"name": "Island",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Basic Land — Island",
+			"collector_number": "24",
+			"image_uris": {
+				"en": "https://flareporeon.github.io/sets/P26-files/img/26.png"
+			}
+		},
+		{
+			"name": "Island",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Basic Land — Island",
+			"collector_number": "25",
+			"image_uris": {
+				"en": "https://flareporeon.github.io/sets/P26-files/img/27.png"
+			}
+		},
+		{
+			"name": "Island",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Basic Land — Island",
+			"collector_number": "26",
+			"image_uris": {
+				"en": "https://flareporeon.github.io/sets/P26-files/img/28.png"
+			}
+		},
+		{
+			"name": "Island",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Basic Land — Island",
+			"collector_number": "27",
+			"image_uris": {
+				"en": "https://flareporeon.github.io/sets/P26-files/img/29.png"
+			}
+		},
+		{
+			"name": "Harbinger's Wings",
+			"rarity": "common",
+			"mana_cost": "{U}{B}",
+			"type": "Enchantment — Aura",
+			"collector_number": "18",
+			"image_uris": {
+				"en": "https://flareporeon.github.io/sets/P26-files/img/30.png"
+			}
+		},
+		{
+			"name": "Forgotten Shrine",
+			"rarity": "uncommon",
+			"mana_cost": "",
+			"type": "Land",
+			"collector_number": "21",
+			"image_uris": {
+				"en": "https://flareporeon.github.io/sets/P26-files/img/31.png"
+			}
+		},
+		{
+			"name": "Ashiok's Revelry",
+			"rarity": "common",
+			"mana_cost": "{2}{B}",
+			"type": "Sorcery",
+			"collector_number": "11",
+			"image_uris": {
+				"en": "https://flareporeon.github.io/sets/P26-files/img/32.png"
+			}
+		},
+		{
+			"name": "Divine Geometries",
+			"rarity": "uncommon",
+			"mana_cost": "{U}{U}",
+			"type": "Enchantment",
+			"collector_number": "6",
+			"image_uris": {
+				"en": "https://flareporeon.github.io/sets/P26-files/img/33.png"
+			}
+		},
+		{
+			"name": "Ashiok, Architect of Torment",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Emblem",
+			"collector_number": "3",
+			"image_uris": {
+				"en": "https://flareporeon.github.io/sets/P26-files/img/34.png"
+			}
+		},
+		{
+			"name": "",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "",
+			"collector_number": "3",
+			"image_uris": {
+				"en": "https://flareporeon.github.io/sets/P26-files/img/35.png"
+			}
+		},
+		{
+			"name": "Island",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Basic Land — Island",
+			"collector_number": "28",
+			"image_uris": {
+				"en": "https://flareporeon.github.io/sets/P26-files/img/36.png"
+			}
+		},
+		{
+			"name": "Island",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Basic Land — Island",
+			"collector_number": "29",
+			"image_uris": {
+				"en": "https://flareporeon.github.io/sets/P26-files/img/37.png"
+			}
+		},
+		{
+			"name": "Island",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Basic Land — Island",
+			"collector_number": "30",
+			"image_uris": {
+				"en": "https://flareporeon.github.io/sets/P26-files/img/38.png"
+			}
+		},
+		{
+			"name": "Swamp",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Basic Land — Swamp",
+			"collector_number": "36",
+			"image_uris": {
+				"en": "https://flareporeon.github.io/sets/P26-files/img/39.png"
+			}
+		},
+		{
+			"name": "Swamp",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Basic Land — Swamp",
+			"collector_number": "37",
+			"image_uris": {
+				"en": "https://flareporeon.github.io/sets/P26-files/img/40.png"
+			}
+		}
+	]
+
+[rare(1)]
+	1 Ashiok, Architect of Torment
+	2 Collapse the Waking World
+	2 Unrelenting Torment
+	2 Dream Devourer Sphinx
+[uncommon(3)]
+	4 Aether Anomaly
+	4 Undercity Stalker
+	4 0²
+	4 Faces of Regret
+	4 Moonswallower's Hunger
+	4 Forgotten Shrine
+	4 Divine Geometries
+[common(6)]
+	8 Eater of Aspiration
+	8 Somnophage
+	8 Arcarnus
+	8 Anxiety Manifested
+	8 Magic Corrupted
+	8 Variable Omission
+	8 Relic Song
+	8 Sunken Respite
+	8 Back to the Drawing Board
+	8 Harbinger's Wings
+	8 Ashiok's Revelry
+	8 
+[common | masterpiece(1)]
+	8 Eater of Aspiration
+	8 Somnophage
+	8 Arcarnus
+	8 Anxiety Manifested
+	8 Magic Corrupted
+	8 Variable Omission
+	8 Relic Song
+	8 Sunken Respite
+	8 Back to the Drawing Board
+	8 Harbinger's Wings
+	8 Ashiok's Revelry
+	8 
+[foil(1)]
+	1 Ashiok, Architect of Torment
+	6 Aether Anomaly
+	2 Collapse the Waking World
+	2 Unrelenting Torment
+	2 Dream Devourer Sphinx
+	12 Eater of Aspiration
+	6 Undercity Stalker
+	12 Somnophage
+	12 Arcarnus
+	12 Anxiety Manifested
+	6 0²
+	12 Magic Corrupted
+	6 Faces of Regret
+	12 Variable Omission
+	12 Relic Song
+	12 Sunken Respite
+	12 Back to the Drawing Board
+	6 Moonswallower's Hunger
+	12 Harbinger's Wings
+	6 Forgotten Shrine
+	12 Ashiok's Revelry
+	6 Divine Geometries
+	12 
+[wildcard(1)]
+	4 Ashiok, Architect of Torment
+	15 Aether Anomaly
+	7 Collapse the Waking World
+	7 Unrelenting Torment
+	7 Dream Devourer Sphinx
+	6 Eater of Aspiration
+	15 Undercity Stalker
+	6 Somnophage
+	6 Arcarnus
+	6 Anxiety Manifested
+	15 0²
+	6 Magic Corrupted
+	15 Faces of Regret
+	6 Variable Omission
+	6 Relic Song
+	6 Sunken Respite
+	6 Back to the Drawing Board
+	15 Moonswallower's Hunger
+	6 Harbinger's Wings
+	15 Forgotten Shrine
+	6 Ashiok's Revelry
+	15 Divine Geometries
+	6 

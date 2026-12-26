@@ -232,7 +232,7 @@
     },
     {
         "card_name": "Undercity Stalker",
-        "number": 33,
+        "number": 38,
         "shape": "normal",
         "set": "P26",
         "rotated": false,
@@ -427,7 +427,7 @@
     },
     {
         "card_name": "Swamp",
-        "number": 28,
+        "number": 34,
         "shape": "normal",
         "set": "P26",
         "rotated": false,
@@ -435,7 +435,7 @@
     },
     {
         "card_name": "Swamp",
-        "number": 29,
+        "number": 35,
         "shape": "normal",
         "set": "P26",
         "rotated": false,
@@ -443,7 +443,7 @@
     },
     {
         "card_name": "Swamp",
-        "number": 30,
+        "number": 31,
         "shape": "normal",
         "set": "P26",
         "rotated": false,
@@ -451,7 +451,7 @@
     },
     {
         "card_name": "Swamp",
-        "number": 31,
+        "number": 32,
         "shape": "normal",
         "set": "P26",
         "rotated": false,
@@ -459,7 +459,7 @@
     },
     {
         "card_name": "Swamp",
-        "number": 32,
+        "number": 33,
         "shape": "normal",
         "set": "P26",
         "rotated": false,
@@ -504,6 +504,46 @@
         "set": "P26",
         "rotated": false,
         "position": "29"
+    },
+    {
+        "card_name": "Island",
+        "number": 28,
+        "shape": "normal",
+        "set": "P26",
+        "rotated": false,
+        "position": "36"
+    },
+    {
+        "card_name": "Island",
+        "number": 29,
+        "shape": "normal",
+        "set": "P26",
+        "rotated": false,
+        "position": "37"
+    },
+    {
+        "card_name": "Island",
+        "number": 30,
+        "shape": "normal",
+        "set": "P26",
+        "rotated": false,
+        "position": "38"
+    },
+    {
+        "card_name": "Swamp",
+        "number": 36,
+        "shape": "normal",
+        "set": "P26",
+        "rotated": false,
+        "position": "39"
+    },
+    {
+        "card_name": "Swamp",
+        "number": 37,
+        "shape": "normal",
+        "set": "P26",
+        "rotated": false,
+        "position": "40"
     },
     {
         "card_name": "er"
